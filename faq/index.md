@@ -1,6 +1,8 @@
 # FAQ
 
-## Pangae · v0.32.0 im Entwicklungsstand
+[Waren und Rezepte](../systems/rezepte/README.md) · [Betriebe und Bedarf](../systems/rezepte/betriebe.md) · [Rituale und Befehle](../systems/rezepte/aktionen.md)
+
+## Pangae · v0.33.0 im Entwicklungsstand
 
 ### Warum sehe ich einen Befehl aus der Anleitung nicht?
 
@@ -12,7 +14,7 @@ Nur die ausdrückliche Wahl von Vampyr oder Werwolf startet die Frist. Die Zeit 
 
 ### Gehen meine Funde bei vollem Gepäck verloren?
 
-Mit `lager` siehst du die Privattruhe und wartende Lieferungen. Lege einen eingelagerten Rucksack mit `lager rucksack` an. Ohne freien Platz kannst du mit `lager tauschen` ganze Stapel aus Gepäck und Abholung wechseln. [Alle Lagerbefehle](../systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
+Mit `lager` siehst du das Siedlungslager und wartende Lieferungen. Lege einen eingelagerten Rucksack mit `lager rucksack` an. Ohne freien Platz kannst du mit `lager tauschen` ganze Stapel aus Gepäck und Abholung wechseln. [Alle Lagerbefehle](../systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
 
 ---
 

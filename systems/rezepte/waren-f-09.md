@@ -1,0 +1,42 @@
+<!-- ShellRPG · automatisch aus dem Spielkatalog -->
+# Furtversprechen · Rüstung von Fendan vom Geisterlicht · Schild bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild
+
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+
+| Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
+| --- | --- | --- | --- | --- |
+| Furtversprechen · Rüstung von Fendan vom Geisterlicht · Schild | legend-armor-furtversprechen-fendan-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-furtversprechen-fendan-offhand |
+| Furtversprechen · Rüstung von Isto dem Rundgänger · Bruststück | legend-armor-furtversprechen-isto-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-furtversprechen-isto-armor |
+| Furtversprechen · Rüstung von Isto dem Rundgänger · Schild | legend-armor-furtversprechen-isto-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-furtversprechen-isto-offhand |
+| Furtversprechen · Rüstung von Leskar von der Sternenbank · Bruststück | legend-armor-furtversprechen-leskar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-furtversprechen-leskar-armor |
+| Furtversprechen · Rüstung von Leskar von der Sternenbank · Schild | legend-armor-furtversprechen-leskar-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-furtversprechen-leskar-offhand |
+| Furtversprechen · Rüstung von Linna vom Fenstergrat · Bruststück | legend-armor-furtversprechen-linna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-furtversprechen-linna-armor |
+| Furtversprechen · Rüstung von Linna vom Fenstergrat · Schild | legend-armor-furtversprechen-linna-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-furtversprechen-linna-offhand |
+| Furtversprechen · Rüstung von Merris von den Tauterrassen · Bruststück | legend-armor-furtversprechen-merris-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-furtversprechen-merris-armor |
+| Furtversprechen · Rüstung von Merris von den Tauterrassen · Schild | legend-armor-furtversprechen-merris-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-furtversprechen-merris-offhand |
+| Furtversprechen · Rüstung von Mirve von den Neun Furtsteinen · Bruststück | legend-armor-furtversprechen-mirve-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-furtversprechen-mirve-armor |
+| Furtversprechen · Rüstung von Mirve von den Neun Furtsteinen · Schild | legend-armor-furtversprechen-mirve-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-furtversprechen-mirve-offhand |
+| Furtversprechen · Rüstung von Norvek der Salzsucher · Bruststück | legend-armor-furtversprechen-norvek-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-furtversprechen-norvek-armor |
+| Furtversprechen · Rüstung von Norvek der Salzsucher · Schild | legend-armor-furtversprechen-norvek-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-furtversprechen-norvek-offhand |
+| Furtversprechen · Rüstung von Orev der Kartenweber · Bruststück | legend-armor-furtversprechen-orev-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-furtversprechen-orev-armor |
+| Furtversprechen · Rüstung von Orev der Kartenweber · Schild | legend-armor-furtversprechen-orev-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-furtversprechen-orev-offhand |
+| Furtversprechen · Rüstung von Pelka der Farnschreiberin · Bruststück | legend-armor-furtversprechen-pelka-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-furtversprechen-pelka-armor |
+| Furtversprechen · Rüstung von Pelka der Farnschreiberin · Schild | legend-armor-furtversprechen-pelka-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-furtversprechen-pelka-offhand |
+| Furtversprechen · Rüstung von Rulgar aus dem Schattenzug · Bruststück | legend-armor-furtversprechen-rulgar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-furtversprechen-rulgar-armor |
+| Furtversprechen · Rüstung von Rulgar aus dem Schattenzug · Schild | legend-armor-furtversprechen-rulgar-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-furtversprechen-rulgar-offhand |
+| Furtversprechen · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-furtversprechen-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-furtversprechen-sanna-armor |
+| Furtversprechen · Rüstung von Sanna am Kupferseil · Schild | legend-armor-furtversprechen-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-furtversprechen-sanna-offhand |
+| Furtversprechen · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-furtversprechen-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-furtversprechen-skadi-armor |
+| Furtversprechen · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-furtversprechen-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-furtversprechen-skadi-offhand |
+| Furtversprechen · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-furtversprechen-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-furtversprechen-sorell-armor |
+| Furtversprechen · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-furtversprechen-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-furtversprechen-sorell-offhand |
+| Furtversprechen · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-furtversprechen-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-furtversprechen-tavin-armor |
+| Furtversprechen · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-furtversprechen-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-furtversprechen-tavin-offhand |
+| Furtversprechen · Rüstung von Torun der Pegler · Bruststück | legend-armor-furtversprechen-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-furtversprechen-torun-armor |
+| Furtversprechen · Rüstung von Torun der Pegler · Schild | legend-armor-furtversprechen-torun-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-furtversprechen-torun-offhand |
+| Furtversprechen · Rüstung von Tovik am Roten Stein · Bruststück | legend-armor-furtversprechen-tovik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-furtversprechen-tovik-armor |
+| Furtversprechen · Rüstung von Tovik am Roten Stein · Schild | legend-armor-furtversprechen-tovik-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-furtversprechen-tovik-offhand |
+| Furtversprechen · Rüstung von Vevin dem Grashüter · Bruststück | legend-armor-furtversprechen-vevin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-furtversprechen-vevin-armor |
+| Furtversprechen · Rüstung von Vevin dem Grashüter · Schild | legend-armor-furtversprechen-vevin-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-furtversprechen-vevin-offhand |
+| Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-furtversprechen-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-furtversprechen-yarro-armor |
+| Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-furtversprechen-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-furtversprechen-yarro-offhand |

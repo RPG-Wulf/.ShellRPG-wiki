@@ -1,6 +1,8 @@
 # Economy
 
-## Pangae · v0.32.0 im Entwicklungsstand
+[Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
+
+## Pangae · v0.33.0 im Entwicklungsstand
 
 `königreich` zeigt für die aktiven Berufe Vorräte, geplanten Ertrag und Bedarf je Schicht. Ist der Saldo negativ, beschaffe die fehlende Ware oder pausiere den Betrieb. Maschinen und ihre Pläne bleiben vom Handel ausgeschlossen. [Versorgung des Weilers](pangae-spielanleitung.md#vom-lager-zum-königreich)
 

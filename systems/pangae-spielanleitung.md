@@ -1,8 +1,8 @@
-# Pangae spielen · v0.32.0
+# Pangae spielen · v0.33.0
 
-**Entwicklungsstand.** Diese Anleitung beschreibt v0.32.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
+**Entwicklungsstand.** Diese Anleitung beschreibt v0.33.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
 
-[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Privattruhe](#wenn-das-gepäck-voll-ist) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
+[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Siedlungslager](#wenn-das-gepäck-voll-ist) · [Schafzucht](#werkzeuge-und-tierzucht) · [Identitäten](#häute-und-identitäten) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
 
 ## Deine Figur
 
@@ -86,13 +86,13 @@ Alle Völker können mitfliegen. Nur Dryaden weben Laubflügel und montieren das
 
 | Bauteil | Werkstatt | Zutaten im Spiel |
 | --- | --- | --- |
-| Ballonhülle | Weberei | 4 Leinen, 2 Papierbogen, 2 Kammgarn, 1 Harzleim |
+| Ballonhülle | Weberei | 4 Leinen, 2 Papierbogen, 2 Lastbänder, 2 Kammgarn, 1 Harzleim und eine wiederverwendbare Stahlnadel |
 | Tragkorb | Seilerei | 3 Bambus, 4 Fasern, 2 Hanf- und Flachstaue |
 | Heizkorb | Schmiede | 2 Eisenbarren, 4 Kupfernieten |
 | Linienballon | Maschinenhalle der Menschen | alle drei Bauteile, 2 Ledergurte, 2 Riemenbänder |
 | Raubballon | Maschinenhalle der Goblins | alle drei Bauteile, 1 Riemenband |
 
-`kette fehlt linienballon` oder `kette fehlt raubballon` berechnet die noch fehlenden Materialien. Nur das jeweilige Volk beherrscht die Endmontage. Diese Rezepte beschreiben Spielwaren.
+`kette fehlt linienballon` oder `kette fehlt raubballon` berechnet die noch fehlenden Materialien. Lege vorher den Rucksack an. Einschließlich Werkzeugen können 40 Stapel gleichzeitig anfallen. Nur das jeweilige Volk beherrscht die Endmontage. Diese Rezepte beschreiben Spielwaren.
 
 ### Hundert Inseln
 
@@ -103,8 +103,8 @@ Alle Völker können mitfliegen. Nur Dryaden weben Laubflügel und montieren das
 
 ### Weitere Ausrüstung
 
-* Für das **Fernglas** verbindet der Schmied zwei gefasste Fernrohre mit Kupfernieten und Leder. Für das **Stundenglas** brauchst du zwei Glaskolben, Sand, Holzstäbe und Kupfer. `stundenglas drehen` setzt nach zwölf Welttakten ein Zeitzeichen im Reisebuch.
-* Auf dem Festland kannst du gehen, mit `reiten p1` reiten oder mit `anspannen p1` ein geeignetes eigenes Pferd vor deinen **Pferdewagen** spannen. Er braucht vier Räder, Zuggeschirr, Balken, Bretter und Nägel. Der Wagen fährt in acht Takten pro Abschnitt. Ersetze `p1` durch die Kennung aus `stall`.
+* Für das **Fernglas** verbindet der Schmied zwei gefasste Fernrohre mit Kupfernieten und Leder. Für das **Stundenglas** brauchst du zwei Glaskolben, gesiebten und getrockneten Uhrensand, Holzstäbe und Kupfer. `stundenglas drehen` setzt nach zwölf Welttakten ein Zeitzeichen im Reisebuch.
+* Auf dem Festland kannst du gehen, mit `reiten p1` reiten oder mit `anspannen p1` ein geeignetes eigenes Pferd vor deinen **Pferdewagen** spannen. Er braucht vier Räder, zwei Achsen, eine Deichsel, Zuggeschirr, Balken, Bretter und Nägel. Der Wagen fährt in acht Takten pro Abschnitt. Ersetze `p1` durch die Kennung aus `stall`.
 * Das **Katapult** braucht ein Wurfgestell und ein Torsionsbündel, das **Trebuchet** ein Wurfgestell und ein Gegengewicht. `platz vertreiben katapult` verstärkt deinen Vorstoß gegen Wegelagerer um drei für einen Felsbrocken. `platz erobern trebuchet` bringt gegen eine fremde Fraktion fünf zusätzliche Punkte für zwei Felsbrocken. Ein normaler Vorstoß verbraucht keine Munition. Das Startkatapult am Flugplatz gehört zur Station.
 
 ## Vom Lager zum Königreich
@@ -127,7 +127,9 @@ Die Tabelle zeigt die Kosten des jeweiligen Ausbaus. Hausbau und Anwerbung komme
 
 ### Wer übernimmt welche Arbeit?
 
-Neben den drei Grundversorgern liefern Schmied, Alchemist und Flachsbauer Eisen, Kräuter und Fasern. Der Bildhauer verarbeitet Stein für einen Auftrag. Der Wachszieher braucht Wachs, Docht und Wachszieherei. Winzer, Weintraubenstampferin, Halblingsgärtner und Brauer versorgen Hof und Brauerei. Walfänger, Totengräber, Kleriker und Druide helfen bei besonderen Tätigkeiten. Der Kundschafter führt die Expeditionen.
+Zur Wahl stehen **23 Spezialisten**. Holzfäller, Bergarbeiter und Bauer liefern die Grundversorgung. Hanfbauer, Seiler, Wagner, Papiermacher, Schäfer und Klosterbrauer ergänzen die Werkstätten. Der Hanfbauer braucht eine Sichel, der Seiler drei Litzen und ein Seilerrad. Der Schäfer in der Schäferei schert alle schurreifen Tiere mit einer Schafschere. Der Klosterbrauer prüft neben den Zutaten auch den Sockel der Abtei.
+
+Außerdem liefern Schmied, Alchemist und Flachsbauer Eisen, Kräuter und Fasern. Der Bildhauer verarbeitet Stein für einen Auftrag. Der Wachszieher braucht Wachs, Docht und Wachszieherei. Winzer, Weintraubenstampferin, Halblingsgärtner und Brauer versorgen Hof und Brauerei. Walfänger, Totengräber, Kleriker und Druide helfen bei besonderen Tätigkeiten. Der Kundschafter führt die Expeditionen.
 
 ## Vom Erz zur Ausrüstung
 
@@ -155,9 +157,11 @@ Für Felle baust du mit `gebiet bau jaeger` einen Jagdbetrieb. `werk jäger fuch
 
 ## Wenn das Gepäck voll ist
 
-Ein Stapel derselben Ware belegt einen Platz. Du hast **24 Plätze**, mit angelegtem Rucksack **48**. Gold und Grundvorräte zählen separat. Die Privattruhe im eigenen Bezirk öffnet ab dem Weiler mit **32 Plätzen**. Jede dort aufgestellte Holzkiste erweitert sie um weitere 32.
+Ein Stapel derselben Ware belegt einen Platz. Du hast **24 Plätze**, mit angelegtem Rucksack **48**. Gold und Grundvorräte zählen separat.
 
-Neue Stapel landen bei Platzmangel zuerst in der Privattruhe, danach in der Abholung. Es findet kein automatischer Verkauf statt. Mit `lager` siehst du die Bestände. In der Webansicht kannst du die Ware auswählen und vor der Entscheidung **Verwendung** öffnen.
+Vor dem Weiler landen neue Stapel bei Platzmangel in der Abholung. **Weiler, Burg, Festung und Königreich haben unbegrenzte Lagerplätze.** Alte Truheninhalte erscheinen dort automatisch. Holzkisten dienen als Möbel. `lager` zeigt die Bestände und die Abholung. Ein Verkauf erfordert deine Entscheidung.
+
+Jedes eigene Gebäude hat ein getrenntes, unbegrenztes Inventar. Wähle im eigenen Bezirk unter **Gepäck und Lager** das Gebäude. `lager brauerei` zeigt seinen Inhalt. `lager brauerei ein honey 3` nimmt drei Honig aus dem Gepäck, `lager brauerei aus honey` holt einen zurück. `lager brauerei hin honey` schiebt einen aus dem Siedlungslager in den Betrieb. `lager brauerei zurueck honey` macht den Weg umgekehrt. `lager brauerei herstellen zwergenmet` nutzt den Bestand der Brauerei und legt das Ergebnis dort ab. Das persönliche Handwerk verwendet weiter das Gepäck und deine Grundvorräte.
 
 | Ziel | Befehl |
 | --- | --- |
@@ -169,7 +173,30 @@ Neue Stapel landen bei Platzmangel zuerst in der Privattruhe, danach in der Abho
 
 Ohne eigenen Sitz kannst du Lieferungen unterwegs abholen. Nach der Gründung kannst du sie im eigenen Bezirk abholen. Angelegte, geprägte und verfluchte Ausrüstung bleibt bei dir. Überzählige Stapel in alten Spielständen bleiben erhalten. Schaffe Platz, bevor du weitere Stapel entnimmst.
 
+## Werkzeuge und Tierzucht
+
+* **Schmiede**. Für Schafschere, Sichel, Sense und viele Waffen brauchst du Amboss, Schmiedezange, Schmiedehammer und Esse. Baue zuerst den Blasebalg aus Brettern, Leder und Nieten. `kette fehlt esse` zeigt die Ofenbauteile. Die Werkzeuge bleiben erhalten. `acker ernten 1` benötigt bei Getreide eine Sense oder Sichel, `acker dreschen weizen` den Dreschflegel.
+* **Schäferei**. Suche Wildschafe zu Fuß in Steppe, Hügeln, Gebirge, Frostheide oder am Pass. Nutze `zaehmen wildschaf` dreimal auf demselben Feld mit jeweils einem Vorrat und mindestens einem Welttakt Abstand. Wiederhole die Annäherung für das zweite Tier. Zahme Tiere sind das Gründerpaar.
+* **Nachzucht**. Errichte `gebiet bau schaeferei`. `hof wildschaf zucht` kostet eine Portion Zuchtfutter aus Gerste und Treber. Wähle dreimal über je zehn Welttakte die ruhige Linie. Die Schäferei kreuzt fremde Weidelinien ein. `hof wildschaf aufnehmen` bringt ein Hausschaf in den Stall. Ist er voll, wartet es. Zwei Hausschafe vermehren sich bis zur Grenze von zwölf. `hof scheren` ist erstmals nach sechs Takten mit einer Schafschere möglich.
+* **Hanf und Flachs**. `hof saeen hanf` liefert Faserhanf. Röste ihn mit Wasser und trenne mit Breche und Hechel Langfasern und Werg. Die Spindel braucht einen Stab und einen gebrannten Wirtel. Spinne Langhanf zu Garn und schlage in der Seilerei drei Litzen zum Seil. Mit Leinengarn entsteht Schiffstau. `hof saeen flachs`, `acker spinnen` und `acker weben` führen über die Spindel zum Webstuhl.
+* **Wagnerei**. Verbinde Nabe, Speichensatz und Felgenkranz mit einem eisernen Radreifen. Zwei Räder und eine Achse tragen den Marktkarren, vier Räder und zwei Achsen den Pferdewagen.
+* **Schreibstube**. Mische Werg mit Flachsfasern zu Hadern. Die Papiermühle schlägt sie mit Wasser zu Brei, schöpft nasse Bogen und presst sie mit Leim zu Schreibpapier. Schneide mit dem Reisemesser Schreibfedern aus einem Kielbündel. Für Abschriften brauchst du Feder, Tintenfass, Bogen, Tinte und Einband. Der Mörser hilft bei Eisengallus-, Ruß-, Tang- und Schilftinte. Prüfe deinen Bezug mit `kette fehlt iron-gall-ink`.
+
 ## Ernte und Brauerei
+
+### Siegel und Herkunft
+
+1. Errichte `gebiet bau brauerei`. Jede Stadtbrauerei trägt den Namen ihres Sitzes. `rezepte brauerei` zeigt die eigene Rezeptgruppe. Ein Küchenauftrag verarbeitet kein Braurezept.
+2. Plane `kette fehlt urkunde-zwergenmet`. Im Skriptorium werden Papier, Ruß, Schreibgummi und Bienenwachs mit Feder, Tintenfass, Mörser und Stempel zur gesiegelten Urkunde. `brauerei sockeln zwergenmet` setzt sie ein. Ein Wechsel gibt die bisherige Urkunde zurück. `brauerei entsockeln` leert den Sockel.
+3. `brauen zwergenmet` braucht drei Honig, zwei Wasser, ein Gerstenmalz, eine Hefe und eine Glasflasche. Brau- und Gärfass bleiben erhalten. Nur wenn dein Sitz Eisenberg heißt und du dort dieses Rezept verwendest, entsteht **Eisenbergs Zwergenmet**. So ergeben sich in Raukamm **Raukammer Malzbier** und in Bruchtal **Bruchtals Hopfenbier**, jeweils erst nach dem entsprechenden Sud. Die Beispielsorte ist keine Vorgabe für den Ort.
+4. `hof saeen gerste` und `brauerei maelzen` liefern Malz. Stelle mit Mühlstein, Maischbottich und Läuterbottich Schrot, Maische und Würze her. Treber wird Schaffutter oder Brot. `hof saeen hopfen` liefert Dolden. `brauerei brauen` beauftragt den Hof mit der gesockelten Sorte. Für Auenbier gilt `brauerei sockeln field-beer`.
+5. `gebiet bau abtei` errichtet ein Ordenshaus mit eigener Klosterbrauerei. Es trägt den Namen eines Schutzpatrons und einen Ortsbeinamen. `abtei sockeln abteibier` verlangt die eigene Urkunde im Gepäck. `abtei herstellen abteibier` benötigt Gerstenmalz, Wasser, Hopfen, Klosterhefe, Flasche und beide Fässer. Der städtische Sockel bleibt frei für eine andere Sorte.
+
+### Rezeptblätter
+
+In der Bibliothek findet `rezept suchen` für ein Gold ein Blatt. Mit `rezept studieren treberbrot` wählst du für zwei Gold gezielt eine Abschrift. Zwischen Besuchen liegen sechs Welttakte. `rezept lernen treberbrot` verbraucht eine Abschrift dauerhaft. Weitere Exemplare kannst du auf einem geöffneten NSC-Markt mit `verkaufe rezept-treberbrot` für ein Gold abgeben. Auch Honiglaib, Kräuterkäse, Reisekeks und Wollmantel haben solche Blätter. Die Grundrezepte bleiben frei verfügbar. Gesiegelte Sorten und geheiligte Technik folgen eigenen Regeln.
+
+### Obst, Wein und Rum
 
 `obst` durchsucht die Früchte. `ernte Apfel`, `kochen Apfel` und `keltern Apfel` führen vom Fund zur Speise oder zum Fruchtwein. Manche Arten eignen sich nur für die Küche. Prüfe mit `verwendung` auch Kerne, Schalen und Trester.
 
@@ -220,7 +247,17 @@ Schmelze die Metalle an den im Bauplan genannten Orten. Für Titan brauchst du d
 
 Errichte `gebiet bau maschinenhalle`. Montiere die Maschine etwa mit `herstellen lotkaefer` und setze sie mit `gebiet aufstellen lotkaefer` ein. `bewohner` führt sie als Maschine. Der Aderläufer erhöht den örtlichen Abbau um eine Einheit, der Lotkäfer verkürzt neue Reisen und der Wächter verstärkt die Verteidigung um eins.
 
+## Häute und Identitäten
+
+Im Flussland kannst du ab Stufe zwei mit `jagen furtraeuber` einen menschlichen Gegner suchen. Nach einem Sieg erhältst du Menschenhaut, Kleidung, Schuhe, eine wechselnde Geldbörse und Reiseproviant. Kakaobohnen werden im Mörser mit Feuerholz zu Kakaomasse und mit Rohrzucker zu einem Schokoriegel. Orkgruppen liefern Orkhaut, der besiegte Risswirt Dämonenhaut.
+
+Entscheide vor dem Gerben. `gerben ork` verarbeitet eine rohe Orkhaut mit Salz zu orkischem Leder. `leder schneiden ork` liefert zwei Lederstücke. Eine gegerbte Haut hat ihre Gestalt verloren.
+
+Als Hautwechsler kannst du mit `wandel praegen orkhaut` eine rohe Haut für eine dauerhafte Identität verbrauchen. `menschenhaut` und `daemonenhaut` funktionieren ebenso. Alternativ bringt `wandel tauschen orkhaut` zwei Vorräte. `wandel archiv` zeigt bis zu 50 Identitäten. Im Spiegelhaus unter **Spionage und Spiegelwasser** siehst du die Namen und Gesichter. Beim Wechsel ändern sich der Anzeigename und das Porträt. Für Dämonenhaut zeigt das Porträt einen Dämon im Wirt. `wandel annehmen 1` kostet sechs Ausdauer. `wandel ablegen` bewahrt die Gestalt für später auf. Bei einer misslungenen Spionage wird nur die enttarnte Identität unbrauchbar. `wandel vergessen 1` entfernt sie unwiderruflich. Fähigkeiten, Herkunft, Eigentum und Fahndung bleiben an die Figur gebunden.
+
 ## Die Anderwelt
+
+Mit `ritual ausfuehren schutzgeist rufen` kannst du ein gelerntes Ritual in einer Aktion vollziehen. Der Befehl prüft die Buchseite, die Gabe, ein eventuell nötiges Schattenopfer, Ort, Zeit, Ziel und Mana. Die Figur zieht den Kreis, spricht die Formel und verbraucht die Zutaten einmal. Ein vorbereiteter Kreis wird separat abgeschlossen oder mit `ritual abbrechen` aufgehoben.
 
 Ein Nekromant kann die Toten befragen, die Ruhe eines Friedhofs stören oder ihn schützen. Ein Dämon tritt durch einen Wirt auf. Das Porträt allein löst keine Besessenheit aus. Überlege vor dem Pakt, ob du die nächste Begegnung mit Magie oder im Gespräch lösen willst.
 
@@ -241,5 +278,5 @@ Nacht gilt von 22 bis vor 9 Uhr. Die Dämmerung für den Wirtebann reicht von 5 
 
 - **Erkundung** – Mit `land` prüfst du den Ort. Im Wald kannst du ein Holzfällerlager bauen. Mit `beobachten` ergänzt du unter Tage dein Höhlenbuch. `bestiarium` zeigt das Feldbuch.
 - **Geschichte** – `glocke classes` führt zur ersten Entscheidung in „Die versunkene Glocke“. `glocke alle` zeigt den Fortschritt. Jede der 18 Entscheidungen gilt einmal.
-- **Handel und Zeit** – `handel` zeigt den örtlichen Markt. Die Geschäfte öffnen um 9 Uhr und schließen um 22 Uhr. Behalte unbekannte Funde bis zur nächsten Öffnung in deiner Privattruhe.
+- **Handel und Zeit** – `handel` zeigt den örtlichen Markt. Die Geschäfte öffnen um 9 Uhr und schließen um 22 Uhr. Behalte unbekannte Funde bis zur nächsten Öffnung im Siedlungslager.
 - **Darstellung** – **Javascript deaktivieren** schaltet die visuellen Effekte im Spiel ab. Die Spielbefehle bleiben verfügbar.

@@ -7,7 +7,9 @@
 ║  /_/\\   U N R O L L E D   S C R O L L                            /\_\     ║
 ║  \_\/____________________________________________________________\/_/     ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
-# ShellRPG-wiki · v0.10.0
+# ShellRPG-wiki · v0.11.0
+
+[Goods and recipes](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md)
 
 ## 1. Description
 
@@ -24,7 +26,7 @@
 
 The actual content navigation starts in [`index.md`](index.md). That page provides the Wikipedia-like table of contents with logically grouped content pages.
 
-## Pangae · v0.32.0 development guide
+## Pangae · v0.33.0 development guide
 
 Read the [German player guide](systems/pangae-spielanleitung.md) for portraits, the optional 24-hour transformation, coastal trade, equipment, private storage, the settlement economy, expeditions and rituals. Check the version of your world before using new commands.
 

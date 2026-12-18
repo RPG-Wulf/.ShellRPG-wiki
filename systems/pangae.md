@@ -1,13 +1,18 @@
 # Pangae
 
+[Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
+
 [Interaktive Weltkarte](/pangae/) · [Klassische Welt](/world/) · [Charaktere](/)
 
 ## Einstieg in die Welt
 
-Die [Spielanleitung für Pangae v0.32.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+Die [Spielanleitung für Pangae v0.33.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
 
 | Spielerfrage | Weg im Spiel |
 | --- | --- |
+| Wie belege ich den Brauereisockel? | [Siegel und Herkunft](pangae-spielanleitung.md#siegel-und-herkunft) |
+| Wie wird ein Wildschaf zum Hausschaf? | [Werkzeuge und Tierzucht](pangae-spielanleitung.md#werkzeuge-und-tierzucht) |
+| Wie wechsle ich meine Gestalt? | [Häute und Identitäten](pangae-spielanleitung.md#häute-und-identitäten) |
 | Wo starten Ballons und Gleiter? | [Luftwege, Fahrpreise und Seeatlas](pangae-spielanleitung.md#luftwege-und-inseln) |
 | Wie erreiche ich eine andere Küste? | [Häfen und Handelsfahrten](pangae-spielanleitung.md#vier-kontinente-und-acht-häfen) |
 | Wann verwandelt sich meine Figur? | [Die ersten 24 Stunden](pangae-spielanleitung.md#die-ersten-24-stunden) |

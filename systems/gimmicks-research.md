@@ -1,6 +1,6 @@
 # Weitere Spiel-Features und Gimmicks
 
-## Pangae · v0.32.0 im Entwicklungsstand
+## Pangae · v0.33.0 im Entwicklungsstand
 
 Der Kundschafter kann Keldrun, Veyr und Orunthal erforschen. Pro Rückkehr lernt der Trupp einen neuen Bauplan, bis die drei Schichten der Ruine erschlossen sind. `forschung` zeigt die Rückkehr und die bekannten Wege. [Expeditionen und Zwergenmechanik](pangae-spielanleitung.md#verschollene-reiche)
 

@@ -1,6 +1,6 @@
 # Weltkarte — 4096×4096 Chunk-Welt
 
-## Pangae · v0.32.0 im Entwicklungsstand
+## Pangae · v0.33.0 im Entwicklungsstand
 
 Zu jedem der vier Segelflugplätze gehören drei Flugziele. Auf den acht Ballonplätzen wählen Menschen eine sichere Linie, Goblins einen riskanten Raubzug. Die 100 Inseln erreichst du nur von der Küstenmole mit einem eigenen Schiff. [Reisebefehle und Baupläne](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 

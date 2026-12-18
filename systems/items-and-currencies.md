@@ -1,10 +1,12 @@
 # Items, Währungen und Edelsteine
 
-## Pangae · v0.32.0 im Entwicklungsstand
+[Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
+
+## Pangae · v0.33.0 im Entwicklungsstand
 
 Dein eigenes Fernglas zeigt mit `fernglas 5` die Aussicht auf einen Fund. Ein Stundenglas gibt nach zwölf Takten ein Zeitzeichen. Mit einem eigenen Linienballon sparen Menschen die drei Gold Fahrpreis. [Reisebefehle und Baupläne](pangae-spielanleitung.md#luftwege-und-inseln)
 
-Der Rucksack erhöht das Gepäck von 24 auf 48 Stapel. Die Privattruhe hat ab dem Weiler 32 Plätze. Jede im Schuppen aufgestellte Holzkiste bringt 32 weitere. Gold und Grundvorräte zählen getrennt. [Gepäck verwalten](pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
+Der Rucksack erhöht das Gepäck von 24 auf 48 Stapel. Ab dem Weiler bis zum Königreich bleibt das Siedlungslager unbegrenzt. Jedes eigene Gebäude hat ein eigenes Inventar. Gold und Grundvorräte zählen getrennt. [Gepäck verwalten](pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
 
 ---
 

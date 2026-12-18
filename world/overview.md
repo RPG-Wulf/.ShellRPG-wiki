@@ -1,6 +1,6 @@
 # Weltüberblick — Slice-Region
 
-## Pangae · v0.32.0 im Entwicklungsstand
+## Pangae · v0.33.0 im Entwicklungsstand
 
 Pangae beginnt auseinanderzubrechen. Von Ardenor führen noch drei Landengen nach Dornwold, Isenmark und Sonnenried. Die Küstenhäfen tauschen Güter aus. Die alten Passstraßen verbinden die Länder weiterhin. [Heimat und Provinzen](../systems/pangae-spielanleitung.md#deine-figur)
 

@@ -1,6 +1,8 @@
 # Städtebau-Designpaket
 
-## Pangae · v0.32.0 im Entwicklungsstand
+[Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
+
+## Pangae · v0.33.0 im Entwicklungsstand
 
 Nach `gebiet gruenden Hafenlicht` führen `stadt bauen haus` und `stadt ausbau` zum ersten Weiler. Weitere Häuser schaffen Plätze für Bürger. Über Burg und Festung gelangst du zum Schloss. [Alle vier Ausbauschritte und Kosten](pangae-spielanleitung.md#vom-lager-zum-königreich)
 

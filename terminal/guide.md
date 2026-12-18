@@ -1,6 +1,8 @@
 # Terminal-Guide
 
-## Pangae · v0.32.0 im Entwicklungsstand
+[Waren und Rezepte](../systems/rezepte/README.md) · [Betriebe und Bedarf](../systems/rezepte/betriebe.md) · [Rituale und Befehle](../systems/rezepte/aktionen.md)
+
+## Pangae · v0.33.0 im Entwicklungsstand
 
 `flugplatz` und `ballon` zeigen die Startorte. Für einen Segelflug probiere `gehe zu Eschenkrone` und nach der Ankunft `fliegen Reifgrat`. An einer Mole führt `insel reise 5` mit eigenem Schiff auf die fünfte Insel, `insel zurück` bringt dich heim. [Luftwege und Seeatlas](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 

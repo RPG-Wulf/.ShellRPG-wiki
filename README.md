@@ -1,8 +1,10 @@
-# ShellRPG-wiki · v0.10.0
+# ShellRPG-wiki · v0.11.0
+
+[Waren und Rezepte](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md)
 
 Deutsch · [English](README.en.md) · [Inhaltsverzeichnis](index.md)
 
-## Pangae · Spielanleitung für v0.32.0
+## Pangae · Spielanleitung für v0.33.0
 
 **Entwicklungsstand.** Die Versionsnummer des Wikis ist unabhängig von der Spielversion. Prüfe beim Einstieg, welchen Stand deine Spielwelt anbietet.
 
@@ -10,7 +12,7 @@ Deutsch · [English](README.en.md) · [Inhaltsverzeichnis](index.md)
 - [Gleiter, Ballons und 100 Inseln](systems/pangae-spielanleitung.md#luftwege-und-inseln)
 - [Vom ersten Wohnhaus zum Königreich](systems/pangae-spielanleitung.md#vom-lager-zum-königreich)
 - [Rüstung, Rucksack und beschlagene Holzkiste herstellen](systems/pangae-spielanleitung.md#vom-erz-zur-ausrüstung)
-- [Volles Gepäck, Abholung und Privattruhe](systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
+- [Volles Gepäck, Abholung und Siedlungslager](systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
 - [Früchte, Wein, Grappa und Rum](systems/pangae-spielanleitung.md#ernte-und-brauerei)
 - [Freie Dörfer, Suchtrupps und Maschinen](systems/pangae-spielanleitung.md#verschollene-reiche)
 - [Nekromantie, Dämonen und Rituale](systems/pangae-spielanleitung.md#die-anderwelt)

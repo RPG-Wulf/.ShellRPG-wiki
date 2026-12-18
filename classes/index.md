@@ -1,6 +1,6 @@
 # Klassen
 
-## Pangae · v0.32.0 im Entwicklungsstand
+## Pangae · v0.33.0 im Entwicklungsstand
 
 Kampfklasse, Startberuf und Herkunft sind getrennte Entscheidungen. Ein Holzfäller kann beispielsweise Nekromant sein. Wähle zwischen fünf Startberufen und verteile 18 Punkte einzeln. Der frühere Democharakter ist keine Vorgabe für neue Figuren. [Herkunft, Beruf und Infektion](../systems/pangae-spielanleitung.md#deine-figur)
 
