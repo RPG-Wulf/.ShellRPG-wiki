@@ -1,6 +1,8 @@
 # Crafting, Socketing, Enchanting, Seelenstein-Schmiede
 
-## Pangae · v0.31.0 im Entwicklungsstand
+## Pangae · v0.32.0 im Entwicklungsstand
+
+Die Weberei fertigt die Ballonhülle, die Seilerei den Tragkorb und die Schmiede den Heizkorb. `kette fehlt linienballon` und `kette fehlt raubballon` zeigen auch alle Vorstufen. Nur Dryaden fertigen Laubflügel und Segelflugzeuge. [Reisebefehle und Baupläne](pangae-spielanleitung.md#luftwege-und-inseln)
 
 Nutze `kette` für die vollständige Stückliste, `kette fehlt` für den Restbedarf und `verwendung` für Folgeschritte. `kette fehlt rucksack` plant auch Schnallen, Leder, Nieten und Riemen ein. [Vom Erz zur Ausrüstung](pangae-spielanleitung.md#vom-erz-zur-ausrüstung) · [Wein und Trester](pangae-spielanleitung.md#ernte-und-brauerei)
 

@@ -1,6 +1,6 @@
 # FAQ
 
-## Pangae · v0.31.0 im Entwicklungsstand
+## Pangae · v0.32.0 im Entwicklungsstand
 
 ### Warum sehe ich einen Befehl aus der Anleitung nicht?
 

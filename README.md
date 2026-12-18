@@ -1,12 +1,13 @@
-# ShellRPG-wiki · v0.9.0
+# ShellRPG-wiki · v0.10.0
 
 Deutsch · [English](README.en.md) · [Inhaltsverzeichnis](index.md)
 
-## Pangae · Spielanleitung für v0.31.0
+## Pangae · Spielanleitung für v0.32.0
 
 **Entwicklungsstand.** Die Versionsnummer des Wikis ist unabhängig von der Spielversion. Prüfe beim Einstieg, welchen Stand deine Spielwelt anbietet.
 
 - [Figur erstellen, Herkunft wählen und die ersten 24 Stunden überstehen](systems/pangae-spielanleitung.md)
+- [Gleiter, Ballons und 100 Inseln](systems/pangae-spielanleitung.md#luftwege-und-inseln)
 - [Vom ersten Wohnhaus zum Königreich](systems/pangae-spielanleitung.md#vom-lager-zum-königreich)
 - [Rüstung, Rucksack und beschlagene Holzkiste herstellen](systems/pangae-spielanleitung.md#vom-erz-zur-ausrüstung)
 - [Volles Gepäck, Abholung und Privattruhe](systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)

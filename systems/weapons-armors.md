@@ -1,6 +1,8 @@
 # Waffen- und Rüstungsfamilien
 
-## Pangae · v0.31.0 im Entwicklungsstand
+## Pangae · v0.32.0 im Entwicklungsstand
+
+Auf einem Rohstoffplatz nutzt du das Katapult gegen Wegelagerer und das Trebuchet gegen fremde Fraktionen. Nur wenn du die Maschine beim Vorstoß ausdrücklich wählst, verbrauchst du Felsbrocken. [Reisebefehle und Baupläne](pangae-spielanleitung.md#luftwege-und-inseln)
 
 Fertige vor der Montage einen Ledergurt und zwei Riemenbänder. Das gilt auch für Fellrüstungen. Legendäre Fundrüstungen werden beim ersten Anlegen angepasst. `kette fehlt iron-plate` zeigt die Einzelteile eines Eisenpanzers. [Werkstätten und Mengen](pangae-spielanleitung.md#vom-erz-zur-ausrüstung)
 

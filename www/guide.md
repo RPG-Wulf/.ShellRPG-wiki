@@ -1,6 +1,8 @@
 # WWW-Guide
 
-## Pangae · v0.31.0 im Entwicklungsstand
+## Pangae · v0.32.0 im Entwicklungsstand
+
+Auf der Karte öffnet **Luftwege und Inseln** die Buchung und den Seeatlas. Vor dem Einstieg absteigen. Dein Standort bestimmt, welche Reisen du buchen kannst. [Reisebefehle und Baupläne](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 
 Die Spielanleitung im Portal ist ohne Anmeldung verfügbar. Bei der Erstellung verteilt jeder Klick auf **+** einen einzelnen Punkt. Im Spiel kannst du unter **Aktionen → Produktion** eine Warenkette verfolgen. **Javascript deaktivieren** schaltet die visuellen Effekte ab. [Einstieg und weitere Spielhilfen](../systems/pangae-spielanleitung.md)
 

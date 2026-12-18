@@ -1,6 +1,8 @@
 # Terminal-Guide
 
-## Pangae · v0.31.0 im Entwicklungsstand
+## Pangae · v0.32.0 im Entwicklungsstand
+
+`flugplatz` und `ballon` zeigen die Startorte. Für einen Segelflug probiere `gehe zu Eschenkrone` und nach der Ankunft `fliegen Reifgrat`. An einer Mole führt `insel reise 5` mit eigenem Schiff auf die fünfte Insel, `insel zurück` bringt dich heim. [Luftwege und Seeatlas](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 
 Starte gesund mit `create mensch mage`. `werte` zeigt deine Figur, `berufe` die Startberufe. Suche eine freie Siedlung mit `werft` und `gehe zu Frostkai`. `kette fehlt holzkiste` berechnet die fehlenden Bauteile. [Befehle und vollständige Beispiele](../systems/pangae-spielanleitung.md)
 

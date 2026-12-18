@@ -1,8 +1,8 @@
-# Pangae spielen · v0.31.0
+# Pangae spielen · v0.32.0
 
-**Entwicklungsstand.** Diese Anleitung beschreibt v0.31.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
+**Entwicklungsstand.** Diese Anleitung beschreibt v0.32.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
 
-[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Küsten](#vier-kontinente-und-acht-häfen) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Privattruhe](#wenn-das-gepäck-voll-ist) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
+[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Privattruhe](#wenn-das-gepäck-voll-ist) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
 
 ## Deine Figur
 
@@ -59,6 +59,53 @@ Ohne ausdrückliche Wahl beginnst du gesund. Nur bei der Erschaffung kannst du *
 | Sonnenried | Sonnenkai · Rohrzucker | Seidenbucht · Bambus |
 
 Reise mit `gehe zu Frostkai` zur Mole. `werft` zeigt verfügbare Schiffe. Baue eines mit `werft bau <Schiff-ID>`. Halte Schiffsnieten und eine Nahrung bereit und schicke das Schiff mit `werft handel <Schiff-ID> Sonnenkai` los. Nach der Rückkehr erhältst du mit `werft ertrag` das Schiff und Rohrzucker. Für Fangfahrten gibt es `werft ausfahrt <Schiff-ID>`. Unterwegs bleibt das Schiff bei der Mannschaft.
+
+## Luftwege und Inseln
+
+Öffne unter der Karte **Luftwege und Inseln**. Dort siehst du die erreichbaren Plätze, die Gleiter in den Hangars und den Seeatlas. Wähle **Zum Platz gehen** oder gib zum Beispiel `gehe zu Eschenkrone` ein. Warte die Ankunft ab. Beende laufende Aufgaben und Automatik und steige vor dem Einsteigen mit `absitzen` ab.
+
+| Land | Segelflugplatz | Ballonplätze |
+| --- | --- | --- |
+| Ardenor | Eschenkrone | Schilfturm und Westwind |
+| Isenmark | Reifgrat | Schneeglocke und Walwacht |
+| Dornwold | Dornsporn | Torfkranz und Marschlicht |
+| Sonnenried | Sonnenast | Goldstaub und Seidenhain |
+
+### Gleiter der Dryaden
+
+`flugplatz` zeigt die Hangars. In Eschenkrone hast du genau drei Ziele. Wähle beispielsweise `fliegen Reifgrat`. Das Wurzelkatapult startet einen Gleiter. Nach vier Welttakten steht er am Ziel für die nächste Person bereit. Jeder Hangar beginnt mit **100 Gleitern**. Wenn er leer ist, warte auf einen Rückflug oder eine Lieferung. Eine laufende Fahrt kannst du mit `status` verfolgen. Die Reise bleibt nach dem Abmelden gebucht.
+
+Alle Völker können mitfliegen. Nur Dryaden weben Laubflügel und montieren das Segelflugzeug in der Schreinerei. `kette fehlt segelflugzeug` berücksichtigt den Zukauf von Holzkohle. Mit `flugplatz liefern` übergibt eine Dryade einen Gleiter aus ihrem Gepäck an den örtlichen Hangar. Die vier Reisenden des Stadtadels fliegen ausschließlich mit diesen Gleitern. Sie nehmen alle 48 Welttakte denselben Bestand in Anspruch wie du. Bei einem leeren Hangar warten sie.
+
+### Heißluftballons
+
+`ballon` zeigt die Plätze. An jedem Platz kannst du einen der sieben anderen ansteuern. Eine Fahrt dauert acht Welttakte.
+
+* **Menschen** fahren mit der sicheren Werkslinie. Reise zu Schneeglocke und wähle `ballon reise Walwacht`. Die Mannschaft prüft den Ballon und übernimmt die Fahrt für drei Gold. Mit eigenem Linienballon entfällt der Fahrpreis.
+* **Goblins** benötigen einen Raubballon und pro Start ein Feuerholz. `ballon einbruch Walwacht` ist von 22 bis vor 9 Uhr Berliner Zeit möglich, `ballon ueberfall Walwacht` rund um die Uhr. Bei jedem Start besteht ein Risiko von 25 Prozent. Bei einer Notlandung bleibst du am Startplatz, verlierst den Ballon und bis zu acht Ausdauer. Bei Erfolg landest du am Ziel, behältst den Ballon und erbeutest fünf oder acht Gold aus der Stadtkasse. Die Wache sucht dich. `justiz` zeigt die Anklage. Das Eigentum anderer Spieler bleibt unberührt.
+
+| Bauteil | Werkstatt | Zutaten im Spiel |
+| --- | --- | --- |
+| Ballonhülle | Weberei | 4 Leinen, 2 Papierbogen, 2 Kammgarn, 1 Harzleim |
+| Tragkorb | Seilerei | 3 Bambus, 4 Fasern, 2 Hanf- und Flachstaue |
+| Heizkorb | Schmiede | 2 Eisenbarren, 4 Kupfernieten |
+| Linienballon | Maschinenhalle der Menschen | alle drei Bauteile, 2 Ledergurte, 2 Riemenbänder |
+| Raubballon | Maschinenhalle der Goblins | alle drei Bauteile, 1 Riemenband |
+
+`kette fehlt linienballon` oder `kette fehlt raubballon` berechnet die noch fehlenden Materialien. Nur das jeweilige Volk beherrscht die Endmontage. Diese Rezepte beschreiben Spielwaren.
+
+### Hundert Inseln
+
+1. `inseln 1` bis `inseln 10` blättern durch den Seeatlas. Mit einem Fernglas verrät `fernglas 5`, ob eine Insel bewohnt ist und was du dort finden kannst. 58 Inseln sind verlassen, auf 42 triffst du Bewohner.
+2. Reise etwa mit `gehe zu Frostkai` zur Mole. Du brauchst ein eigenes Schiff und eine Nahrung für Hin- und Rückfahrt. Hole eine laufende Werftfahrt zuerst mit `werft ertrag` zurück.
+3. `insel reise 5` nimmt ein verfügbares Schiff. Mit `insel reise 5 <Schiff-ID>` bestimmst du es selbst. Die Reisezeit hängt von der Entfernung ab. Das Schiff bleibt für dich reserviert.
+4. `insel erkunden` bringt jeder Figur einmal pro Insel einen Fund. `insel zurück` bringt dich und dein Schiff auch ohne weitere Nahrung zur Ausgangsmole. Die Inseln haben keine Land-, Portal- oder Flugverbindung.
+
+### Weitere Ausrüstung
+
+* Für das **Fernglas** verbindet der Schmied zwei gefasste Fernrohre mit Kupfernieten und Leder. Für das **Stundenglas** brauchst du zwei Glaskolben, Sand, Holzstäbe und Kupfer. `stundenglas drehen` setzt nach zwölf Welttakten ein Zeitzeichen im Reisebuch.
+* Auf dem Festland kannst du gehen, mit `reiten p1` reiten oder mit `anspannen p1` ein geeignetes eigenes Pferd vor deinen **Pferdewagen** spannen. Er braucht vier Räder, Zuggeschirr, Balken, Bretter und Nägel. Der Wagen fährt in acht Takten pro Abschnitt. Ersetze `p1` durch die Kennung aus `stall`.
+* Das **Katapult** braucht ein Wurfgestell und ein Torsionsbündel, das **Trebuchet** ein Wurfgestell und ein Gegengewicht. `platz vertreiben katapult` verstärkt deinen Vorstoß gegen Wegelagerer um drei für einen Felsbrocken. `platz erobern trebuchet` bringt gegen eine fremde Fraktion fünf zusätzliche Punkte für zwei Felsbrocken. Ein normaler Vorstoß verbraucht keine Munition. Das Startkatapult am Flugplatz gehört zur Station.
 
 ## Vom Lager zum Königreich
 

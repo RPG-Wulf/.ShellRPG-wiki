@@ -4,10 +4,11 @@
 
 ## Einstieg in die Welt
 
-Die [Spielanleitung für Pangae v0.31.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+Die [Spielanleitung für Pangae v0.32.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
 
 | Spielerfrage | Weg im Spiel |
 | --- | --- |
+| Wo starten Ballons und Gleiter? | [Luftwege, Fahrpreise und Seeatlas](pangae-spielanleitung.md#luftwege-und-inseln) |
 | Wie erreiche ich eine andere Küste? | [Häfen und Handelsfahrten](pangae-spielanleitung.md#vier-kontinente-und-acht-häfen) |
 | Wann verwandelt sich meine Figur? | [Die ersten 24 Stunden](pangae-spielanleitung.md#die-ersten-24-stunden) |
 | Wie komme ich vom Erz zur Truhe? | [Schmiede und Werkstatt](pangae-spielanleitung.md#vom-erz-zur-ausrüstung) |

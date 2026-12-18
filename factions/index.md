@@ -1,6 +1,6 @@
 # Fraktionen
 
-## Pangae · v0.31.0 im Entwicklungsstand
+## Pangae · v0.32.0 im Entwicklungsstand
 
 Wissen über Maschinen ist für die Völker heilig. Suchtrupps erforschen alte Ruinen selbst. Kein Markt verkauft diese Baupläne. Freihalm, Wattlicht und Bruchsteg stehen außerhalb der Fraktionen. Dort geben Wirte Hinweise auf verlorene Reiche. [Freie Dörfer und die Folgen einer Besetzung](../systems/pangae-spielanleitung.md#verschollene-reiche)
 
