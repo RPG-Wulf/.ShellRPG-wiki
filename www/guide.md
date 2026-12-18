@@ -1,5 +1,13 @@
 # WWW-Guide
 
+## Pangae · v0.31.0 im Entwicklungsstand
+
+Die Spielanleitung im Portal ist ohne Anmeldung verfügbar. Bei der Erstellung verteilt jeder Klick auf **+** einen einzelnen Punkt. Im Spiel kannst du unter **Aktionen → Produktion** eine Warenkette verfolgen. **Javascript deaktivieren** schaltet die visuellen Effekte ab. [Einstieg und weitere Spielhilfen](../systems/pangae-spielanleitung.md)
+
+---
+
+**Frühere Spielstände und Entwürfe**
+
 ## Start
 
 ```bash

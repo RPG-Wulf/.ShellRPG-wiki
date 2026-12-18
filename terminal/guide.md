@@ -1,5 +1,13 @@
 # Terminal-Guide
 
+## Pangae · v0.31.0 im Entwicklungsstand
+
+Starte gesund mit `create mensch mage`. `werte` zeigt deine Figur, `berufe` die Startberufe. Suche eine freie Siedlung mit `werft` und `gehe zu Frostkai`. `kette fehlt holzkiste` berechnet die fehlenden Bauteile. [Befehle und vollständige Beispiele](../systems/pangae-spielanleitung.md)
+
+---
+
+**Frühere Spielstände und Entwürfe**
+
 ## Start
 
 ```bash

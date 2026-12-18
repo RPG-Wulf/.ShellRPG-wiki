@@ -6,17 +6,10 @@ legen.
 
 ## Sync-Regel
 
-- wenn relevante `README.md`-Dateien im Workspace oder in Endpunkten
-  aktualisiert werden, soll meistens auch mindestens eine passende
-  `ShellRPG-wiki`-Markdown-Unterseite mitgeprueft und bei Bedarf
-  aktualisiert werden
-- die Wiki bleibt redigiert, soll aber in Inhalt, Benennung und
-  Versionssignalen nicht hinter den gepflegten Workspace-Dokumenten
-  veralten
-- dynv6-Tokens, Passwoerter und lokale Secret-Dateien duerfen nie in
-  redigierte Wiki-Seiten uebernommen werden; nur die sicheren Pfad- und
-  Bedienhinweise sind dokumentierbar
-- Monster, Hive, Wildlife, Natur und Daemonen sollen redigiert sauber
-  unterscheidbar bleiben; Materialwaffenfamilien, Spezialressourcen und sechs
-  Ringslots duerfen oeffentlich erklaert werden, solange interne Resolver und
-  Balanceformeln privat bleiben
+1. Prüfe bei jeder Änderung, ob sich Bedienung, Regeln, sichtbare Inhalte, Voraussetzungen, Kosten, Beispiele oder Ergebnisse für Spieler ändern. Sobald die Spielanleitung **oder** das Wiki betroffen ist, aktualisiere **beide im selben Arbeitsschritt**. Das gilt auch für Fehlerkorrekturen.
+2. Spiele den beschriebenen Ablauf nach. Prüfe die Spielanleitung im Spiel, die [Langfassung im Wiki](../systems/pangae-spielanleitung.md), die betroffenen Themenseiten und ihre Verweise. Halte die Langfassungen in Projekt und Wiki wortgleich. Kennzeichne den Entwicklungsstand getrennt vom Stand der laufenden Spielwelt.
+3. Pflege bei einer inhaltlichen Änderung die Einstiegsseiten beider Sprachen, das Inhaltsverzeichnis, die Wiki-Version und das Manifest gemeinsam. Prüfe Verweise und Versionsangaben vor der Veröffentlichung. Prüfe anschließend die veröffentlichten Seiten erneut. Ein fehlender Abgleich bleibt als offene Arbeit dokumentiert.
+
+## Redaktionsgrenze
+
+Übernimm nur freigegebene Spielinformationen. Zugangsdaten, private Adressen, Betriebsanweisungen, interne Prüfverfahren und Sicherheitsdetails bleiben außerhalb des Wikis. Unterscheide Monster, Schwarm, Wildtiere, Natur und Dämonen. Erkläre spielbare Wirkungen und Voraussetzungen in den Begriffen der Spielwelt.

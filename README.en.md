@@ -7,7 +7,7 @@
 ║  /_/\\   U N R O L L E D   S C R O L L                            /\_\     ║
 ║  \_\/____________________________________________________________\/_/     ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
-# ShellRPG-wiki · v0.8.0
+# ShellRPG-wiki · v0.9.0
 
 ## 1. Description
 
@@ -24,7 +24,13 @@
 
 The actual content navigation starts in [`index.md`](index.md). That page provides the Wikipedia-like table of contents with logically grouped content pages.
 
+## Pangae · v0.31.0 development guide
+
+Read the [German player guide](systems/pangae-spielanleitung.md) for portraits, the optional 24-hour transformation, coastal trade, equipment, private storage, the settlement economy, expeditions and rituals. Check the version of your world before using new commands.
+
 ## Maintenance Note
+
+- Every change affecting players must update the player guide and the relevant wiki pages together. Check both versions before publication. See the [editorial policy](meta/redaction-policy.md#sync-regel).
 
 - For relevant content, contract, feature, or editorial changes touching this
   endpoint, update `README.md`, `README.en.md`, and `VERSION` together.

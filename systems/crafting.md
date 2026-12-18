@@ -1,5 +1,13 @@
 # Crafting, Socketing, Enchanting, Seelenstein-Schmiede
 
+## Pangae · v0.31.0 im Entwicklungsstand
+
+Nutze `kette` für die vollständige Stückliste, `kette fehlt` für den Restbedarf und `verwendung` für Folgeschritte. `kette fehlt rucksack` plant auch Schnallen, Leder, Nieten und Riemen ein. [Vom Erz zur Ausrüstung](pangae-spielanleitung.md#vom-erz-zur-ausrüstung) · [Wein und Trester](pangae-spielanleitung.md#ernte-und-brauerei)
+
+---
+
+**Frühere Spielstände und Entwürfe**
+
 ## Crafting
 Crafting verarbeitet Rohstoffe wie Holz, Eisenerz, Leder und Edelsteine in Waffen, Rüstungen, Accessoires und Munition.
 

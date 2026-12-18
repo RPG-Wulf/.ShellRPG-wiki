@@ -1,0 +1,198 @@
+# Pangae spielen · v0.31.0
+
+**Entwicklungsstand.** Diese Anleitung beschreibt v0.31.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
+
+[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Küsten](#vier-kontinente-und-acht-häfen) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Privattruhe](#wenn-das-gepäck-voll-ist) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
+
+## Deine Figur
+
+Wähle Volk, Herkunft, Gesicht, die angebotenen Farbtöne, Kampfklasse und Startberuf. Die Haare gehören zum Gesicht. Bei färbbarem Haar kannst du später etwa `haarfarbe copper` eingeben. Ein fest gemaltes Fell braucht keine zusätzliche Haarschicht. Frühere Porträtzuordnungen bleiben lesbar.
+
+| Heimat | Porträtreihe | An der Küste |
+| --- | --- | --- |
+| Isenmark | Eidfjorde | Die Lotsen vom Frostkai hören Wasser unter der alten Passstraße. |
+| Dornwold | Thalven | Die Seiler versetzen ihre Pfähle jedes Jahr landeinwärts. |
+| Sonnenried | Sahrava | Kähne bringen das Zuckerrohr durch die neuen Kanäle. |
+| Ardenor | Lianshu, Karschan oder Qasira | Zwischen Flussgärten, Gebirgspass und Karawanenwegen liegen zwei große Umschlagplätze. |
+
+Die sechs menschlichen Reihen haben eigene Gesichter und Farbpaletten. Für Orks gibt es Grün- und Blautöne, für Blutorks Rottöne, für Dunkelelfen und dämonische Wirte Mitternachtsblau. Der Wirt ist eine Porträtvariante. Ein Dämon in der Spielwelt braucht einen besessenen Wirt. Für die spätere Vampyrgestalt wählst du einen fahlblauen Ton.
+
+Jedes **+** gibt genau einen der 18 Startpunkte an den gewählten Wert. Vor dem Speichern nimmt **−** ihn zurück. Du kannst bis zu drei Punkte je Wert verteilen und den Rest aufsparen. Jede neue Stufe bringt fünf Punkte. Vorübergehende Wirkungen verbrauchen keine Punkte.
+
+### Den ersten Ertrag verdienen
+
+| Startberuf | Arbeit | Zusatzertrag |
+| --- | --- | --- |
+| Holzfäller | `sammeln wood` | 1 Holz |
+| Bergarbeiter | `abbau stone` | 2 Stein |
+| Schmied | `abbau iron` | 2 Eisen |
+| Bauer | `sammeln food` | 2 Nahrung |
+| Alchemist | `sammeln herb` | 2 Kräuter |
+
+`berufe` zeigt die Auswahl. Mit `beruf bauer` wechselst du den Beruf. Die Kampfklasse bleibt erhalten. Bildhauer, Wachszieher und andere Spezialisten kannst du später im Weiler beschäftigen. Für ein Rezept zählen seine Zutaten, Werkzeuge, der Betriebsort und gegebenenfalls das erlernte Wissen.
+
+## Die ersten 24 Stunden
+
+Ohne ausdrückliche Wahl beginnst du gesund. Nur bei der Erschaffung kannst du **Vampyr** oder **Werwolf** als Infektion wählen. Im Terminal funktioniert etwa `create mensch mage vampyr`. Ein Lycaner ist ein eigenes Volk. Die Infektion ist davon unabhängig.
+
+1. Prüfe mit `infektion` die Symptome und den Zeitpunkt der ersten Verwandlung. Die drei Phasen dauern jeweils acht echte Stunden.
+2. Sammle mit `sammeln herb` Kräuter. `behandeln` kostet ein Kraut und lindert die Beschwerden einmal je Phase. Unbehandelt leidet beim Vampyr die Ausdauer, beim Werwolf die Geschicklichkeit. Jede versorgte Phase mindert den späteren Drang.
+3. Nach 24 Stunden verwandelt sich die Figur automatisch. Die Zeit läuft auch bei abgemeldetem Konto weiter. Nach einer Pause siehst du die Änderung beim ersten Zugriff. Die Behandlung verschiebt den Termin nicht.
+4. Danach wächst der Drang alle vier echten Stunden bis zur höchsten Stufe. Bei starkem Blutdurst leidet die Weisheit, bei starkem Jagdtrieb die Verteidigung.
+
+| Gestalt | Umgebung und Folge | Was hilft |
+| --- | --- | --- |
+| Vampyr | Morgens und tagsüber an der Oberfläche −2 Ausdauer. Sonst +2 Heimlichkeit und +1 Geschicklichkeit. | `schattenbruehe` verbraucht eine Nahrung und ein Kraut. `blutjagd` kostet an der Oberfläche acht Ausdauer. |
+| Werwolf | +2 Stärke und −1 Redegewandheit. Bei Vollmond +3 und −2. | `baendigen` verbraucht zwei Nahrung. Plane Proviant vor der nächsten Verhandlung ein. |
+
+**Drei Uhren im Spiel.** Die Infektion folgt den tatsächlich vergangenen Stunden. Bürger und Suchtrupps arbeiten in Welttakten. Die Wirkungsdauer von Wein, Früchten und Aschepakt zählt die eigenen Takte der Figur. Für Läden und Rituale gilt Berliner Ortszeit.
+
+## Vier Kontinente und acht Häfen
+
+`küsten` zeigt drei wachsende Risse und die Handelsziele. Alle vier Landmassen sind noch zu Fuß verbunden. Die Messwerte ändern sich in der Spielzeit. Bestehende Wege und Siedlungen bleiben begehbar.
+
+| Kontinent | Hafen und Export | Hafen und Export |
+| --- | --- | --- |
+| Isenmark | Frostkai · Schiffsnieten | Walfängerbucht · Kardierte Wolle |
+| Dornwold | Dornhafen · Holzteer | Salzmarsch · Hanf- und Flachstau |
+| Ardenor | Schilfwerder · Glas | Westkliff · Kammgarn |
+| Sonnenried | Sonnenkai · Rohrzucker | Seidenbucht · Bambus |
+
+Reise mit `gehe zu Frostkai` zur Mole. `werft` zeigt verfügbare Schiffe. Baue eines mit `werft bau <Schiff-ID>`. Halte Schiffsnieten und eine Nahrung bereit und schicke das Schiff mit `werft handel <Schiff-ID> Sonnenkai` los. Nach der Rückkehr erhältst du mit `werft ertrag` das Schiff und Rohrzucker. Für Fangfahrten gibt es `werft ausfahrt <Schiff-ID>`. Unterwegs bleibt das Schiff bei der Mannschaft.
+
+## Vom Lager zum Königreich
+
+Suche einen freien Gründungsplatz. Am markierten Platz liefert `gebiet versorgung` im Abstand von zwölf Welttakten Baumaterial und Proviant. Nach zwei Lieferungen reicht der Vorrat für `gebiet gruenden Hafenlicht`. Für das erste Wohnhaus brauchst du noch sechs Holz, drei Stein und zwei Nahrung. Bleib für den Ausbau im eigenen Bezirk oder kehre mit `heim` zurück.
+
+1. Baue mit `stadt bauen haus` dein erstes Wohnhaus. `stadt ausbau` bezahlt den nächsten Schritt, wenn du genug Häuser und Vorräte hast.
+2. Ab dem Weiler öffnet `königreich` die Übersicht. Zwei Grundplätze plus ein Platz je Wohnhaus stehen zur Verfügung. Jede Anwerbung kostet zwei Nahrung. Jede Rolle kann einmal besetzt werden.
+3. Beginne mit `stadt anwerben bauer`, `stadt anwerben holzfaeller` und `stadt anwerben bergarbeiter`. Alle zwölf Welttakte entstehen je vier Nahrung, Holz und Stein. Diese drei Erträge reichen für weitere Häuser und den Ausbau bis zum Schloss.
+4. Prüfe in der Übersicht Bestand, geplanten Bedarf, Ertrag, Saldo und fehlende Waren. Bei einer fehlenden Zutat siehst du den Grund direkt beim Beruf. Steuere eine Stelle mit `stadt pausieren bauer`, `stadt fortsetzen bauer` oder `stadt entlassen bauer`. Liefere fehlende Werkzeuge aus deiner Truhe zurück ins Gepäck.
+
+| Ausbauziel | Häuser insgesamt | Holz | Stein | Nahrung |
+| --- | ---: | ---: | ---: | ---: |
+| Weiler | 1 | 8 | 2 | 4 |
+| Burg | 3 | 16 | 16 | 8 |
+| Festung | 6 | 28 | 30 | 15 |
+| Schloss und Königreich | 9 | 40 | 48 | 25 |
+
+Die Tabelle zeigt die Kosten des jeweiligen Ausbaus. Hausbau und Anwerbung kommen hinzu. Gebäude im Bezirk haben eigene Stufen. `gebiet bau gerberei` errichtet eine Gerberei, `gebiet ausbau gerberei 2` erweitert sie. `gebiet bau wahrzeichen` wählt das Wahrzeichen des Gründervolks.
+
+### Wer übernimmt welche Arbeit?
+
+Neben den drei Grundversorgern liefern Schmied, Alchemist und Flachsbauer Eisen, Kräuter und Fasern. Der Bildhauer verarbeitet Stein für einen Auftrag. Der Wachszieher braucht Wachs, Docht und Wachszieherei. Winzer, Weintraubenstampferin, Halblingsgärtner und Brauer versorgen Hof und Brauerei. Walfänger, Totengräber, Kleriker und Druide helfen bei besonderen Tätigkeiten. Der Kundschafter führt die Expeditionen.
+
+## Vom Erz zur Ausrüstung
+
+Öffne **Aktionen → Produktion → Ernte, Handwerk und Warenketten**. Suche ein Ziel und wähle eine Menge. `kette rucksack` zeigt den vollständigen Weg. `kette fehlt rucksack` zieht den vorhandenen Bestand ab. `verwendung ledergurt` führt vom Bauteil zu seinen Einsatzmöglichkeiten. Bestätige jeden Arbeitsgang einzeln. Für zwei Barren brauchst du zwei Arbeitsgänge.
+
+### Rucksack und Panzer
+
+| Arbeitsgang | Material | Ergebnis |
+| --- | --- | --- |
+| `herstellen gurtschnalle` in der Schmiede | 1 Eisenbarren | 4 Gurtschnallen |
+| `herstellen ledergurt` in der Gerberei | 2 Leder (`leather-strip`), 1 Gurtschnalle, 2 Kupfernieten | 1 Ledergurt |
+| `herstellen riemenband` in der Gerberei | 1 Leder (`leather-strip`), 1 Faser | 2 Riemenbänder |
+| `herstellen rucksack` in der Gerberei | 2 Leinen, 2 Ledergurte, 2 Riemenbänder | 1 Rucksack |
+
+Stelle für den Rucksack **zweimal** einen Ledergurt her. Lege ihn mit `ausruesten rucksack` an. Für eine Eisenplattenrüstung zeigt `kette fehlt iron-plate` außerdem die Platten und das Futter. Jede herstellbare Körperrüstung braucht mindestens einen Ledergurt und zwei Riemenbänder. Bei legendären Fundrüstungen erfolgt die Anpassung beim ersten Anlegen. Beachte die Mindeststufe.
+
+Für Felle baust du mit `gebiet bau jaeger` einen Jagdbetrieb. `werk jäger fuchs` legt die Jagd fest. In der Gerberei erhältst du mit `gerben Bär` aus passendem Fell und Salz Bärenleder. Haut und Leder behalten ihre Herkunft. Orks und Trolle können Fellrüstungen tragen. Katzenwesen lehnen sie ab.
+
+### Von zwei Eisenluppen zur beschlagenen Holzkiste
+
+1. Stelle am Verhüttungsplatz mit zweimal `herstellen iron-ingot` zwei Eisenbarren her.
+2. `herstellen naegel` macht aus einem Barren acht Nägel. `herstellen scharnier` braucht den anderen Barren und zwei Nägel. Übrig bleiben zwei Scharniere und sechs Nägel.
+3. Zweimal `herstellen boards` verarbeitet zwei Stämme zu vier Brettern. `herstellen leim` macht am Kochtopf mit Feuerstelle aus zwei Baumharz und einem Feuerholz zwei Harzleim. Fehlt der Kochtopf, plane zwei weitere Barren ein.
+4. `herstellen holzkiste` verbraucht vier Bretter, beide Scharniere, die sechs Nägel und einen Leim. Baue mit `gebiet bau schuppen` einen Schuppen. Halte dafür 13 Baumstämme, zehn weitere Bretter, eine Holztür und vier Fenster bereit. Stelle die Kiste mit `gebiet moeblieren holzkiste` auf.
+
+## Wenn das Gepäck voll ist
+
+Ein Stapel derselben Ware belegt einen Platz. Du hast **24 Plätze**, mit angelegtem Rucksack **48**. Gold und Grundvorräte zählen separat. Die Privattruhe im eigenen Bezirk öffnet ab dem Weiler mit **32 Plätzen**. Jede dort aufgestellte Holzkiste erweitert sie um weitere 32.
+
+Neue Stapel landen bei Platzmangel zuerst in der Privattruhe, danach in der Abholung. Es findet kein automatischer Verkauf statt. Mit `lager` siehst du die Bestände. In der Webansicht kannst du die Ware auswählen und vor der Entscheidung **Verwendung** öffnen.
+
+| Ziel | Befehl |
+| --- | --- |
+| Zwei Gurte privat aufbewahren | `lager ein ledergurt 2` |
+| Einen Gurt zurücknehmen | `lager aus ledergurt` |
+| Wartende Ware übernehmen | `lager abholen ledergurt` |
+| Ohne freien Platz einen ganzen Stapel austauschen | `lager tauschen <ID im Gepäck> <ID in der Abholung>` |
+| Einen eingelagerten Rucksack direkt anlegen | `lager rucksack` |
+
+Ohne eigenen Sitz kannst du Lieferungen unterwegs abholen. Nach der Gründung kannst du sie im eigenen Bezirk abholen. Angelegte, geprägte und verfluchte Ausrüstung bleibt bei dir. Überzählige Stapel in alten Spielständen bleiben erhalten. Schaffe Platz, bevor du weitere Stapel entnimmst.
+
+## Ernte und Brauerei
+
+`obst` durchsucht die Früchte. `ernte Apfel`, `kochen Apfel` und `keltern Apfel` führen vom Fund zur Speise oder zum Fruchtwein. Manche Arten eignen sich nur für die Küche. Prüfe mit `verwendung` auch Kerne, Schalen und Trester.
+
+**Von der Rebe bis ins Glas**
+
+1. Baue `gebiet bau bauernhof` und `gebiet bau brauerei`. `stadt anwerben winzer` versorgt dich mit vier Trauben je Schicht. Halte ein Gärfass und Hefe bereit.
+2. `stampfen Weintrauben` verbraucht vier Weintrauben und eine Hefe. Die Weintraubenstampferin übernimmt das automatisch, sobald du sie mit `stadt anwerben weintraubenstampferin` angeworben hast. Du erhältst ein Weinfass und Traubentrester. Das Gärfass bleibt erhalten.
+3. `keltern Weintraube` braucht das Weinfass und eine Glasflasche. `trinken Wein` gibt die Flasche zurück und gewährt zwölf eigene Takte lang +1 Redegewandheit. Mehrere Schlucke addieren den Bonus nicht.
+4. `brauen trestermaische` verarbeitet den Trester mit Hefe im Gärfass. `brauen grappa` braucht die Maische, Feuerholz und eine Glasflasche.
+
+**Zucker und Rum.** `ernte zuckerrohr` liefert die Grundlage für `herstellen rohrsaft`. In der Zuckermühle ergeben vier Rohre zwei Saft. `herstellen rohrzucker` braucht zusätzlich ein Feuerholz. Dabei entstehen drei Rohrzucker und eine Melasse. Verarbeite die Melasse mit Wasser und Hefe über `brauen rummaische` und `brauen rumbrand` bis zu `brauen rum`. Für die Flasche macht der Glaser aus zwei Sand und einer Holzkohle drei Glas. `herstellen glasflasche` braucht davon eines. Die Saline verarbeitet Sole zu Salz für Gerberei und Küche. `kette fehlt rum` zeigt auch die nötigen Gefäße.
+
+**Halblingsgärten.** Auf dem Bauernhof verarbeitet der Halblingsgärtner ein Kraut und eine Nahrung zu Sternapfel, Mondbirne und Glutbeere. `essen sternapfel` erhöht die Geschicklichkeit, `essen mondbirne` die Weisheit und `essen glutbeere` die Stärke um je einen Punkt. Der Segen hält zwölf eigene Takte. Erst danach kannst du einen neuen wählen.
+
+## Verschollene Reiche
+
+Die Völker Pangaes hüten ihre Technik als Heiligtum. Die Zwerge gelten wegen ihrer Kenntnis der Mechanik als besonders gottverbunden. Jede Gemeinschaft muss verlorene Verfahren selbst wiederentdecken. Baupläne, geweihte Bauteile und Automaten sind vom Handel ausgeschlossen. Gewöhnliche Rohstoffe und Erzeugnisse können die Küsten wechseln. `wissen zwerge`, `wissen orks` und `wissen halblinge` erzählen die Sicht der Völker.
+
+### Drei freie Dörfer
+
+`dörfer` zeigt die Lage und ob ein Ort frei ist. Reise etwa mit `gehe zu Wattlicht` zur Taverne. `dorf taverne` gibt eine Spur zum versunkenen Reich. `dorf markt` tauscht alle zwölf Welttakte zwei Holz für den Backofen gegen eine Frucht.
+
+| Ort | Taverne | Spur | Erntekorb |
+| --- | --- | --- | --- |
+| Freihalm | Zum siebten Halm | Keldrun | Sternapfel |
+| Wattlicht | Die schwimmende Glocke | Veyr | Mondbirne |
+| Bruchsteg | Zum steinernen Schuh | Orunthal | Glutbeere |
+
+Orks und Blutorks können mit `dorf versklaven` ein ungeschütztes Dorf besetzen. Die dunkle Stimme nutzt ihren Stolz aus und verlangt Unterwerfung. Die Besetzung kostet zwölf Ausdauer und zwölf Moral. Sie zwingt Menschen zur Arbeit, schließt Taverne und Markt und bringt dem Besatzer eine zusätzliche Einheit bei Feldarbeit, Hofobst und geeigneten Serien im Handwerk. Eine Figur kann höchstens ein Dorf besetzen.
+
+`dorf befreien` kostet acht Ausdauer und zwei Nahrung. Die Befreiten öffnen Taverne und Markt. Der Ertragsvorteil erlischt. Das Dorf ist 120 Welttakte geschützt und die erste Befreiung bringt drei Moral. Du kannst alle Baupläne auch über friedliche Expeditionen entdecken.
+
+### Einen Suchtrupp führen
+
+Wirb im Weiler mit `stadt anwerben kundschafter` einen Kundschafter an. `forschung` zeigt die Ziele und die Rückkehr. Sende den Trupp mit `forschung senden keldrun` los. Jede Reise benötigt zwei Nahrung und ein Holz. Warte die Rückkehr ab. Jede neue Schicht der Ruine liefert einen weiteren Plan. Nach dem dritten Besuch bleiben die Materialfunde nutzbar.
+
+| Ziel | Grunddauer in Welttakten | Erste, zweite und dritte Entdeckung |
+| --- | ---: | --- |
+| `keldrun` | 12 | Zahnrad, Bronzelager, Aderläufer |
+| `veyr` | 16 | Kupferspule, goldene Kontaktbrücke, Lotkäfer |
+| `orunthal` | 20 | Titanrahmen, Mithrilkern, Zwergen-Wächtermechanismus |
+
+Das Zahnrad öffnet beide weiteren Routen. Ein Tavernengerücht kann die jeweilige Route schon vorher öffnen. Ein Hinweis und die Bibliothek sparen je zwei Welttakte. Ein eingesetzter Lotkäfer spart vier weitere.
+
+### Maschinen als Bewohner
+
+Schmelze die Metalle an den im Bauplan genannten Orten. Für Titan brauchst du den Hochofen. In der Schmiede verarbeitest du Bronze zu Rädern und Lagern, Kupfer zu Spulen, Gold zu Kontakten und Titan zu Rahmen. Aus Mithril und Quarz entsteht der Kern. `kette fehlt waechtermechanismus` zeigt dir die zwei Zahnräder und je ein weiteres Bauteil aller fünf Arten.
+
+Errichte `gebiet bau maschinenhalle`. Montiere die Maschine etwa mit `herstellen lotkaefer` und setze sie mit `gebiet aufstellen lotkaefer` ein. `bewohner` führt sie als Maschine. Der Aderläufer erhöht den örtlichen Abbau um eine Einheit, der Lotkäfer verkürzt neue Reisen und der Wächter verstärkt die Verteidigung um eins.
+
+## Die Anderwelt
+
+Ein Nekromant kann die Toten befragen, die Ruhe eines Friedhofs stören oder ihn schützen. Ein Dämon tritt durch einen Wirt auf. Das Porträt allein löst keine Besessenheit aus. Überlege vor dem Pakt, ob du die nächste Begegnung mit Magie oder im Gespräch lösen willst.
+
+1. Lies mit der eigenen Figur Seite vier, zum Beispiel `buch b0469 4`. `ritual` zeigt die erlernten Rufe. Die vier folgenden Rituale brauchen je ein Salz, fünf Wachskerzen, die angegebene Gabe und Mana.
+2. Gehe an den genannten Ort und nutze etwa `ritual vorbereiten ahnenrat`. Bleibe dort. Beim Aschepakt brauchst du zusätzlich einen Schatten. `ritual binden` kostet fünf Mana und gelingt unter Tage oder auf einem Friedhof.
+3. Sprich die Formel aus dem Buch mit `ritual sprechen Maiores, viam mihi monstrate.` oder nutze die Schaltfläche. Erst `ritual vollziehen` verbraucht die Zutaten. `ritual abbrechen` hebt den Kreis auf. Nach einer falschen Formel, zum falschen Zeitpunkt oder bei einem Wechsel des Wirts bleiben die Zutaten bei dir.
+
+| Buch und Ruf | Ort, Zeit, Gabe | Mana | Formel und Folge |
+| --- | --- | ---: | --- |
+| `b0468` · `totenruhe` | Friedhof, Nacht, Talgkerze | 12 | *Mortui, in pace requiescite. Custos, vigila.* Die Toten ruhen 36 Welttakte. |
+| `b0469` · `ahnenrat` | Friedhof, Nacht, Hofblumen | 10 | *Maiores, viam mihi monstrate.* Eine vergessene Route, für Nekromanten bis zu zwei. |
+| `b0470` · `wirtebann` | Beim selben besessenen Wirt, Dämmerung, Weihwasser | 14 | *Spiritus alienus, exi. Anima libera sit.* Die Manifestation zerbricht und der Wirt ist frei. |
+| `b0471` · `aschepakt` | An Veyrs erwachtem Aschetor unter Tage, Nacht, Holzkohle und Schatten | 14 | *Veyr, da mihi vim. Accipe vocem meam.* Zwölf eigene Takte lang +2 Zerstörung und −2 Redegewandheit. Der Pakt kostet drei Moral. |
+
+Nacht gilt von 22 bis vor 9 Uhr. Die Dämmerung für den Wirtebann reicht von 5 bis vor 10 Uhr oder von 19 bis vor 23 Uhr. Für andere Rufe können Mondphase, Weihe, Gilde oder Gegenstand maßgeblich sein. Das vierte Blatt nennt die Bedingungen.
+
+## Was zuerst ausprobieren?
+
+- **Erkundung** – Mit `land` prüfst du den Ort. Im Wald kannst du ein Holzfällerlager bauen. Mit `beobachten` ergänzt du unter Tage dein Höhlenbuch. `bestiarium` zeigt das Feldbuch.
+- **Geschichte** – `glocke classes` führt zur ersten Entscheidung in „Die versunkene Glocke“. `glocke alle` zeigt den Fortschritt. Jede der 18 Entscheidungen gilt einmal.
+- **Handel und Zeit** – `handel` zeigt den örtlichen Markt. Die Geschäfte öffnen um 9 Uhr und schließen um 22 Uhr. Behalte unbekannte Funde bis zur nächsten Öffnung in deiner Privattruhe.
+- **Darstellung** – **Javascript deaktivieren** schaltet die visuellen Effekte im Spiel ab. Die Spielbefehle bleiben verfügbar.

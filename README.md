@@ -1,19 +1,23 @@
-# ShellRPG-wiki · v0.8.0
+# ShellRPG-wiki · v0.9.0
 
-**Governance:** WIKI-REDACTED
-**Stand:** redigierter Workspace-Begleitstand
+Deutsch · [English](README.en.md) · [Inhaltsverzeichnis](index.md)
 
-Diese redigierte Wiki dokumentiert oeffentlich sichere ShellRPG-Systeme,
-Welt- und Bedieninformation.
+## Pangae · Spielanleitung für v0.31.0
 
-Sie soll:
-- relevante System- und Weltlinien nachvollziehbar erklaeren
-- redigiert mit Root- und Endpoint-Dokumentation mitwachsen
-- bei wesentlichen `README.md`-Aenderungen passende Unterseiten mitziehen
-- neue Asset- und Betriebswege wie `/asset/*`, GitHub-backed CDN-Pfade und
-  lokale Secret-Regeln redigiert, aber oeffentlich sicher mitziehen
+**Entwicklungsstand.** Die Versionsnummer des Wikis ist unabhängig von der Spielversion. Prüfe beim Einstieg, welchen Stand deine Spielwelt anbietet.
+
+- [Figur erstellen, Herkunft wählen und die ersten 24 Stunden überstehen](systems/pangae-spielanleitung.md)
+- [Vom ersten Wohnhaus zum Königreich](systems/pangae-spielanleitung.md#vom-lager-zum-königreich)
+- [Rüstung, Rucksack und beschlagene Holzkiste herstellen](systems/pangae-spielanleitung.md#vom-erz-zur-ausrüstung)
+- [Volles Gepäck, Abholung und Privattruhe](systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
+- [Früchte, Wein, Grappa und Rum](systems/pangae-spielanleitung.md#ernte-und-brauerei)
+- [Freie Dörfer, Suchtrupps und Maschinen](systems/pangae-spielanleitung.md#verschollene-reiche)
+- [Nekromantie, Dämonen und Rituale](systems/pangae-spielanleitung.md#die-anderwelt)
+- [Tagesereignisse und Schwarmrat](systems/pangae.md)
 
 ## Pflegehinweis
+
+Jede Änderung mit Folgen für Spieler umfasst im selben Arbeitsschritt die Spielanleitung und die betroffenen Wiki-Seiten. Beachte die [verbindliche Pflegeregel](meta/redaction-policy.md#sync-regel).
 
 - Bei relevanten Content-, Contract-, Feature- oder Redaktionsaenderungen an
   diesem Endpunkt `README.md`, `README.en.md` und `VERSION` gemeinsam
@@ -101,6 +105,4 @@ Sie soll:
 Spiel- und redigiertes Designerwissen: ja
 private Server-, Sicherheits- und Missbrauchsdetails: nein
 
-## Pangae
-
-[Welt, Tagesereignisse und Schwarmrat](systems/pangae.md)
+[Zum vollständigen Inhaltsverzeichnis](index.md)

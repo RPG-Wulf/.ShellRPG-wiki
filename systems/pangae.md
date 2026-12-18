@@ -2,6 +2,20 @@
 
 [Interaktive Weltkarte](/pangae/) · [Klassische Welt](/world/) · [Charaktere](/)
 
+## Einstieg in die Welt
+
+Die [Spielanleitung für Pangae v0.31.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+
+| Spielerfrage | Weg im Spiel |
+| --- | --- |
+| Wie erreiche ich eine andere Küste? | [Häfen und Handelsfahrten](pangae-spielanleitung.md#vier-kontinente-und-acht-häfen) |
+| Wann verwandelt sich meine Figur? | [Die ersten 24 Stunden](pangae-spielanleitung.md#die-ersten-24-stunden) |
+| Wie komme ich vom Erz zur Truhe? | [Schmiede und Werkstatt](pangae-spielanleitung.md#vom-erz-zur-ausrüstung) |
+| Was geschieht mit voller Tasche? | [Abholung und Lager](pangae-spielanleitung.md#wenn-das-gepäck-voll-ist) |
+| Was verbrauchen meine Bürger? | [Produktion und Bedarf](pangae-spielanleitung.md#vom-lager-zum-königreich) |
+| Wie finde ich eine versunkene Stadt? | [Dorfgeschichten und Expeditionen](pangae-spielanleitung.md#verschollene-reiche) |
+| Wie befreie ich einen Wirt? | [Rituelles Wissen](pangae-spielanleitung.md#die-anderwelt) |
+
 ## Die tägliche Jagd
 
 Im Wald von Raukamm zeigt `ereignis täglich` die verfügbaren Tagesereignisse.

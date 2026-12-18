@@ -1,5 +1,13 @@
 # Items, Währungen und Edelsteine
 
+## Pangae · v0.31.0 im Entwicklungsstand
+
+Der Rucksack erhöht das Gepäck von 24 auf 48 Stapel. Die Privattruhe hat ab dem Weiler 32 Plätze. Jede im Schuppen aufgestellte Holzkiste bringt 32 weitere. Gold und Grundvorräte zählen getrennt. [Gepäck verwalten](pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
+
+---
+
+**Frühere Spielstände und Entwürfe**
+
 ## Zahlungsmittel
 
 - 1 Silbermünze

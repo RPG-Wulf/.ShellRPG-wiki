@@ -1,5 +1,13 @@
 # Economy
 
+## Pangae · v0.31.0 im Entwicklungsstand
+
+`königreich` zeigt für die aktiven Berufe Vorräte, geplanten Ertrag und Bedarf je Schicht. Ist der Saldo negativ, beschaffe die fehlende Ware oder pausiere den Betrieb. Maschinen und ihre Pläne bleiben vom Handel ausgeschlossen. [Versorgung des Weilers](pangae-spielanleitung.md#vom-lager-zum-königreich)
+
+---
+
+**Frühere Spielstände und Entwürfe**
+
 Der aktuelle Vertical Slice bildet eine kleine, aber echte Marktlogik ab.
 
 ## Stadtregel

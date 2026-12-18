@@ -1,31 +1,31 @@
-# ShellRPG Wiki — Redigierter Workspace-Stand v0.8.0
+# ShellRPG Wiki — Redigierter Workspace-Stand v0.9.0
 
-## Zweck
+## Pangae · Spielanleitung für v0.31.0
 
-Diese Wiki ist die redigierte Begleitdokumentation zum aktuellen
-ShellRPG-Workspace.
+**Entwicklungsstand.** Die Versionsnummer des Wikis ist unabhängig von der Spielversion. Prüfe beim Einstieg, welchen Stand deine Spielwelt anbietet.
+
+- [Figur erstellen, Herkunft wählen und die ersten 24 Stunden überstehen](systems/pangae-spielanleitung.md)
+- [Vom ersten Wohnhaus zum Königreich](systems/pangae-spielanleitung.md#vom-lager-zum-königreich)
+- [Rüstung, Rucksack und beschlagene Holzkiste herstellen](systems/pangae-spielanleitung.md#vom-erz-zur-ausrüstung)
+- [Volles Gepäck, Abholung und Privattruhe](systems/pangae-spielanleitung.md#wenn-das-gepäck-voll-ist)
+- [Früchte, Wein, Grappa und Rum](systems/pangae-spielanleitung.md#ernte-und-brauerei)
+- [Freie Dörfer, Suchtrupps und Maschinen](systems/pangae-spielanleitung.md#verschollene-reiche)
+- [Nekromantie, Dämonen und Rituale](systems/pangae-spielanleitung.md#die-anderwelt)
+- [Tagesereignisse und Schwarmrat](systems/pangae.md)
+
 
 ## Pflegegrundsatz
 
-- Root-Dokumentation, Endpunkt-Readmes und redigierte Wiki-Unterseiten sollen
-  nicht auseinanderdriften
-- wenn eine `README.md` relevant aktualisiert wird, soll meistens auch eine
-  passende Wiki-Unterseite mitgeprueft oder aktualisiert werden
-- redigierte System- und Weltseiten bleiben oeffentlich sicher und folgen
-  nicht blind jeder internen Detailtiefe
+Wenn sich für Spieler etwas ändert, aktualisieren wir die Spielanleitung und die betroffenen Wiki-Seiten gemeinsam. Die [Redaktionsregel](meta/redaction-policy.md#sync-regel) gilt auch für Korrekturen und neue Beispiele.
 
-## Aktueller redigierter Arbeitsstand
+## Nachschlagen
 
-- die interne Combat-, Befalls- und Public-Hinweis-Planung wurde weiter
-  konkretisiert; redigierte Detailseiten sollen mit den ersten real
-  implementierten Gameplay-Slices nachgezogen werden
-- die oeffentliche Web-/Assetlieferung folgt jetzt einem redigierten
-  Asset-Proxy-Pfad mit GitHub-backed CDN-Primärquelle, dynv6-Fallback und
-  lokaler Workspace-Sicherung
-- der redigierte Bestand wurde in den aktiven Wiki-Root konsolidiert
-- der aktuelle Kanon unterscheidet Monster, Hive, Wildlife, Natur und
-  Daemonen klarer als zuvor
-- `Hive` wird redigiert als Monster-Subfraktion mit Ork- und
-  Zwerg-Splittern gelesen
-- Wildlife, Fraktions-/Speziesklassen, Spezialressourcen, Materialwaffen und
-  sechs Ringslots sind als naechste sichtbare Ausbaupfade gesetzt
+| Thema | Seiten |
+| --- | --- |
+| Erste Schritte | [Häufige Fragen](faq/index.md) · [Begriffe](glossary/index.md) · [Browser](www/guide.md) · [Terminal](terminal/guide.md) |
+| Spielwelt | [Überblick](world/overview.md) · [Karte](world/map.md) · [Klassen](classes/index.md) · [Fraktionen](factions/index.md) |
+| Handwerk | [Werkstätten](systems/crafting.md) · [Ausrüstung](systems/weapons-armors.md) · [Gepäck](systems/items-and-currencies.md) |
+| Herrschaft | [Siedlung](systems/citybuilding.md) · [Gebäude](systems/building-upgrades.md) · [Bewohner](systems/npc-residents.md) · [Wirtschaft](systems/economy.md) |
+| Entdeckungen | [Forschung](systems/gimmicks-research.md) · [Zeit und Mond](systems/weather-time-calendar.md) · [Tagesereignisse](systems/pangae.md) |
+
+Auf den Themenseiten stehen die Hinweise zur neuen Version am Anfang. Frühere Spielstände und Entwürfe bleiben darunter als Hintergrund erhalten.
