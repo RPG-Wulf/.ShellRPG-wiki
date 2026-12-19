@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Aschenschild · Rüstung von Tavin vor dem Morgentor · Bruststück bis Avocado
+# Aschenschild · Rüstung von Skadi der Kreidechronik · Schild bis Avocado
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Aschenschild · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-aschenschild-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-aschenschild-skadi-offhand |
+| Aschenschild · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-aschenschild-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-aschenschild-sorell-armor |
+| Aschenschild · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-aschenschild-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-aschenschild-sorell-offhand |
 | Aschenschild · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-aschenschild-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-aschenschild-tavin-armor |
 | Aschenschild · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-aschenschild-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-aschenschild-tavin-offhand |
 | Aschenschild · Rüstung von Torun der Pegler · Bruststück | legend-armor-aschenschild-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-aschenschild-torun-armor |
@@ -28,5 +31,6 @@
 | Auenbier im Glasbecher | ausschank-glas | 1 × Auenbier → 1 × Auenbier im Glasbecher | Küche · Taverne · Werkzeug bleibt · Glaskrug, Glasbecher | verbrauchen ausschank-glas |
 | Auenbier im Schädelbecher | ausschank-schaedel | 1 × Auenbier → 1 × Auenbier im Schädelbecher | Küche · Taverne · Werkzeug bleibt · Schädelkrug, Schädelbecher | verbrauchen ausschank-schaedel |
 | Auenbier im Tonbecher | ausschank-ton | 1 × Auenbier → 1 × Auenbier im Tonbecher | Küche · Taverne · Werkzeug bleibt · Tonkrug, Tonbecher | verbrauchen ausschank-ton |
+| Auenmesser | halbling-auenmesser | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Auenmesser | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei halbling | ausruesten halbling-auenmesser |
 | Ausgleichsmarke | grubengilde-ausgleichsmarke | Auftrag · Pfand für Grubengilde | – | ausruesten grubengilde-ausgleichsmarke |
 | Avocado | avocado | ernte avocado · Bauernhof | – | Salat mit Avocado |

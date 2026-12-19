@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Aschefokus aus Eisen · Harzwacht bis Aschenschild · Rüstung von Sorell vom Stummen Fluss · Schild
+# Aschefokus aus Ebenerz · Tiefenkrone bis Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Aschefokus aus Ebenerz · Tiefenkrone | weapon-aschefokus-ebon-ore-ingot-tiefenkrone | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Tiefenkrone | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-tiefenkrone |
+| Aschefokus aus Eisen · Glimmforst | weapon-aschefokus-iron-ore-glimmforst | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Glimmforst | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-glimmforst |
 | Aschefokus aus Eisen · Harzwacht | weapon-aschefokus-iron-ore-harzwacht | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Harzwacht | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-harzwacht |
 | Aschefokus aus Eisen · Raukamm | weapon-aschefokus-iron-ore-raukamm | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Raukamm | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-raukamm |
 | Aschefokus aus Eisen · Silberfurt | weapon-aschefokus-iron-ore-silberfurt | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Silberfurt | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-silberfurt |
@@ -64,6 +66,7 @@
 | Aschefokus · Erbstück von Tovik am Roten Stein | legend-weapon-aschefokus-tovik | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-aschefokus-tovik |
 | Aschefokus · Erbstück von Vevin dem Grashüter | legend-weapon-aschefokus-vevin | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-aschefokus-vevin |
 | Aschefokus · Erbstück von Yarro aus der Hallenwerft | legend-weapon-aschefokus-yarro | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-aschefokus-yarro |
+| Aschekutte | daemon-aschekutte | Auftrag · Stimmen aus Dämonen | – | ausruesten daemon-aschekutte |
 | Aschenkapuze | glimmhueter-aschenkapuze | Auftrag · Stimmen aus Glimmhüter | – | ausruesten glimmhueter-aschenkapuze |
 | Aschenschild · Rüstung von Anrik dem Nebelläufer · Bruststück | legend-armor-aschenschild-anrik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-aschenschild-anrik-armor |
 | Aschenschild · Rüstung von Anrik dem Nebelläufer · Schild | legend-armor-aschenschild-anrik-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-aschenschild-anrik-offhand |
@@ -102,6 +105,3 @@
 | Aschenschild · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-aschenschild-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-aschenschild-sanna-armor |
 | Aschenschild · Rüstung von Sanna am Kupferseil · Schild | legend-armor-aschenschild-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-aschenschild-sanna-offhand |
 | Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-aschenschild-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-aschenschild-skadi-armor |
-| Aschenschild · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-aschenschild-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-aschenschild-skadi-offhand |
-| Aschenschild · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-aschenschild-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-aschenschild-sorell-armor |
-| Aschenschild · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-aschenschild-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-aschenschild-sorell-offhand |

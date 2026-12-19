@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Säbel · Bronzearbeiten bis Salzweiße Bruchringblüte · Windrain
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@
 | Salat mit Gurke | gericht-gurke | 2 × Gurke, 1 × Salz, 1 × Kräuter → 2 × Salat mit Gurke | Küche | verbrauchen gericht-gurke |
 | Salat mit Olive | gericht-olive | 2 × Olive, 1 × Salz, 1 × Kräuter → 2 × Salat mit Olive | Küche | verbrauchen gericht-olive |
 | Salat mit Tomate | gericht-tomate | 2 × Tomate, 1 × Salz, 1 × Kräuter → 2 × Salat mit Tomate | Küche | verbrauchen gericht-tomate |
-| Salz | salt | 2 × Sole, 1 × Feuerholz → 3 × Salz · auch Markt · kaufe salt | Küche · Saline | verkaufe salt · Frischkäse, Röstbrot mit Anden Walnuss, Gemüsepfanne mit Aubergine · +67 weitere · verwendung salt |
+| Salz | salt | 2 × Sole, 1 × Feuerholz → 3 × Salz · auch Markt · kaufe salt | Küche · Saline | verkaufe salt · Fischsuppe, Frischkäse, Röstbrot mit Anden Walnuss · +68 weitere · verwendung salt |
 | Salzweiße Bruchaderalge · Auensaum | plant-auensaum-algae-adern-salzweiss-bruch | pflücken plant-auensaum-algae-adern-salzweiss-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-salzweiss-bruch |
 | Salzweiße Bruchaderalge · Tiefquell | plant-tiefquell-algae-adern-salzweiss-bruch | pflücken plant-tiefquell-algae-adern-salzweiss-bruch · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-salzweiss-bruch |
 | Salzweiße Bruchaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-salzweiss-bruch | pflücken plant-wiesenrain-flower-adern-salzweiss-bruch · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-salzweiss-bruch |

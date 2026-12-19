@@ -1,10 +1,17 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Shillelagh · Bronzearbeiten bis Snekkja · Deltachor · Eisspant
+# Sesam bis Slivovitz
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Sesam | sesam | ernte sesam · Bauernhof | – | verbrauchen sesam · Röstbrot mit Sesam |
+| Shamshir · Bronzearbeiten | zeug-bronze-shamshir | 2 × Bronze, 1 × Leder → 1 × Shamshir · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-shamshir |
+| Shamshir · Eisenarbeiten | zeug-eisen-shamshir | 2 × Eisenbarren, 1 × Leder → 1 × Shamshir · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-shamshir |
+| Shamshir · Kupferarbeiten | zeug-kupfer-shamshir | 2 × Kupfer, 1 × Leder → 1 × Shamshir · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-shamshir |
+| Shamshir · Silberarbeiten | zeug-silber-shamshir | 2 × Silberbarren, 1 × Leder → 1 × Shamshir · Silberarbeiten | Schmiede | ausruesten zeug-silber-shamshir |
+| Shamshir · Stahlarbeiten | zeug-stahl-shamshir | 2 × Stahl, 1 × Leder → 1 × Shamshir · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-shamshir |
+| Shamshir · Titanarbeiten | zeug-titan-shamshir | 2 × Titanbarren, 1 × Leder → 1 × Shamshir · Titanarbeiten | Schmiede | ausruesten zeug-titan-shamshir |
 | Shillelagh · Bronzearbeiten | zeug-bronze-shillelagh | 1 × Bronze, 1 × Holzstab → 1 × Shillelagh · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-shillelagh |
 | Shillelagh · Eisenarbeiten | zeug-eisen-shillelagh | 1 × Eisenbarren, 1 × Holzstab → 1 × Shillelagh · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-shillelagh |
 | Shillelagh · Kupferarbeiten | zeug-kupfer-shillelagh | 1 × Kupfer, 1 × Holzstab → 1 × Shillelagh · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-shillelagh |
@@ -22,6 +29,7 @@
 | Sieben Leben · Die Rechnung des Schmieds | b5675 | Markt · kaufe b5675 | – | buch b5675 |
 | Sieben Leben · Die Stimme der Menge | b6275 | Markt · kaufe b6275 | – | buch b6275 |
 | Sieben Leben · Die unbekannte Erbin | b6475 | Markt · kaufe b6475 | – | buch b6475 |
+| Siebenkern | halbling-siebenkern | Auftrag · Pfand für Halblinge | – | ausruesten halbling-siebenkern |
 | Siebzehn Pfennige · Das Echo der Braut | b6431 | Markt · kaufe b6431 | – | buch b6431 |
 | Siebzehn Pfennige · Das eiserne Tor | b5531 | Markt · kaufe b5531 | – | buch b5531 |
 | Siebzehn Pfennige · Das Urteil der Schnecken | b6031 | Markt · kaufe b6031 | – | buch b6031 |
@@ -85,7 +93,7 @@
 | Siegeltracht · Rüstung von Vevin dem Grashüter · Schild | legend-armor-siegeltracht-vevin-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-siegeltracht-vevin-offhand |
 | Siegeltracht · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-siegeltracht-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-siegeltracht-yarro-armor |
 | Siegeltracht · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-siegeltracht-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-siegeltracht-yarro-offhand |
-| Silberbarren | silver-ingot | 2 × Silbererz, 1 × Holzkohle → 1 × Silberbarren · auch Markt · kaufe silver-ingot | Schmiede | verkaufe silver-ingot · Bolzen mit Silberspitze, Silberner Plattenharnisch, Pfeil mit Silberspitze · +133 weitere · verwendung silver-ingot |
+| Silberbarren | silver-ingot | 2 × Silbererz, 1 × Holzkohle → 1 × Silberbarren · auch Markt · kaufe silver-ingot | Schmiede | verkaufe silver-ingot · Bannfalle, Glücksbringer, Heilsbringer · +136 weitere · verwendung silver-ingot |
 | Silbererz | silver-ore | Markt · kaufe silver-ore | – | verkaufe silver-ore · Silberbarren |
 | Silbergabel | silbergabel | 1 × Silberbarren → 1 × Silbergabel | Schmiede · Adel ab Burg | Höfisches Silberbesteck |
 | Silberlöffel | silberloeffel | 1 × Silberbarren → 1 × Silberlöffel | Schmiede · Adel ab Burg | Höfisches Silberbesteck |
@@ -97,11 +105,3 @@
 | Silbernes Wolfssiegel | silber-siegel | 1 × Silberbarren, 1 × Leder → 1 × Silbernes Wolfssiegel | Schmiede | ausruesten silber-siegel |
 | Silberrindenstab | dryade-silberrindenstab | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Silberrindenstab | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei dryade | ausruesten dryade-silberrindenstab |
 | Slivovitz | slivovitz | 1 × Pflaumenwein, 1 × Feuerholz → 1 × Slivovitz | Brauerei · Werkzeug bleibt · Braufass | verbrauchen slivovitz |
-| Snekkja · Abgewandte Wurzel · Schutzplanken | ship-faction-abgewandte-wurzel-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Abgewandte Wurzel · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-abgewandte-wurzel-snekkja |
-| Snekkja · Bleigewichte · Eisspant | ship-faction-bleigewichte-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Bleigewichte · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-bleigewichte-snekkja |
-| Snekkja · Blindsteinsaat · Breitsegel | ship-faction-blindsteinsaat-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Blindsteinsaat · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-blindsteinsaat-snekkja |
-| Snekkja · Blutorks · Eisspant | ship-race-blutork-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Blutorks · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-blutork-snekkja |
-| Snekkja · Brückenglocken · Starktakelung | ship-faction-brueckenglocken-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Brückenglocken · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-brueckenglocken-snekkja |
-| Snekkja · Brunnenpfand · Schutzplanken | ship-faction-brunnenpfand-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Brunnenpfand · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-brunnenpfand-snekkja |
-| Snekkja · Deckenwacht · Starktakelung | ship-faction-deckenwacht-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Deckenwacht · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-deckenwacht-snekkja |
-| Snekkja · Deltachor · Eisspant | ship-faction-deltachor-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Deltachor · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-deltachor-snekkja |

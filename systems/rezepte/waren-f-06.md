@@ -1,10 +1,17 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fruchtaufstrich mit Heidelbeere bis Fruchtkaltschale mit Litschi
+# Fruchtaufstrich mit Camu Camu bis Fruchtkaltschale mit Jabuticaba
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fruchtaufstrich mit Camu Camu | gericht-camu-camu | 2 × Camu Camu, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Camu Camu | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-camu-camu |
+| Fruchtaufstrich mit Cranberry | gericht-cranberry | 2 × Cranberry, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Cranberry | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-cranberry |
+| Fruchtaufstrich mit Erdbeere | gericht-erdbeere | 2 × Erdbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Erdbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-erdbeere |
+| Fruchtaufstrich mit Falsa | gericht-falsa | 2 × Falsa, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Falsa | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-falsa |
+| Fruchtaufstrich mit Goji Beere | gericht-goji-beere | 2 × Goji Beere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Goji Beere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-goji-beere |
+| Fruchtaufstrich mit Gold Johannisbeere | gericht-gold-johannisbeere | 2 × Gold Johannisbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Gold Johannisbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-gold-johannisbeere |
+| Fruchtaufstrich mit Haskapbeere | gericht-haskapbeere | 2 × Haskapbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Haskapbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-haskapbeere |
 | Fruchtaufstrich mit Heidelbeere | gericht-heidelbeere | 2 × Heidelbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Heidelbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-heidelbeere |
 | Fruchtaufstrich mit Himalaya Maulbeere | gericht-himalaya-maulbeere | 2 × Himalaya Maulbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Himalaya Maulbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-himalaya-maulbeere |
 | Fruchtaufstrich mit Himbeere | gericht-himbeere | 2 × Himbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Himbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-himbeere |
@@ -98,10 +105,3 @@
 | Fruchtkaltschale mit Guavira | gericht-guavira | 2 × Guavira, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Guavira | Küche | verbrauchen gericht-guavira |
 | Fruchtkaltschale mit Honigmelone | gericht-honigmelone | 2 × Honigmelone, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Honigmelone | Küche | verbrauchen gericht-honigmelone |
 | Fruchtkaltschale mit Jabuticaba | gericht-jabuticaba | 2 × Jabuticaba, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Jabuticaba | Küche | verbrauchen gericht-jabuticaba |
-| Fruchtkaltschale mit Javaapfel | gericht-javaapfel | 2 × Javaapfel, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Javaapfel | Küche | verbrauchen gericht-javaapfel |
-| Fruchtkaltschale mit Kaktusfeige | gericht-kaktusfeige | 2 × Kaktusfeige, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kaktusfeige | Küche | verbrauchen gericht-kaktusfeige |
-| Fruchtkaltschale mit Kiwano | gericht-kiwano | 2 × Kiwano, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwano | Küche | verbrauchen gericht-kiwano |
-| Fruchtkaltschale mit Kiwi | gericht-kiwi | 2 × Kiwi, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwi | Küche | verbrauchen gericht-kiwi |
-| Fruchtkaltschale mit Kiwibeere | gericht-kiwibeere | 2 × Kiwibeere, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwibeere | Küche | verbrauchen gericht-kiwibeere |
-| Fruchtkaltschale mit Kokum | gericht-kokum | 2 × Kokum, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kokum | Küche | verbrauchen gericht-kokum |
-| Fruchtkaltschale mit Litschi | gericht-litschi | 2 × Litschi, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Litschi | Küche | verbrauchen gericht-litschi |

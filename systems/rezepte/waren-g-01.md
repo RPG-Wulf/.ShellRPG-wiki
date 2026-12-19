@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Gabelkopf aus Eisen bis Glimmgoldene Bruchbandmoos · Tiefquell
+# Gabelkopf aus Eisen bis Glimmgoldene Bruchbandhalm · Aschensenke
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -19,11 +19,14 @@
 | Gallapfel | oak-gall | Markt · kaufe oak-gall | – | verkaufe oak-gall · Eisengallustinte |
 | Gandaria | gandaria | ernte gandaria · Bauernhof | – | verbrauchen gandaria · Fruchtkaltschale mit Gandaria, Gandaria-Wein |
 | Gandaria-Wein | wein-gandaria | 4 × Gandaria, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Gandaria-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-gandaria |
+| Gartenwams | halbling-gartenwams | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Gartenwams | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei halbling | ausruesten halbling-gartenwams |
 | Gebrannter Tonteller | tonteller | 2 × Geschlämmter Töpferton, 1 × Holzkohle → 2 × Gebrannter Tonteller · auch Markt · kaufe tonteller | Tischlerei | verkaufe tonteller |
 | Gebratener Dorsch | bratfisch | 1 × Dorsch, 1 × Zitrone, 1 × Feuerholz → 1 × Gebratener Dorsch · auch Markt · kaufe bratfisch | Küche · Werkzeug bleibt · Gemauerte Kochstelle | verbrauchen bratfisch |
 | Gefütterter Wollmantel | wollmantel | 3 × Kammgarn, 1 × Leinenstoff → 1 × Gefütterter Wollmantel | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel, Webstuhl · Bibliothek · rezept studieren wollmantel → rezept lernen wollmantel | ausruesten wollmantel |
 | Gegengewicht | gegengewicht | 3 × Brett, 4 × Felsbrocken, 4 × Eisennägel → 1 × Gegengewicht | Tischlerei · Schreinerei | Trebuchet |
 | Gegensiegel | freistadt-gegensiegel | Auftrag · Pfand für Freistadt am Pegel | – | ausruesten freistadt-gegensiegel |
+| Gegentinktur | gegentinktur | 1 × Kräutersud, 1 × Hofhonig, 1 × Brunnenwasser → 1 × Gegentinktur | Alchemie · Alchemiewerkstatt | schutz gift · beendet die Vergiftung. |
+| Gehärteter Hackenkopf | hackenkopf | 1 × Geschmiedeter Hackenrohling, 1 × Brunnenwasser → 1 × Gehärteter Hackenkopf | Schmiede · Schleiferei | Spitzhacke |
 | Gehechelter Langhanf | langhanf | 1 × Gerösteter Faserhanf → 3 × Gehechelter Langhanf + 1 × Hanfwerg | Textil und Leder · Seilerei · Werkzeug bleibt · Hanfbreche, Hanfhechel | Hanfgarn |
 | Gehobenes Bett | gehobenes-bett | 1 × Bett, 1 × Wolldecke, 1 × Harzleim → 1 × Gehobenes Bett · auch Markt · kaufe gehobenes-bett | Tischlerei | gebiet moeblieren gehobenes-bett · Edles Bett |
 | Gelee mit Berberitze | gericht-berberitze | 2 × Berberitze, 2 × Apfel, 2 × Rohrzucker → 2 × Gelee mit Berberitze | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-berberitze |
@@ -55,6 +58,8 @@
 | Gerstenmalz | barley-malt | brauerei maelzen · 3 Gerste ergeben 2 Gerstenmalz | – | brauerei brauen · Abteibier, Auenbier, Malzschrot · +1 weitere · verwendung barley-malt |
 | Geschlämmter Töpferton | ton | 3 × Grubenlehm → 2 × Geschlämmter Töpferton · auch Markt · kaufe ton | Tischlerei | verkaufe ton · Amphora · Transportgefäß, Dolium · Gärgefäß, Schmiedeesse · +8 weitere · verwendung ton |
 | Geschlagenes Blattgold | blattgold | 1 × Goldbarren → 4 × Geschlagenes Blattgold | Schmiede | Vergoldeter Riegelpsalter |
+| Geschliffener Axtkopf | axtkopf | 1 × Beilkopf aus Stahl, 1 × Brunnenwasser → 1 × Geschliffener Axtkopf | Schmiede · Schleiferei | Holzfälleraxt |
+| Geschmiedeter Hackenrohling | hackenrohling | 1 × Eisenbarren, 1 × Stahl, 1 × Holzkohle → 1 × Geschmiedeter Hackenrohling | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Gehärteter Hackenkopf |
 | Gesiebter, trockener Uhrensand | uhrensand | 2 × Sand, 1 × Feuerholz → 2 × Gesiebter, trockener Uhrensand | Steinmetz und Schliff · Glaser · Werkzeug bleibt · Schöpfsieb | Stundenglas |
 | Getreideschrot | schrot | 1 × Gereinigtes Korn → 1 × Getreideschrot · auch Markt · kaufe schrot | Küche · Werkzeug bleibt · Mörser und Stößel | verkaufe schrot · Fruchtbrei mit Abiu, Fruchtbrei mit Affenbrotfrucht, Fruchtbrei mit Atemoya · +34 weitere · verwendung schrot |
 | Gewaschene Schafwolle | waschwolle | 1 × Schafwolle, 1 × Feuerholz → 1 × Gewaschene Schafwolle + 1 × Wollfett · auch Markt · kaufe waschwolle | Textil und Leder · Werkzeug bleibt · Waschzuber | verkaufe waschwolle · Kardierte Wolle |
@@ -100,8 +105,3 @@
 | Glimmgoldene Bruchbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-bruch | pflücken plant-glimmhain-fern-band-glimmgold-bruch · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-bruch |
 | Glimmgoldene Bruchbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-bruch | pflücken plant-sporenmulde-fern-band-glimmgold-bruch · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-bruch |
 | Glimmgoldene Bruchbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-bruch | pflücken plant-aschensenke-grass-band-glimmgold-bruch · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-bruch | pflücken plant-gratkante-grass-band-glimmgold-bruch · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-bruch | pflücken plant-wiesenrain-grass-band-glimmgold-bruch · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-bruch | pflücken plant-auensaum-moss-band-glimmgold-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandmoos · Schattendach | plant-schattendach-moss-band-glimmgold-bruch | pflücken plant-schattendach-moss-band-glimmgold-bruch · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-moss-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandmoos · Tiefquell | plant-tiefquell-moss-band-glimmgold-bruch | pflücken plant-tiefquell-moss-band-glimmgold-bruch · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-moss-band-glimmgold-bruch |

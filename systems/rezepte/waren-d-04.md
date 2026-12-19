@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Das weiße Wachs im Federgras · Ruun bis Der blaue Faden auf den sieben Hügeln · Arva
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |

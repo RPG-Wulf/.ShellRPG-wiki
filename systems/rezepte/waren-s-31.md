@@ -1,10 +1,25 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Streckbank bis Surinamkirsche-Wein
+# Stollenwacht · Rüstung von Skadi der Kreidechronik · Bruststück bis Surinamkirsche-Wein
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Stollenwacht · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-stollenwacht-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-stollenwacht-skadi-armor |
+| Stollenwacht · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-stollenwacht-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-stollenwacht-skadi-offhand |
+| Stollenwacht · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-stollenwacht-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-stollenwacht-sorell-armor |
+| Stollenwacht · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-stollenwacht-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-stollenwacht-sorell-offhand |
+| Stollenwacht · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-stollenwacht-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-stollenwacht-tavin-armor |
+| Stollenwacht · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-stollenwacht-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-stollenwacht-tavin-offhand |
+| Stollenwacht · Rüstung von Torun der Pegler · Bruststück | legend-armor-stollenwacht-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-stollenwacht-torun-armor |
+| Stollenwacht · Rüstung von Torun der Pegler · Schild | legend-armor-stollenwacht-torun-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-stollenwacht-torun-offhand |
+| Stollenwacht · Rüstung von Tovik am Roten Stein · Bruststück | legend-armor-stollenwacht-tovik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-stollenwacht-tovik-armor |
+| Stollenwacht · Rüstung von Tovik am Roten Stein · Schild | legend-armor-stollenwacht-tovik-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-stollenwacht-tovik-offhand |
+| Stollenwacht · Rüstung von Vevin dem Grashüter · Bruststück | legend-armor-stollenwacht-vevin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-stollenwacht-vevin-armor |
+| Stollenwacht · Rüstung von Vevin dem Grashüter · Schild | legend-armor-stollenwacht-vevin-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-stollenwacht-vevin-offhand |
+| Stollenwacht · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-stollenwacht-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-stollenwacht-yarro-armor |
+| Stollenwacht · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-stollenwacht-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-stollenwacht-yarro-offhand |
+| Storch | storch | 2 × Eisenbarren → 1 × Storch | Schmiede | Gefangenenmenü · Verhör |
 | Streckbank | streckbank | 5 × Brett, 2 × Eisenbarren → 1 × Streckbank | Tischlerei | Gefangenenmenü · Verhör |
 | Streitaxt · Bronzearbeiten | zeug-bronze-streitaxt | 2 × Bronze, 1 × Holzstab → 1 × Streitaxt · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-streitaxt |
 | Streitaxt · Eisenarbeiten | zeug-eisen-streitaxt | 2 × Eisenbarren, 1 × Holzstab → 1 × Streitaxt · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-streitaxt |

@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Erzwache · Rüstung von Skadi der Kreidechronik · Schild bis Estoc · Titanarbeiten
+# Erzwache · Rüstung von Sanna am Kupferseil · Schild bis Estoc · Titanarbeiten
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Erzwache · Rüstung von Sanna am Kupferseil · Schild | legend-armor-erzwache-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-erzwache-sanna-offhand |
+| Erzwache · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-erzwache-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-erzwache-skadi-armor |
 | Erzwache · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-erzwache-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-erzwache-skadi-offhand |
 | Erzwache · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-erzwache-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-erzwache-sorell-armor |
 | Erzwache · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-erzwache-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-erzwache-sorell-offhand |

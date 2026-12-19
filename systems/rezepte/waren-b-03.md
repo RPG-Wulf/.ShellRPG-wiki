@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Brandwacht · Rüstung von Cendra der Glockenstube · Bruststück bis Brückeneid · Rüstung von Norvek der Salzsucher · Schild
+# Brandwacht · Rüstung von Bera vom Moosbruch · Schild bis Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Bruststück
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Brandwacht · Rüstung von Bera vom Moosbruch · Schild | legend-armor-brandwacht-bera-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-brandwacht-bera-offhand |
+| Brandwacht · Rüstung von Brannok unter den Glimmerbögen · Bruststück | legend-armor-brandwacht-brannok-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-brandwacht-brannok-armor |
+| Brandwacht · Rüstung von Brannok unter den Glimmerbögen · Schild | legend-armor-brandwacht-brannok-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-brandwacht-brannok-offhand |
 | Brandwacht · Rüstung von Cendra der Glockenstube · Bruststück | legend-armor-brandwacht-cendra-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-brandwacht-cendra-armor |
 | Brandwacht · Rüstung von Cendra der Glockenstube · Schild | legend-armor-brandwacht-cendra-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-brandwacht-cendra-offhand |
 | Brandwacht · Rüstung von Enda die Hallenwächterin · Bruststück | legend-armor-brandwacht-enda-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-brandwacht-enda-armor |
@@ -67,7 +70,7 @@
 | Breiter Klingenrohling aus Kupfer | kupfer-breit-rohling | 3 × Kupfer → 1 × Breiter Klingenrohling aus Kupfer | Schmiede | Breite Schwertklinge aus Kupfer |
 | Breiter Klingenrohling aus Mithril | mithril-breit-rohling | 3 × Mithrilbarren → 1 × Breiter Klingenrohling aus Mithril | Schmiede | Breite Schwertklinge aus Mithril |
 | Breiter Klingenrohling aus Stahl | stahl-breit-rohling | 3 × Stahl → 1 × Breiter Klingenrohling aus Stahl | Schmiede | Breite Schwertklinge aus Stahl |
-| Brett | boards | 1 × Baumstamm → 2 × Brett · auch Markt · kaufe boards | Tischlerei | verkaufe boards · Glastartsche der Ruinenleser, Uferblende der Schleusen, Buckler der Ersten Wacht · +582 weitere · verwendung boards |
+| Brett | boards | 1 × Baumstamm → 2 × Brett · auch Markt · kaufe boards | Tischlerei | verkaufe boards · Glastartsche der Ruinenleser, Uferblende der Schleusen, Buckler der Ersten Wacht · +594 weitere · verwendung boards |
 | Brombeere | brombeere | ernte brombeere · Bauernhof | – | verbrauchen brombeere · Fruchtaufstrich mit Brombeere, Brombeerwein |
 | Brombeerwein | wein-brombeere | 4 × Brombeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Brombeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-brombeere |
 | Bronze | bronze-ingot | 1 × Kupfer, 1 × Zinnerz → 1 × Bronze | Schmiede | Reisekappe aus Bronze · Aschensund, Reisekappe aus Bronze · Frostgrat, Reisekappe aus Bronze · Glimmforst · +199 weitere · verwendung bronze-ingot |
@@ -102,6 +105,3 @@
 | Brückeneid · Rüstung von Merris von den Tauterrassen · Bruststück | legend-armor-brueckeneid-merris-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-brueckeneid-merris-armor |
 | Brückeneid · Rüstung von Merris von den Tauterrassen · Schild | legend-armor-brueckeneid-merris-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-brueckeneid-merris-offhand |
 | Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Bruststück | legend-armor-brueckeneid-mirve-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-brueckeneid-mirve-armor |
-| Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Schild | legend-armor-brueckeneid-mirve-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-brueckeneid-mirve-offhand |
-| Brückeneid · Rüstung von Norvek der Salzsucher · Bruststück | legend-armor-brueckeneid-norvek-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-brueckeneid-norvek-armor |
-| Brückeneid · Rüstung von Norvek der Salzsucher · Schild | legend-armor-brueckeneid-norvek-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-brueckeneid-norvek-offhand |

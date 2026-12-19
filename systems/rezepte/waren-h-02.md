@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Hallstab aus Schiefer · Raukamm bis Hangwacht · Rüstung von Tavin vor dem Morgentor · Schild
+# Hallstab aus Schiefer · Raukamm bis Hangwacht · Rüstung von Tavin vor dem Morgentor · Bruststück
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -52,15 +52,16 @@
 | Handarmbrust · Silberarbeiten | zeug-silber-handarmbrust | 1 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Handarmbrust · Silberarbeiten | Schmiede | ausruesten zeug-silber-handarmbrust |
 | Handarmbrust · Stahlarbeiten | zeug-stahl-handarmbrust | 1 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Handarmbrust · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-handarmbrust |
 | Handarmbrust · Titanarbeiten | zeug-titan-handarmbrust | 1 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Handarmbrust · Titanarbeiten | Schmiede | ausruesten zeug-titan-handarmbrust |
+| Handhaspel | handhaspel | 1 × Baumstamm, 2 × Holzstab, 2 × Brett, 1 × Hanfseil, 2 × Kupferniete → 1 × Handhaspel | Tischlerei · Schreinerei · Werkzeug bleibt · Schmiedehammer | schacht ausbauen · Seilwinde für den Förderkübel |
 | Handkarden | handkarden | 2 × Holzgriff, 1 × Brett, 1 × Eisenbarren → 1 × Handkarden · auch Markt · kaufe handkarden | Tischlerei | verkaufe handkarden · Kardierte Wolle |
 | Handspindel | spindel | 1 × Spinnwirtel, 1 × Holzstab → 1 × Handspindel · auch Markt · kaufe spindel | Tischlerei | verkaufe spindel · Baumwollgarn, Hanfgarn, Kammgarn · +1 weitere · verwendung spindel |
 | Hanf | hanf | pflücken hanf · riverland, grassland · sommer, herbst | Stufe 1 | verbrauchen hanf · Mondtinktur |
-| Hanf- und Flachstau | ship-line | 1 × Hanfseil, 1 × Leinengarn → 1 × Hanf- und Flachstau | Textil und Leder · Seilerei | Segelflugzeug, Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken · +321 weitere · verwendung ship-line |
+| Hanf- und Flachstau | ship-line | 1 × Hanfseil, 1 × Leinengarn → 1 × Hanf- und Flachstau | Textil und Leder · Seilerei | Segelflugzeug, Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken · +327 weitere · verwendung ship-line |
 | Hanfbreche | hanfbreche | 2 × Brett, 1 × Holzgriff, 2 × Eisennägel → 1 × Hanfbreche | Tischlerei · Schreinerei | gebiet moeblieren hanfbreche · Gehechelter Langhanf |
-| Hanfgarn | hanfgarn | 1 × Gehechelter Langhanf → 3 × Hanfgarn | Textil und Leder · Seilerei · Werkzeug bleibt · Handspindel | Lastband, Seillitze |
+| Hanfgarn | hanfgarn | 1 × Gehechelter Langhanf → 3 × Hanfgarn | Textil und Leder · Seilerei · Werkzeug bleibt · Handspindel | Vogelfangnetz, Fischreuse, Kastenfalle · +4 weitere · verwendung hanfgarn |
 | Hanfhechel | hechel | 1 × Brett, 6 × Eisennägel → 1 × Hanfhechel | Tischlerei · Schreinerei | Gehechelter Langhanf |
 | Hanfnuss | hanfnuss | ernte hanfnuss · Bauernhof | – | verbrauchen hanfnuss · Röstbrot mit Hanfnuss |
-| Hanfseil | hanfseil | 3 × Seillitze → 2 × Hanfseil | Textil und Leder · Seilerei · Werkzeug bleibt · Seilerrad | Hanf- und Flachstau |
+| Hanfseil | hanfseil | 3 × Seillitze → 2 × Hanfseil | Textil und Leder · Seilerei · Werkzeug bleibt · Seilerrad | Bannfalle, Handhaspel, Hanf- und Flachstau |
 | Hanfwerg | hanfwerg | 1 × als Nebenprodukt von Gehechelter Langhanf · kette langhanf | – | Sortierte Hadern |
 | Hangschuppenpanzer | riesenblut-hangschuppenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Hangschuppenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei riesenblut | ausruesten riesenblut-hangschuppenpanzer |
 | Hangwacht · Rüstung von Anrik dem Nebelläufer · Bruststück | legend-armor-hangwacht-anrik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-hangwacht-anrik-armor |
@@ -104,4 +105,3 @@
 | Hangwacht · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-hangwacht-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-hangwacht-sorell-armor |
 | Hangwacht · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-hangwacht-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-hangwacht-sorell-offhand |
 | Hangwacht · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-hangwacht-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-hangwacht-tavin-armor |
-| Hangwacht · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-hangwacht-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-hangwacht-tavin-offhand |

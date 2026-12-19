@@ -7,9 +7,11 @@
 ║  /_/\\   U N R O L L E D   S C R O L L                            /\_\     ║
 ║  \_\/____________________________________________________________\/_/     ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
-# ShellRPG-wiki · v0.11.0
+# ShellRPG-wiki · v0.12.0
 
-[Goods and recipes](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md)
+[Goods and recipes](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md) · [Factions and service](systems/rezepte/buende.md)
+
+Each change in the landscape has a counterpart. Use `land bilanz` to follow the same dune as grass and then trees return. Check `zustand` before travelling, use `geruechte` for local stories and `m` for the terminal menu.
 
 ## 1. Description
 
@@ -26,7 +28,7 @@
 
 The actual content navigation starts in [`index.md`](index.md). That page provides the Wikipedia-like table of contents with logically grouped content pages.
 
-## Pangae · v0.33.0 development guide
+## Pangae · v0.34.0 development guide
 
 Read the [German player guide](systems/pangae-spielanleitung.md) for portraits, the optional 24-hour transformation, coastal trade, equipment, private storage, the settlement economy, expeditions and rituals. Check the version of your world before using new commands.
 

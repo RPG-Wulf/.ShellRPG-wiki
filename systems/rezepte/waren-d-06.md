@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Der einzige Knopf · Das Verbot des Schluckaufs bis Der längste Zopf · Das Echo der Braut
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |

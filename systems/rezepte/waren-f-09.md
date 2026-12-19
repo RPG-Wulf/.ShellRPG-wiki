@@ -1,10 +1,17 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Furtversprechen · Rüstung von Fendan vom Geisterlicht · Schild bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild
+# Furtversprechen · Rüstung von Enda die Hallenwächterin · Bruststück bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Furtversprechen · Rüstung von Enda die Hallenwächterin · Bruststück | legend-armor-furtversprechen-enda-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-furtversprechen-enda-armor |
+| Furtversprechen · Rüstung von Enda die Hallenwächterin · Schild | legend-armor-furtversprechen-enda-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-furtversprechen-enda-offhand |
+| Furtversprechen · Rüstung von Enva die Funkenhüterin · Bruststück | legend-armor-furtversprechen-enva-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-furtversprechen-enva-armor |
+| Furtversprechen · Rüstung von Enva die Funkenhüterin · Schild | legend-armor-furtversprechen-enva-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-furtversprechen-enva-offhand |
+| Furtversprechen · Rüstung von Fara von den Schilfstegen · Bruststück | legend-armor-furtversprechen-fara-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-furtversprechen-fara-armor |
+| Furtversprechen · Rüstung von Fara von den Schilfstegen · Schild | legend-armor-furtversprechen-fara-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-furtversprechen-fara-offhand |
+| Furtversprechen · Rüstung von Fendan vom Geisterlicht · Bruststück | legend-armor-furtversprechen-fendan-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-furtversprechen-fendan-armor |
 | Furtversprechen · Rüstung von Fendan vom Geisterlicht · Schild | legend-armor-furtversprechen-fendan-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-furtversprechen-fendan-offhand |
 | Furtversprechen · Rüstung von Isto dem Rundgänger · Bruststück | legend-armor-furtversprechen-isto-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-furtversprechen-isto-armor |
 | Furtversprechen · Rüstung von Isto dem Rundgänger · Schild | legend-armor-furtversprechen-isto-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-furtversprechen-isto-offhand |

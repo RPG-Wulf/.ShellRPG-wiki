@@ -1,10 +1,15 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glockenwacht · Rüstung von Leskar von der Sternenbank · Schild bis Großes Langschiff · Pfotenpfade · Eisspant
+# Glockenwacht · Rüstung von Fendan vom Geisterlicht · Bruststück bis Großes Langschiff · Leerforstkreis · Starktakelung
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glockenwacht · Rüstung von Fendan vom Geisterlicht · Bruststück | legend-armor-glockenwacht-fendan-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-glockenwacht-fendan-armor |
+| Glockenwacht · Rüstung von Fendan vom Geisterlicht · Schild | legend-armor-glockenwacht-fendan-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-glockenwacht-fendan-offhand |
+| Glockenwacht · Rüstung von Isto dem Rundgänger · Bruststück | legend-armor-glockenwacht-isto-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-glockenwacht-isto-armor |
+| Glockenwacht · Rüstung von Isto dem Rundgänger · Schild | legend-armor-glockenwacht-isto-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-glockenwacht-isto-offhand |
+| Glockenwacht · Rüstung von Leskar von der Sternenbank · Bruststück | legend-armor-glockenwacht-leskar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-glockenwacht-leskar-armor |
 | Glockenwacht · Rüstung von Leskar von der Sternenbank · Schild | legend-armor-glockenwacht-leskar-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-glockenwacht-leskar-offhand |
 | Glockenwacht · Rüstung von Linna vom Fenstergrat · Bruststück | legend-armor-glockenwacht-linna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-glockenwacht-linna-armor |
 | Glockenwacht · Rüstung von Linna vom Fenstergrat · Schild | legend-armor-glockenwacht-linna-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-glockenwacht-linna-offhand |
@@ -37,10 +42,11 @@
 | Glockenwacht · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-glockenwacht-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-glockenwacht-yarro-armor |
 | Glockenwacht · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-glockenwacht-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-glockenwacht-yarro-offhand |
 | Glockenwerfer | totenbeschwoerer-gilde-glockenwerfer | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Glockenwerfer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei totenbeschwoerer-gilde | ausruesten totenbeschwoerer-gilde-glockenwerfer |
+| Glücksbringer | gluecksbringer | 1 × Quarz, 1 × Riemenband, 1 × Silberbarren → 1 × Glücksbringer | Schmiede | Anlegen · +1 auf die Angriffsprobe. |
 | Glutarchiv | ember-archive | 2 × Granit, 2 × Obsidian, 1 × Glasscheibe → 1 × Glutarchiv · auch Markt · kaufe ember-archive | Steinmetz und Schliff | gebiet moeblieren ember-archive |
 | Glutbeere | glutbeere | Weiler · Bauernhof · stadt anwerben halblingsgaertner | – | verbrauchen glutbeere |
 | Glutklaue | balrog-glutklaue | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Glutklaue | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei balrog | ausruesten balrog-glutklaue |
-| Gluttang | gluttang | pflücken gluttang · riverland, sunken_forest · fruehling, winter | Stufe 1 | verbrauchen gluttang · Küstenelixier |
+| Gluttang | gluttang | pflücken gluttang · riverland, sunken_forest · fruehling, winter | Stufe 1 | verbrauchen gluttang · Küstenelixier, Tanghemd, Tangrock |
 | Goedendag · Bronzearbeiten | zeug-bronze-goedendag | 2 × Bronze, 1 × Holzstab → 1 × Goedendag · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-goedendag |
 | Goedendag · Eisenarbeiten | zeug-eisen-goedendag | 2 × Eisenbarren, 1 × Holzstab → 1 × Goedendag · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-goedendag |
 | Goedendag · Kupferarbeiten | zeug-kupfer-goedendag | 2 × Kupfer, 1 × Holzstab → 1 × Goedendag · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-goedendag |
@@ -99,9 +105,3 @@
 | Großes Langschiff · Krugzwinger · Starktakelung | ship-faction-krugzwinger-langschiff | 50 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 11 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Krugzwinger · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-krugzwinger-langschiff |
 | Großes Langschiff · Laternenschild · Breitsegel | ship-faction-laternenschild-langschiff | 50 × Brett, 15 × Balken, 15 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Laternenschild · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-laternenschild-langschiff |
 | Großes Langschiff · Leerforstkreis · Starktakelung | ship-faction-leerforstkreis-langschiff | 50 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 11 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Leerforstkreis · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leerforstkreis-langschiff |
-| Großes Langschiff · Leuchtmoosgärten · Schutzplanken | ship-faction-leuchtmoosgaerten-langschiff | 51 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Leuchtmoosgärten · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leuchtmoosgaerten-langschiff |
-| Großes Langschiff · Minutentreuhand · Starktakelung | ship-faction-minutentreuhand-langschiff | 50 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 11 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Minutentreuhand · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-minutentreuhand-langschiff |
-| Großes Langschiff · Moosquellring · Schutzplanken | ship-faction-moosquellring-langschiff | 51 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Moosquellring · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-moosquellring-langschiff |
-| Großes Langschiff · Offene Herde · Breitsegel | ship-faction-offene-herde-langschiff | 50 × Brett, 15 × Balken, 15 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Offene Herde · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-offene-herde-langschiff |
-| Großes Langschiff · Offenes Archiv · Eisspant | ship-faction-offenes-archiv-langschiff | 50 × Brett, 16 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Offenes Archiv · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-offenes-archiv-langschiff |
-| Großes Langschiff · Pfotenpfade · Eisspant | ship-faction-pfotenpfade-langschiff | 50 × Brett, 16 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Pfotenpfade · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-pfotenpfade-langschiff |

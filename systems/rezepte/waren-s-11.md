@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Salzweiße Tauringfarn · Auensaum bis Schiefergrüne Bruchaderblüte · Wiesenrain
+# Salzweiße Tauringfarn · Auensaum bis Schieferfarbener Umhang
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | Samtstachel | nachtsamt-samtstachel | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Samtstachel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei nachtsamt | ausruesten nachtsamt-samtstachel |
 | Sand Kirsche | sand-kirsche | ernte sand-kirsche · Bauernhof | – | verbrauchen sand-kirsche · Mus mit Sand Kirsche, Sand Kirsche-Wein |
 | Sand Kirsche-Wein | wein-sand-kirsche | 4 × Sand Kirsche, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Sand Kirsche-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-sand-kirsche |
+| Sandalen | sandalen | 2 × Leder, 1 × Riemenband → 1 × Sandalen | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
 | Sanddorn | sanddorn | ernte sanddorn · Bauernhof | – | verbrauchen sanddorn · Fruchtaufstrich mit Sanddorn, Sanddorn-Wein |
 | Sanddorn-Wein | wein-sanddorn | 4 × Sanddorn, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Sanddorn-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-sanddorn |
 | Santol | santol | ernte santol · Bauernhof | – | verbrauchen santol · Fruchtkaltschale mit Santol, Santol-Wein |
@@ -51,6 +52,7 @@
 | Satsuma-Wein | wein-satsuma | 4 × Satsuma, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Satsuma-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-satsuma |
 | Sattel | sattel | 1 × Sattelfilz, 2 × Leder, 2 × Riemenband → 1 × Sattel | Textil und Leder | ausruesten sattel |
 | Sattelfilz | sattelfilz | 2 × Wollfilz, 1 × Leder → 1 × Sattelfilz · auch Markt · kaufe sattelfilz | Textil und Leder | verkaufe sattelfilz · Sattel |
+| Satz Käfigstäbe | kaefigstaebe | 2 × Bambus → 1 × Satz Käfigstäbe | Tischlerei · Schreinerei · Werkzeug bleibt · Reisemesser | Vogelkäfig |
 | Satz Radspeichen | speichen | 3 × Holzstab → 1 × Satz Radspeichen | Tischlerei · Wagnerei | Wagenrad |
 | Sauerkirsche | sauerkirsche | ernte sauerkirsche · Bauernhof | – | verbrauchen sauerkirsche · Mus mit Sauerkirsche, Sauerkirschwein |
 | Sauerkirschwein | wein-sauerkirsche | 4 × Sauerkirsche, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Sauerkirschwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-sauerkirsche |
@@ -92,16 +94,14 @@
 | Schaftbeschlag aus Kupfer | kupfer-schaftbeschlag | 1 × Kupfer → 2 × Schaftbeschlag aus Kupfer | Schmiede | Bogenkeule aus Kupfer · Glimmforst, Bogenkeule aus Kupfer · Harzwacht, Bogenkeule aus Kupfer · Raukamm · +7 weitere · verwendung kupfer-schaftbeschlag |
 | Schaftbeschlag aus Mithril | mithril-schaftbeschlag | 1 × Mithrilbarren → 2 × Schaftbeschlag aus Mithril | Schmiede | Bogenkeule aus Mithril · Glimmforst, Bogenkeule aus Mithril · Harzwacht, Bogenkeule aus Mithril · Raukamm · +7 weitere · verwendung mithril-schaftbeschlag |
 | Schaftbeschlag aus Stahl | stahl-schaftbeschlag | 1 × Stahl → 2 × Schaftbeschlag aus Stahl | Schmiede | Bogenkeule aus Stahl · Glimmforst, Bogenkeule aus Stahl · Harzwacht, Bogenkeule aus Stahl · Raukamm · +7 weitere · verwendung stahl-schaftbeschlag |
-| Schafwolle | sheep-wool | hof kaufen schaf → hof scheren mit Schafschere · alternativ kaufe sheep-wool | – | verkaufe sheep-wool · Aschenwams der Ruinenleser, Namensmantel der Überlebenden, Mithrilringhemd der Tiefenkrone · +3 weitere · verwendung sheep-wool |
+| Schafwolle | sheep-wool | Schäferei · Schäfer, Heu und Wasser → hof scheren mit Schafschere · alternativ kaufe sheep-wool | – | verkaufe sheep-wool · Aschenwams der Ruinenleser, Namensmantel der Überlebenden, Mithrilringhemd der Tiefenkrone · +3 weitere · verwendung sheep-wool |
 | Schattenkoje | shade-bunk | 4 × Brett, 2 × Wolle → 1 × Schattenkoje · auch Markt · kaufe shade-bunk | Tischlerei | gebiet moeblieren shade-bunk |
 | Schattenmorelle | schattenmorelle | ernte schattenmorelle · Bauernhof | – | verbrauchen schattenmorelle · Mus mit Schattenmorelle, Schattenmorelle-Wein |
 | Schattenmorelle-Wein | wein-schattenmorelle | 4 × Schattenmorelle, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Schattenmorelle-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-schattenmorelle |
+| Schaufel | schaufel | 1 × Hölzernes Schaufelblatt, 1 × Eiserner Schaufelschuh, 1 × Werkzeugstiel, 2 × Eisennägel → 1 × Schaufel | Tischlerei · Schreinerei · Werkzeug bleibt · Schmiedehammer | abbau sand · +1 im Gepäck · auch im Tiefbau |
 | Schichtenpanzer | wirtsgedaechtnis-schichtenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Schichtenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei wirtsgedaechtnis | ausruesten wirtsgedaechtnis-schichtenpanzer |
 | Schichtmaß | schichtmasse | 1 × Weiße Tafel, 1 × Holzstab, 1 × Kupferniete → 1 × Schichtmaß | Mechanik | Grubenwinde |
 | Schichtschal | tiefenschmiede-schichtschal | Auftrag · Stimmen aus Tiefenschmiede | – | ausruesten tiefenschmiede-schichtschal |
 | Schiefer | slate-flake | 2 × Stein, 1 × Felsbrocken → 2 × Schiefer | Steinmetz und Schliff | Brustplatte aus Schiefer · Aschensund, Brustplatte aus Schiefer · Frostgrat, Brustplatte aus Schiefer · Glimmforst · +200 weitere · verwendung slate-flake |
 | Schieferbeil | slate-hatchet | 2 × Schiefer, 1 × Holzbündel → 1 × Schieferbeil | Steinmetz und Schliff | ausruesten slate-hatchet |
 | Schieferfarbener Umhang | dunkelelf-schieferfarbener-umhang | Auftrag · Stimmen aus Dunkelelfen | – | ausruesten dunkelelf-schieferfarbener-umhang |
-| Schiefergrüne Bruchaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-bruch | pflücken plant-auensaum-algae-adern-schiefergruen-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-bruch |
-| Schiefergrüne Bruchaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-bruch | pflücken plant-tiefquell-algae-adern-schiefergruen-bruch · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-bruch |
-| Schiefergrüne Bruchaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-bruch | pflücken plant-wiesenrain-flower-adern-schiefergruen-bruch · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-bruch |

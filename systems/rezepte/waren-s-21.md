@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Tauaderfarn · Harzwald bis Schiffsnieten
+# Schiefergrüne Tauaderalge · Auensaum bis Schiefergrüne Tautropfmoos · Wiesenrain
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Tauaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-tau | pflücken plant-auensaum-algae-adern-schiefergruen-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-tau |
+| Schiefergrüne Tauaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-tau | pflücken plant-tiefquell-algae-adern-schiefergruen-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-tau |
+| Schiefergrüne Tauaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-tau | pflücken plant-wiesenrain-flower-adern-schiefergruen-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-tau |
 | Schiefergrüne Tauaderfarn · Harzwald | plant-harzwald-fern-adern-schiefergruen-tau | pflücken plant-harzwald-fern-adern-schiefergruen-tau · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-fern-adern-schiefergruen-tau |
 | Schiefergrüne Tauaderfarn · Schattendach | plant-schattendach-fern-adern-schiefergruen-tau | pflücken plant-schattendach-fern-adern-schiefergruen-tau · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-schiefergruen-tau |
 | Schiefergrüne Tauaderhalm · Windrain | plant-windrain-grass-adern-schiefergruen-tau | pflücken plant-windrain-grass-adern-schiefergruen-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-schiefergruen-tau |
@@ -102,6 +105,3 @@
 | Schiefergrüne Tautropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-tau | pflücken plant-tiefquell-fern-tropf-schiefergruen-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-tau |
 | Schiefergrüne Tautropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-tau | pflücken plant-harzwald-grass-tropf-schiefergruen-tau · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-tau |
 | Schiefergrüne Tautropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-tau | pflücken plant-wiesenrain-moss-tropf-schiefergruen-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-tau |
-| Schieferharnisch | zwerg-schieferharnisch | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Schieferharnisch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei zwerg | ausruesten zwerg-schieferharnisch |
-| Schiefermesser | slate-knife | 2 × Schiefer, 1 × Holzbündel → 1 × Schiefermesser | Steinmetz und Schliff | ausruesten slate-knife |
-| Schiffsnieten | ship-nails | 2 × Eisen aus aktivem Abbau → 1 × Schiffsnieten | Schmiede | Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken, Fischerboot · Aschenbecken · Starktakelung · +315 weitere · verwendung ship-nails |

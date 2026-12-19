@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Kerbdolch aus Kupfer · Raukamm bis Kettenrock aus Feuerstein · Glimmforst
+# Kerbdolch aus Kupfer · Harzwacht bis Kettenrock aus Feuerstein · Frostgrat
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Kerbdolch aus Kupfer · Harzwacht | weapon-kurzdolch-copper-ingot-harzwacht | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kerbdolch aus Kupfer · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-kurzdolch-copper-ingot-harzwacht |
 | Kerbdolch aus Kupfer · Raukamm | weapon-kurzdolch-copper-ingot-raukamm | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kerbdolch aus Kupfer · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-kurzdolch-copper-ingot-raukamm |
 | Kerbdolch aus Kupfer · Silberfurt | weapon-kurzdolch-copper-ingot-silberfurt | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kerbdolch aus Kupfer · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-kurzdolch-copper-ingot-silberfurt |
 | Kerbdolch aus Kupfer · Tiefenkrone | weapon-kurzdolch-copper-ingot-tiefenkrone | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kerbdolch aus Kupfer · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-kurzdolch-copper-ingot-tiefenkrone |
@@ -104,4 +105,3 @@
 | Kettenrock aus Eisen · Windkessel | armor-kettenrock-iron-ore-windkessel | 2 × Ringgeflecht aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Kettenrock aus Eisen · Windkessel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-kettenrock-iron-ore-windkessel |
 | Kettenrock aus Feuerstein · Aschensund | armor-kettenrock-flint-nodule-aschensund | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Aschensund | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-aschensund |
 | Kettenrock aus Feuerstein · Frostgrat | armor-kettenrock-flint-nodule-frostgrat | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Frostgrat | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-frostgrat |
-| Kettenrock aus Feuerstein · Glimmforst | armor-kettenrock-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Glimmforst | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-glimmforst |

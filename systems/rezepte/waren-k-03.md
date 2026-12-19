@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Kettenrock aus Feuerstein · Harzwacht bis Kochplattenpanzer
+# Kettenrock aus Feuerstein · Glimmforst bis Knochenplattenpanzer
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Kettenrock aus Feuerstein · Glimmforst | armor-kettenrock-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Glimmforst | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-glimmforst |
 | Kettenrock aus Feuerstein · Harzwacht | armor-kettenrock-flint-nodule-harzwacht | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Harzwacht | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-harzwacht |
 | Kettenrock aus Feuerstein · Quarzsteg | armor-kettenrock-flint-nodule-quarzsteg | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Quarzsteg | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-quarzsteg |
 | Kettenrock aus Feuerstein · Raukamm | armor-kettenrock-flint-nodule-raukamm | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Kettenrock aus Feuerstein · Raukamm | Schmiede · Stufe 1 | ausruesten armor-kettenrock-flint-nodule-raukamm |
@@ -101,7 +102,6 @@
 | Klippenbeere | klippenbeere | pflücken klippenbeere · mountain, forest · sommer, herbst | Stufe 1 | verbrauchen klippenbeere · Fruchtaufstrich mit Klippenbeere, Wandertrunk, Klippenbeerwein |
 | Klippenbeerwein | wein-klippenbeere | 4 × Klippenbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Klippenbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-klippenbeere |
 | Klosterhefe | abteihefe | 1 × Hofhonig, 1 × Gereinigtes Korn, 1 × Brunnenwasser → 3 × Klosterhefe | Brauerei · Abtei | Abteibier |
+| Knoblauch | knoblauch | Bauernhof · hof saeen knoblauch | – | Knoblauchkranz und Fischsuppe · Fischsuppe, Knoblauchkranz |
+| Knoblauchkranz | knoblauchkranz | 3 × Knoblauch, 1 × Hanfgarn → 1 × Knoblauchkranz | Textil und Leder · Seilerei | schutz knoblauch · dämpft sechs Vampyrangriffe, heilt keinen Biss. |
 | Knochenplattenpanzer | urzeitblut-knochenplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Knochenplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei urzeitblut | ausruesten urzeitblut-knochenplattenpanzer |
-| Knotenjacke | brueckenbund-knotenjacke | Auftrag · Stimmen aus Brückenbund | – | ausruesten brueckenbund-knotenjacke |
-| Kochbanane | kochbanane | ernte kochbanane · Bauernhof | – | Gemüsepfanne mit Kochbanane |
-| Kochplattenpanzer | oger-kochplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Kochplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei oger | ausruesten oger-kochplattenpanzer |

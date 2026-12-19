@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Ritterschwert · Kupferarbeiten bis Rundschild aus Ebenerz · Silberfurt
+# Ritterschwert · Eisenarbeiten bis Rundschild aus Ebenerz · Schattentau
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Ritterschwert · Eisenarbeiten | zeug-eisen-ritterschwert | 2 × Eisenbarren, 1 × Leder → 1 × Ritterschwert · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-ritterschwert |
 | Ritterschwert · Kupferarbeiten | zeug-kupfer-ritterschwert | 2 × Kupfer, 1 × Leder → 1 × Ritterschwert · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-ritterschwert |
 | Ritterschwert · Silberarbeiten | zeug-silber-ritterschwert | 2 × Silberbarren, 1 × Leder → 1 × Ritterschwert · Silberarbeiten | Schmiede | ausruesten zeug-silber-ritterschwert |
 | Ritterschwert · Stahlarbeiten | zeug-stahl-ritterschwert | 2 × Stahl, 1 × Leder → 1 × Ritterschwert · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-ritterschwert |
@@ -104,4 +105,3 @@
 | Rundschild aus Ebenerz · Quarzsteg | armor-rundschild-ebon-ore-ingot-quarzsteg | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Quarzsteg | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-quarzsteg |
 | Rundschild aus Ebenerz · Raukamm | armor-rundschild-ebon-ore-ingot-raukamm | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Raukamm | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-raukamm |
 | Rundschild aus Ebenerz · Schattentau | armor-rundschild-ebon-ore-ingot-schattentau | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Schattentau | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-schattentau |
-| Rundschild aus Ebenerz · Silberfurt | armor-rundschild-ebon-ore-ingot-silberfurt | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Silberfurt | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-silberfurt |

@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Abdrucksiegel bis Aschefokus aus Eisen · Glimmforst
+# Abdrucksiegel bis Aschefokus aus Ebenerz · Silberfurt
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | Ahlspieß · Silberarbeiten | zeug-silber-ahlspiess | 2 × Silberbarren, 1 × Holzstab → 1 × Ahlspieß · Silberarbeiten | Schmiede | ausruesten zeug-silber-ahlspiess |
 | Ahlspieß · Stahlarbeiten | zeug-stahl-ahlspiess | 2 × Stahl, 1 × Holzstab → 1 × Ahlspieß · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-ahlspiess |
 | Ahlspieß · Titanarbeiten | zeug-titan-ahlspiess | 2 × Titanbarren, 1 × Holzstab → 1 × Ahlspieß · Titanarbeiten | Schmiede | ausruesten zeug-titan-ahlspiess |
+| Ahnenband | ahnenband | 2 × Leinengarn, 1 × Hofblumen → 1 × Ahnenband | Textil und Leder · Weberei | voodoo schutz oder voodoo gabe · Gabe am Ahnenort. |
 | Alchemie-Fläschchen | alchemie-flaeschchen | 1 × Glas → 2 × Alchemie-Fläschchen | Steinmetz und Schliff · Glaser | Heiltrank, Manatrank |
 | Allackerbeere | allackerbeere | ernte allackerbeere · Bauernhof | – | verbrauchen allackerbeere · Fruchtaufstrich mit Allackerbeere, Allackerbeere-Wein |
 | Allackerbeere-Wein | wein-allackerbeere | 4 × Allackerbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Allackerbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-allackerbeere |
@@ -30,7 +31,7 @@
 | Amanatsu-Wein | wein-amanatsu | 4 × Amanatsu, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Amanatsu-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-amanatsu |
 | Amazonas Guave | amazonas-guave | ernte amazonas-guave · Bauernhof | – | verbrauchen amazonas-guave · Fruchtkaltschale mit Amazonas Guave, Amazonas Guave-Wein |
 | Amazonas Guave-Wein | wein-amazonas-guave | 4 × Amazonas Guave, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Amazonas Guave-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-amazonas-guave |
-| Amboss | amboss | 4 × Eisenbarren, 1 × Baumstamm → 1 × Amboss | Schmiede | gebiet moeblieren amboss · Furtbogen, Uferlamellen, Weidenlanze · +925 weitere · verwendung amboss |
+| Amboss | amboss | 4 × Eisenbarren, 1 × Baumstamm → 1 × Amboss | Schmiede | gebiet moeblieren amboss · Furtbogen, Uferlamellen, Weidenlanze · +940 weitere · verwendung amboss |
 | Ambossbolzen | tiefenschmiede-ambossbolzen | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Ambossbolzen | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei tiefenschmiede | ausruesten tiefenschmiede-ambossbolzen |
 | Amla | amla | ernte amla · Bauernhof | – | verbrauchen amla · Fruchtkaltschale mit Amla, Amla-Wein |
 | Amla-Wein | wein-amla | 4 × Amla, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Amla-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-amla |
@@ -87,6 +88,7 @@
 | Armbrust · Stahlarbeiten | zeug-stahl-armbrust | 2 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-armbrust |
 | Armbrust · Titanarbeiten | zeug-titan-armbrust | 2 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Titanarbeiten | Schmiede | ausruesten zeug-titan-armbrust |
 | Armbrustschaft | armbrustschaft | 2 × Brett, 1 × Holzkeil → 1 × Armbrustschaft | Tischlerei · Schreinerei | Fensterarmbrust aus Bronze · Glimmforst, Fensterarmbrust aus Bronze · Harzwacht, Fensterarmbrust aus Bronze · Raukamm · +47 weitere · verwendung armbrustschaft |
+| Armschienen | armschienen | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Armschienen | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |
 | Aroniawein | wein-apfelbeere | 4 × Apfelbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Aroniawein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-apfelbeere |
 | Aschebank | ash-bench | 3 × Granit, 1 × Obsidian → 1 × Aschebank · auch Markt · kaufe ash-bench | Steinmetz und Schliff | gebiet moeblieren ash-bench |
 | Aschefokus aus Bronze · Glimmforst | weapon-aschefokus-bronze-ingot-glimmforst | 3 × Bronze, 1 × Quarz → 1 × Aschefokus aus Bronze · Glimmforst | Schmiede · Stufe 3 | ausruesten weapon-aschefokus-bronze-ingot-glimmforst |
@@ -103,5 +105,3 @@
 | Aschefokus aus Ebenerz · Harzwacht | weapon-aschefokus-ebon-ore-ingot-harzwacht | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Harzwacht | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-harzwacht |
 | Aschefokus aus Ebenerz · Raukamm | weapon-aschefokus-ebon-ore-ingot-raukamm | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Raukamm | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-raukamm |
 | Aschefokus aus Ebenerz · Silberfurt | weapon-aschefokus-ebon-ore-ingot-silberfurt | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Silberfurt | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-silberfurt |
-| Aschefokus aus Ebenerz · Tiefenkrone | weapon-aschefokus-ebon-ore-ingot-tiefenkrone | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Tiefenkrone | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-tiefenkrone |
-| Aschefokus aus Eisen · Glimmforst | weapon-aschefokus-iron-ore-glimmforst | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Glimmforst | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-glimmforst |

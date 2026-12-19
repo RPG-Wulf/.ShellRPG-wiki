@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Ferras Messer · Der Tintenfisch bis Fischerboot · Menschen · Eisspant
+# Ferras Messer · Der Tintenfisch bis Fischerboot · Litanei der Tiefe · Starktakelung
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | Fischerboot · Bleigewichte · Schutzplanken | ship-faction-bleigewichte-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Bleigewichte · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-bleigewichte-kutter |
 | Fischerboot · Blindglaswerk · Starktakelung | ship-faction-blindglaswerk-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Blindglaswerk · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-blindglaswerk-kutter |
 | Fischerboot · Blindsteinsaat · Schutzplanken | ship-faction-blindsteinsaat-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Blindsteinsaat · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-blindsteinsaat-kutter |
+| Fischerboot · Bluthof · Breitsegel | ship-faction-bluthof-kutter | 10 × Brett, 3 × Balken, 5 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Bluthof · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-bluthof-kutter |
 | Fischerboot · Blutorks · Schutzplanken | ship-race-blutork-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Blutorks · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-race-blutork-kutter |
 | Fischerboot · Brückenbund · Schutzplanken | ship-faction-brueckenbund-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Brückenbund · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-brueckenbund-kutter |
 | Fischerboot · Brückenglocken · Schutzplanken | ship-faction-brueckenglocken-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Brückenglocken · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-brueckenglocken-kutter |
@@ -77,6 +78,7 @@
 | Fischerboot · Grubengilde · Schutzplanken | ship-faction-grubengilde-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Grubengilde · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-grubengilde-kutter |
 | Fischerboot · Hainwacht · Schutzplanken | ship-faction-hainwacht-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Hainwacht · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-hainwacht-kutter |
 | Fischerboot · Halbe Wand · Eisspant | ship-faction-halbe-wand-kutter | 10 × Brett, 4 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Halbe Wand · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-halbe-wand-kutter |
+| Fischerboot · Halblinge · Eisspant | ship-race-halbling-kutter | 10 × Brett, 4 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Halblinge · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-halbling-kutter |
 | Fischerboot · Hangwurzeln · Schutzplanken | ship-faction-hangwurzeln-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Hangwurzeln · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-hangwurzeln-kutter |
 | Fischerboot · Heckenpfad · Eisspant | ship-faction-heckenpfad-kutter | 10 × Brett, 4 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Heckenpfad · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-heckenpfad-kutter |
 | Fischerboot · Heldengilde · Schutzplanken | ship-faction-heldengilde-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Heldengilde · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-heldengilde-kutter |
@@ -103,5 +105,3 @@
 | Fischerboot · Leuchtmoosgärten · Schutzplanken | ship-faction-leuchtmoosgaerten-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Leuchtmoosgärten · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leuchtmoosgaerten-kutter |
 | Fischerboot · Linsenkapitel · Schutzplanken | ship-faction-linsenkapitel-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Linsenkapitel · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-linsenkapitel-kutter |
 | Fischerboot · Litanei der Tiefe · Starktakelung | ship-faction-litanei-der-tiefe-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Litanei der Tiefe · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-litanei-der-tiefe-kutter |
-| Fischerboot · Lycaner · Breitsegel | ship-race-lycaner-kutter | 10 × Brett, 3 × Balken, 5 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Lycaner · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-race-lycaner-kutter |
-| Fischerboot · Menschen · Eisspant | ship-race-human-kutter | 10 × Brett, 4 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Menschen · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-human-kutter |

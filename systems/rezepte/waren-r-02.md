@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Reisekappe aus Mithril · Quarzsteg bis Ritterschwert · Eisenarbeiten
+# Reisekappe aus Mithril · Quarzsteg bis Ritterschwert · Bronzearbeiten
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@
 | Reisekappe aus Stahl · Windkessel | armor-reisekappe-steel-ingot-windkessel | 4 × Stahl, 1 × Wolle → 1 × Reisekappe aus Stahl · Windkessel | Textil und Leder · Stufe 5 | ausruesten armor-reisekappe-steel-ingot-windkessel |
 | Reisekeks | reisekeks | 1 × Feines Brotmehl, 1 × Hühnerei, 1 × Hofhonig → 2 × Reisekeks | Küche · Backhaus · Bibliothek · rezept studieren reisekeks → rezept lernen reisekeks | verbrauchen reisekeks |
 | Reisemantel | reise-mantel | 1 × Wolle, 1 × Fasern → 1 × Reisemantel · auch Startausrüstung | Textil und Leder | ausruesten reise-mantel |
-| Reisemesser | reise-messer | 1 × Eisenbarren, 1 × Holzstab → 1 × Reisemesser · auch Startausrüstung | Schmiede | ausruesten reise-messer · Schreibfeder |
+| Reisemesser | reise-messer | 1 × Eisenbarren, 1 × Holzstab → 1 × Reisemesser · auch Startausrüstung | Schmiede | ausruesten reise-messer · Satz Käfigstäbe, Hölzernes Schaufelblatt, Schreibfeder · +1 weitere · verwendung reise-messer |
 | Reiseschmaus | reiseschmaus | 2 × Nahrung, 1 × Salz → 1 × Reiseschmaus | Küche | verbrauchen reiseschmaus |
 | Reiseschuhe | reiseschuhe | 2 × Leder, 1 × Leinengarn → 1 × Reiseschuhe | Textil und Leder · Gerberei · Werkzeug bleibt · Stahlnadel | ausruesten reiseschuhe |
 | Reisezelt | zelt | 3 × Baumwollstoff, 2 × Hanf- und Flachstau, 3 × Holzstab, 4 × Eisennägel → 1 × Reisezelt · auch Markt · kaufe zelt | Textil und Leder | verkaufe zelt |
@@ -83,7 +83,7 @@
 | Richterdorn | schilfgericht-richterdorn | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Richterdorn | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schilfgericht | ausruesten schilfgericht-richterdorn |
 | Richterschleier | schilfgericht-richterschleier | Auftrag · Stimmen aus Schilfgericht | – | ausruesten schilfgericht-richterschleier |
 | Richtschwert | richtschwert | 2 × Eisenbarren → 1 × Richtschwert | Schmiede | Hinrichtung im Gefangenenmenü |
-| Riemenband | riemenband | 1 × Leder, 1 × Fasern → 2 × Riemenband | Textil und Leder · Gerberei | Uferlamellen, Weidenlanze, Aschenwams der Ruinenleser · +1096 weitere · verwendung riemenband |
+| Riemenband | riemenband | 1 × Leder, 1 × Fasern → 2 × Riemenband | Textil und Leder · Gerberei | Uferlamellen, Weidenlanze, Aschenwams der Ruinenleser · +1108 weitere · verwendung riemenband |
 | Riesengranadilla | riesengranadilla | ernte riesengranadilla · Bauernhof | – | verbrauchen riesengranadilla · Fruchtkaltschale mit Riesengranadilla, Riesengranadilla-Wein |
 | Riesengranadilla-Wein | wein-riesengranadilla | 4 × Riesengranadilla, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Riesengranadilla-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-riesengranadilla |
 | Riffharpune | fischwesen-riffharpune | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Riffharpune | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei fischwesen | ausruesten fischwesen-riffharpune |
@@ -103,5 +103,5 @@
 | Ringgeflecht der Lichtung | dryade-ringgeflecht-der-lichtung | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Ringgeflecht der Lichtung | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei dryade | ausruesten dryade-ringgeflecht-der-lichtung |
 | Rippenklinge | urzeitblut-rippenklinge | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Rippenklinge | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei urzeitblut | ausruesten urzeitblut-rippenklinge |
 | Rippenmantel | urzeitblut-rippenmantel | Auftrag · Stimmen aus Urzeitblütige | – | ausruesten urzeitblut-rippenmantel |
+| Rissgleve | daemon-rissgleve | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Rissgleve | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei daemon | ausruesten daemon-rissgleve |
 | Ritterschwert · Bronzearbeiten | zeug-bronze-ritterschwert | 2 × Bronze, 1 × Leder → 1 × Ritterschwert · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-ritterschwert |
-| Ritterschwert · Eisenarbeiten | zeug-eisen-ritterschwert | 2 × Eisenbarren, 1 × Leder → 1 × Ritterschwert · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-ritterschwert |

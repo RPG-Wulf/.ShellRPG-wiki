@@ -1,10 +1,12 @@
 # Crafting, Socketing, Enchanting, Seelenstein-Schmiede
 
+[Entwicklungsstand v0.34.0](pangae-spielanleitung.md#vogelhandel-und-grube) · Spitzhacke, Schaufel und Wetterstollen gehören zum Bergwerk. `vogelhandel schacht` lässt einen Käfig mit gezähmtem Spatz liefern.
+
 [Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
 
 Für **Eisenbergs Zwergenmet** brauchst du in Eisenberg eine Brauerei und den gesockelten Braubrief `urkunde-zwergenmet`. Wähle `brauerei sockeln zwergenmet`. Erst `brauen zwergenmet` verbraucht die Zutaten. Die Klosterbrauerei trägt den Namen ihrer Abtei und besitzt einen eigenen Sockel. [Siegel und Herkunft](pangae-spielanleitung.md#siegel-und-herkunft) · [Rezeptblätter lernen und verkaufen](pangae-spielanleitung.md#rezeptblätter)
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 Die Weberei fertigt die Ballonhülle, die Seilerei den Tragkorb und die Schmiede den Heizkorb. `kette fehlt linienballon` und `kette fehlt raubballon` zeigen auch alle Vorstufen. Nur Dryaden fertigen Laubflügel und Segelflugzeuge. [Reisebefehle und Baupläne](pangae-spielanleitung.md#luftwege-und-inseln)
 

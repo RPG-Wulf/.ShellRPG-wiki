@@ -1,10 +1,15 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Taufalzblüte · Tiefquell bis Glockenwacht · Rüstung von Leskar von der Sternenbank · Bruststück
+# Glimmgoldene Taubandhalm · Gratkante bis Glockenwacht · Rüstung von Fara von den Schilfstegen · Schild
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Taubandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-tau | pflücken plant-gratkante-grass-band-glimmgold-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-tau |
+| Glimmgoldene Taubandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-tau | pflücken plant-wiesenrain-grass-band-glimmgold-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-tau |
+| Glimmgoldene Taubandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-tau | pflücken plant-auensaum-moss-band-glimmgold-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-tau |
+| Glimmgoldene Taubandmoos · Schattendach | plant-schattendach-moss-band-glimmgold-tau | pflücken plant-schattendach-moss-band-glimmgold-tau · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-moss-band-glimmgold-tau |
+| Glimmgoldene Taubandmoos · Tiefquell | plant-tiefquell-moss-band-glimmgold-tau | pflücken plant-tiefquell-moss-band-glimmgold-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-moss-band-glimmgold-tau |
 | Glimmgoldene Taufalzblüte · Tiefquell | plant-tiefquell-flower-falz-glimmgold-tau | pflücken plant-tiefquell-flower-falz-glimmgold-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | stadt probe plant-tiefquell-flower-falz-glimmgold-tau · Alchemist · einmal je Sorte |
 | Glimmgoldene Taufalzfarn · Gratkante | plant-gratkante-fern-falz-glimmgold-tau | pflücken plant-gratkante-fern-falz-glimmgold-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-fern-falz-glimmgold-tau |
 | Glimmgoldene Taufalzmoos · Aschensenke | plant-aschensenke-moss-falz-glimmgold-tau | pflücken plant-aschensenke-moss-falz-glimmgold-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-moss-falz-glimmgold-tau |
@@ -100,8 +105,3 @@
 | Glockenwacht · Rüstung von Enva die Funkenhüterin · Schild | legend-armor-glockenwacht-enva-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-glockenwacht-enva-offhand |
 | Glockenwacht · Rüstung von Fara von den Schilfstegen · Bruststück | legend-armor-glockenwacht-fara-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-glockenwacht-fara-armor |
 | Glockenwacht · Rüstung von Fara von den Schilfstegen · Schild | legend-armor-glockenwacht-fara-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-glockenwacht-fara-offhand |
-| Glockenwacht · Rüstung von Fendan vom Geisterlicht · Bruststück | legend-armor-glockenwacht-fendan-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-glockenwacht-fendan-armor |
-| Glockenwacht · Rüstung von Fendan vom Geisterlicht · Schild | legend-armor-glockenwacht-fendan-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-glockenwacht-fendan-offhand |
-| Glockenwacht · Rüstung von Isto dem Rundgänger · Bruststück | legend-armor-glockenwacht-isto-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-glockenwacht-isto-armor |
-| Glockenwacht · Rüstung von Isto dem Rundgänger · Schild | legend-armor-glockenwacht-isto-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-glockenwacht-isto-offhand |
-| Glockenwacht · Rüstung von Leskar von der Sternenbank · Bruststück | legend-armor-glockenwacht-leskar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-glockenwacht-leskar-armor |

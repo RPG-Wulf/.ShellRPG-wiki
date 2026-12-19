@@ -1,6 +1,6 @@
 # Gebäude-Upgrades per Command
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 `gebiet bau gerberei` errichtet eine Werkstatt, `gebiet ausbau gerberei 2` erweitert das Gebäude. `stadt ausbau` erhöht dagegen den Rang des gesamten Sitzes. [Siedlungsbau und Voraussetzungen](pangae-spielanleitung.md#vom-lager-zum-königreich)
 

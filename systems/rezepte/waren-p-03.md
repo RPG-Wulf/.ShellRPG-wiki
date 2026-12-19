@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Pernach · Titanarbeiten bis Purpurgranadilla-Wein
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -48,6 +48,7 @@
 | Pistazie | pistazie | ernte pistazie · Bauernhof | – | verbrauchen pistazie · Röstbrot mit Pistazie |
 | Pitahaya | pitahaya | ernte pitahaya · Bauernhof | – | verbrauchen pitahaya · Fruchtkaltschale mit Pitahaya, Pitahaya-Wein |
 | Pitahaya-Wein | wein-pitahaya | 4 × Pitahaya, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Pitahaya-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-pitahaya |
+| Plattenhandschuhe | plattenhandschuhe | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Plattenhandschuhe | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |
 | Pluerry | pluerry | ernte pluerry · Bauernhof | – | verbrauchen pluerry · Mus mit Pluerry, Pluerry-Wein |
 | Pluerry-Wein | wein-pluerry | 4 × Pluerry, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Pluerry-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-pluerry |
 | Plumbata · Bronzearbeiten | zeug-bronze-plumbata | 1 × Bronze, 1 × Holzstab → 1 × Plumbata · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-plumbata |

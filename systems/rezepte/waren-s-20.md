@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Sicheladerfarn · Harzwald bis Schiefergrüne Tauaderblüte · Wiesenrain
+# Schiefergrüne Sicheladeralge · Auensaum bis Schiefergrüne Sicheltropfmoos · Wiesenrain
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Sicheladeralge · Auensaum | plant-auensaum-algae-adern-schiefergruen-sichel | pflücken plant-auensaum-algae-adern-schiefergruen-sichel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-sichel |
+| Schiefergrüne Sicheladeralge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-sichel | pflücken plant-tiefquell-algae-adern-schiefergruen-sichel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-sichel |
+| Schiefergrüne Sicheladerblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-sichel | pflücken plant-wiesenrain-flower-adern-schiefergruen-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-sichel |
 | Schiefergrüne Sicheladerfarn · Harzwald | plant-harzwald-fern-adern-schiefergruen-sichel | pflücken plant-harzwald-fern-adern-schiefergruen-sichel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-fern-adern-schiefergruen-sichel |
 | Schiefergrüne Sicheladerfarn · Schattendach | plant-schattendach-fern-adern-schiefergruen-sichel | pflücken plant-schattendach-fern-adern-schiefergruen-sichel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-schiefergruen-sichel |
 | Schiefergrüne Sicheladerhalm · Windrain | plant-windrain-grass-adern-schiefergruen-sichel | pflücken plant-windrain-grass-adern-schiefergruen-sichel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-schiefergruen-sichel |
@@ -102,6 +105,3 @@
 | Schiefergrüne Sicheltropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-sichel | pflücken plant-tiefquell-fern-tropf-schiefergruen-sichel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-sichel |
 | Schiefergrüne Sicheltropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-sichel | pflücken plant-harzwald-grass-tropf-schiefergruen-sichel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-sichel |
 | Schiefergrüne Sicheltropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-sichel | pflücken plant-wiesenrain-moss-tropf-schiefergruen-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-sichel |
-| Schiefergrüne Tauaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-tau | pflücken plant-auensaum-algae-adern-schiefergruen-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-tau |
-| Schiefergrüne Tauaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-tau | pflücken plant-tiefquell-algae-adern-schiefergruen-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-tau |
-| Schiefergrüne Tauaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-tau | pflücken plant-wiesenrain-flower-adern-schiefergruen-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-tau |

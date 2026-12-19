@@ -1,10 +1,17 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fruchtkaltschale mit Longan bis Fuchsbogen · Erbstück von Sanna am Kupferseil
+# Fruchtkaltschale mit Javaapfel bis Fuchsbogen · Erbstück von Linna vom Fenstergrat
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fruchtkaltschale mit Javaapfel | gericht-javaapfel | 2 × Javaapfel, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Javaapfel | Küche | verbrauchen gericht-javaapfel |
+| Fruchtkaltschale mit Kaktusfeige | gericht-kaktusfeige | 2 × Kaktusfeige, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kaktusfeige | Küche | verbrauchen gericht-kaktusfeige |
+| Fruchtkaltschale mit Kiwano | gericht-kiwano | 2 × Kiwano, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwano | Küche | verbrauchen gericht-kiwano |
+| Fruchtkaltschale mit Kiwi | gericht-kiwi | 2 × Kiwi, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwi | Küche | verbrauchen gericht-kiwi |
+| Fruchtkaltschale mit Kiwibeere | gericht-kiwibeere | 2 × Kiwibeere, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwibeere | Küche | verbrauchen gericht-kiwibeere |
+| Fruchtkaltschale mit Kokum | gericht-kokum | 2 × Kokum, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kokum | Küche | verbrauchen gericht-kokum |
+| Fruchtkaltschale mit Litschi | gericht-litschi | 2 × Litschi, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Litschi | Küche | verbrauchen gericht-litschi |
 | Fruchtkaltschale mit Longan | gericht-longan | 2 × Longan, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Longan | Küche | verbrauchen gericht-longan |
 | Fruchtkaltschale mit Lulo | gericht-lulo | 2 × Lulo, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Lulo | Küche | verbrauchen gericht-lulo |
 | Fruchtkaltschale mit Mangostanfrucht | gericht-mangostanfrucht | 2 × Mangostanfrucht, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Mangostanfrucht | Küche | verbrauchen gericht-mangostanfrucht |
@@ -98,10 +105,3 @@
 | Fuchsbogen · Erbstück von Isto dem Rundgänger | legend-weapon-fuchsbogen-isto | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-fuchsbogen-isto |
 | Fuchsbogen · Erbstück von Leskar von der Sternenbank | legend-weapon-fuchsbogen-leskar | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-leskar |
 | Fuchsbogen · Erbstück von Linna vom Fenstergrat | legend-weapon-fuchsbogen-linna | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-linna |
-| Fuchsbogen · Erbstück von Merris von den Tauterrassen | legend-weapon-fuchsbogen-merris | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-fuchsbogen-merris |
-| Fuchsbogen · Erbstück von Mirve von den Neun Furtsteinen | legend-weapon-fuchsbogen-mirve | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-weapon-fuchsbogen-mirve |
-| Fuchsbogen · Erbstück von Norvek der Salzsucher | legend-weapon-fuchsbogen-norvek | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-fuchsbogen-norvek |
-| Fuchsbogen · Erbstück von Orev der Kartenweber | legend-weapon-fuchsbogen-orev | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-fuchsbogen-orev |
-| Fuchsbogen · Erbstück von Pelka der Farnschreiberin | legend-weapon-fuchsbogen-pelka | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-fuchsbogen-pelka |
-| Fuchsbogen · Erbstück von Rulgar aus dem Schattenzug | legend-weapon-fuchsbogen-rulgar | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-fuchsbogen-rulgar |
-| Fuchsbogen · Erbstück von Sanna am Kupferseil | legend-weapon-fuchsbogen-sanna | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-fuchsbogen-sanna |

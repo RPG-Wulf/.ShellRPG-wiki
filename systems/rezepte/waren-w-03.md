@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Windschwert aus Feuerstein · Glimmforst bis Winterwacht · Rüstung von Tovik am Roten Stein · Bruststück
+# Windschwert aus Eisen · Raukamm bis Winterwacht · Rüstung von Tavin vor dem Morgentor · Schild
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Windschwert aus Eisen · Raukamm | weapon-windschwert-iron-ore-raukamm | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-raukamm |
+| Windschwert aus Eisen · Silberfurt | weapon-windschwert-iron-ore-silberfurt | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-silberfurt |
+| Windschwert aus Eisen · Tiefenkrone | weapon-windschwert-iron-ore-tiefenkrone | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-tiefenkrone |
 | Windschwert aus Feuerstein · Glimmforst | weapon-windschwert-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Leder → 1 × Windschwert aus Feuerstein · Glimmforst | Schmiede · Stufe 1 | ausruesten weapon-windschwert-flint-nodule-glimmforst |
 | Windschwert aus Feuerstein · Harzwacht | weapon-windschwert-flint-nodule-harzwacht | 2 × Feuerstein, 1 × Leder → 1 × Windschwert aus Feuerstein · Harzwacht | Schmiede · Stufe 1 | ausruesten weapon-windschwert-flint-nodule-harzwacht |
 | Windschwert aus Feuerstein · Raukamm | weapon-windschwert-flint-nodule-raukamm | 2 × Feuerstein, 1 × Leder → 1 × Windschwert aus Feuerstein · Raukamm | Schmiede · Stufe 1 | ausruesten weapon-windschwert-flint-nodule-raukamm |
@@ -102,6 +105,3 @@
 | Winterwacht · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-winterwacht-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-winterwacht-sorell-offhand |
 | Winterwacht · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-winterwacht-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-winterwacht-tavin-armor |
 | Winterwacht · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-winterwacht-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-winterwacht-tavin-offhand |
-| Winterwacht · Rüstung von Torun der Pegler · Bruststück | legend-armor-winterwacht-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-winterwacht-torun-armor |
-| Winterwacht · Rüstung von Torun der Pegler · Schild | legend-armor-winterwacht-torun-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-winterwacht-torun-offhand |
-| Winterwacht · Rüstung von Tovik am Roten Stein · Bruststück | legend-armor-winterwacht-tovik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-winterwacht-tovik-armor |

@@ -1,12 +1,14 @@
-# Pangae spielen · v0.33.0
+# Pangae spielen · v0.34.0
 
-**Entwicklungsstand.** Diese Anleitung beschreibt v0.33.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
+**Entwicklungsstand.** Diese Anleitung beschreibt v0.34.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
 
-[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Siedlungslager](#wenn-das-gepäck-voll-ist) · [Schafzucht](#werkzeuge-und-tierzucht) · [Identitäten](#häute-und-identitäten) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
+[Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Gerüchte](#gerüchte-häuser-und-aufträge) · [Schutz](#körper-und-schutz) · [Terminal](#die-kurzen-wege-im-terminal) · [Landschaft](#gaias-gleichgewicht) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Siedlungslager](#wenn-das-gepäck-voll-ist) · [Schafzucht](#werkzeuge-und-tierzucht) · [Identitäten](#häute-und-identitäten) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
 
 ## Deine Figur
 
-Wähle Volk, Herkunft, Gesicht, die angebotenen Farbtöne, Kampfklasse und Startberuf. Die Haare gehören zum Gesicht. Bei färbbarem Haar kannst du später etwa `haarfarbe copper` eingeben. Ein fest gemaltes Fell braucht keine zusätzliche Haarschicht. Frühere Porträtzuordnungen bleiben lesbar.
+Wähle Volk, Herkunft und Gesicht. Probiere danach die für dieses Gesicht gezeichneten Frisuren. Der Irokese ist für alle 120 menschlichen Gesichter und die ersten vier Orkgesichter je Geschlecht vorhanden. Andere Gesichter haben eigene Varianten oder ihre natürliche Kontur. Eine Glatze steht nicht zur Wahl. Bei färbbarem Haar gibt es Schwarz, Dunkelbraun, Blond, Kupferrot und Grau. Bart und Haupthaar bekommen denselben Farbton. Später geht zum Beispiel `haarfarbe copper`. Fell, Hörner und Schuppen behalten ihre Form.
+
+Wähle Kampfklasse, Startberuf und bei Bedarf einen Bund. 25 Völker stehen zur Wahl. Antiker und Hautwechsler bleiben Figuren der Spielwelt. `fraktionen alle` listet die Bünde auf. Mit `fraktionen wolfsmeisterei` liest du die Geschichte eines Bundes. `fraktion dienst` kostet je nach Auftrag zwei Nahrung, Holz oder Stein. Frühestens 144 Welttakte später kannst du wieder dienen. Dein Ruf beim Bund steigt, ein benannter Gegenbund reagiert ablehnend. Ein Saatdienst verbessert den Boden um sechs Punkte, ein Kahlschlag schwächt ihn ebenso stark. Im Umland wird darüber gesprochen.
 
 | Heimat | Porträtreihe | An der Küste |
 | --- | --- | --- |
@@ -15,7 +17,7 @@ Wähle Volk, Herkunft, Gesicht, die angebotenen Farbtöne, Kampfklasse und Start
 | Sonnenried | Sahrava | Kähne bringen das Zuckerrohr durch die neuen Kanäle. |
 | Ardenor | Lianshu, Karschan oder Qasira | Zwischen Flussgärten, Gebirgspass und Karawanenwegen liegen zwei große Umschlagplätze. |
 
-Die sechs menschlichen Reihen haben eigene Gesichter und Farbpaletten. Für Orks gibt es Grün- und Blautöne, für Blutorks Rottöne, für Dunkelelfen und dämonische Wirte Mitternachtsblau. Der Wirt ist eine Porträtvariante. Ein Dämon in der Spielwelt braucht einen besessenen Wirt. Für die spätere Vampyrgestalt wählst du einen fahlblauen Ton.
+Die sechs menschlichen Reihen haben eigene Gesichter und Farbpaletten. Für Orks gibt es Grün- und Blautöne, für Blutorks Rottöne, für Dunkelelfen und dämonische Wirte Mitternachtsblau. Ein spielbarer Dämon erwacht an einem freien Beschwörungsort unter Tage. Ein im Ritual gerufener Dämon hat als eigenständige Figur einen Wirt. Für die spätere Vampyrgestalt wählst du einen fahlblauen Ton.
 
 Jedes **+** gibt genau einen der 18 Startpunkte an den gewählten Wert. Vor dem Speichern nimmt **−** ihn zurück. Du kannst bis zu drei Punkte je Wert verteilen und den Rest aufsparen. Jede neue Stufe bringt fünf Punkte. Vorübergehende Wirkungen verbrauchen keine Punkte.
 
@@ -33,7 +35,7 @@ Jedes **+** gibt genau einen der 18 Startpunkte an den gewählten Wert. Vor dem 
 
 ## Die ersten 24 Stunden
 
-Ohne ausdrückliche Wahl beginnst du gesund. Nur bei der Erschaffung kannst du **Vampyr** oder **Werwolf** als Infektion wählen. Im Terminal funktioniert etwa `create mensch mage vampyr`. Ein Lycaner ist ein eigenes Volk. Die Infektion ist davon unabhängig.
+Bei der Erschaffung kannst du **Vampyr** oder **Werwolf** als Infektion wählen, etwa mit `create mensch mage vampyr`. Du erwachst nach dem Angriff einen Wegschritt von einer zufällig gewählten menschlichen Siedlung entfernt. Die Wahl des Volkes Lycaner schließt den Werwolfsbiss ein. Dämonen starten im Aschekreis ohne Infektion. Alle übrigen Figuren beginnen ohne ausdrückliche Wahl gesund.
 
 1. Prüfe mit `infektion` die Symptome und den Zeitpunkt der ersten Verwandlung. Die drei Phasen dauern jeweils acht echte Stunden.
 2. Sammle mit `sammeln herb` Kräuter. `behandeln` kostet ein Kraut und lindert die Beschwerden einmal je Phase. Unbehandelt leidet beim Vampyr die Ausdauer, beim Werwolf die Geschicklichkeit. Jede versorgte Phase mindert den späteren Drang.
@@ -47,6 +49,40 @@ Ohne ausdrückliche Wahl beginnst du gesund. Nur bei der Erschaffung kannst du *
 
 **Drei Uhren im Spiel.** Die Infektion folgt den tatsächlich vergangenen Stunden. Bürger und Suchtrupps arbeiten in Welttakten. Die Wirkungsdauer von Wein, Früchten und Aschepakt zählt die eigenen Takte der Figur. Für Läden und Rituale gilt Berliner Ortszeit.
 
+## Gerüchte Häuser und Aufträge
+
+Bei der Wolfsmeisterei und den Silbermähnen geht es um Werwölfe, bei Vampyrjägern und Bluthof um Vampyre. `orden` nennt Rang und Gegenpartei. Suche mit `orden spur` vor den Toren eine Fährte. Am selben Ort bleiben zwölf Welttakte für `orden schutz` mit einem Kraut und einer Nahrung. So gewinnst du auf beiden Seiten Ansehen. Angehörige der Jägerorden können ab Stufe vier stattdessen `orden jagd` wählen.
+
+`geruechte` merkt sich, was du hier hörst. Am Ursprung kannst du mit `geruechte pruefen 1` die erste Meldung prüfen. Reise weiter und nutze `geruechte erzaehlen 1`. Verwende jeweils die angezeigte Nummer. Eine Nachricht bleibt 120 Welttakte im Umlauf. Augenzeugen können an deinem Ruf etwas ändern. Das spürst du beim Einkauf. Rituale hinterlassen auch ohne Zeugen Spuren, die in der Nähe die Begegnungen beeinflussen. Die Spur verblasst mit der Zeit.
+
+`haus` zeigt die Türen auf deinem Feld. Nutze die angezeigte Kennung für `haus besuchen ID` oder `haus zweikampf ID`. Der Besitzer trägt einen Schlüssel, seine Ausrüstung bestimmt die Stärke im Übungskampf. Je nach Tageszeit ist er unterwegs. Nach einem Streit in der Taverne kann ihn die Wache bei regulärer Tagschicht bis zehn Uhr am nächsten Morgen festhalten. Bei `haus einbrechen ID` riskierst du eine Anzeige. Nach Erfolg kannst du mit `haus stehlen ID Ware` ein Stück aus dem Vorrat nehmen. Dann verlässt du das Haus.
+
+`quest tafel` zeigt die Aufträge. Ein Ortsauftrag braucht mindestens drei Stunden, eine Spurensuche zwölf, eine Fernreise drei Tage, eine Expedition eine Woche, ein Feldzug zwei und eine Sage drei Wochen. Die Zeit läuft auch abgemeldet. Erst ein erreichtes Ziel startet die Frist für das nächste. Prüfe mit `quest ID`, wann du die nächste Aufgabe erfüllen kannst. Andere Arbeiten und Reisen bleiben möglich. Am Ende holst du mit `quest abholen ID` deinen Lohn.
+
+## Körper und Schutz
+
+`zustand` zeigt Hunger, Müdigkeit, Gift und Flüche. Ab 60 Hunger sinkt die Stärke, ab 60 Müdigkeit leidet das Geschick. `mahlzeit` kostet einen Vorrat und stillt 35 Hunger. Gerichte und kleine Happen sättigen unterschiedlich. `rasten` senkt Müdigkeit. `schutz gift` verbraucht eine Gegentinktur. Ein angelegter Heilsbringer verkürzt die Giftwirkung und hilft beim Rasten. Der Glücksbringer erleichtert Angriffe.
+
+* `schutz knoblauch` verbraucht einen Knoblauchkranz und schwächt sechs Vampyrtreffer. Die Frist der Infektion läuft weiter. Gegen Mondreißer helfen eine Silberwaffe, ein Jagdbogen mit Silberpfeilen oder eine Bannfalle.
+* Für den erfundenen Ahnenabend brauchst du ein Ahnenband, ein Wasser und eine Nahrung. Besuche Friedhof, Kirche oder Abtei. `voodoo gabe` löst den Fluch Bleizunge. `voodoo schutz` ruft einen Schutzgeist.
+* `falle jagd` stellt die Kastenfalle in Wald oder Gras auf. `falle fisch` setzt eine Reuse am Wasser. `falle bann` bindet einen Mondreißer. Mit `falle` prüfst du den Ort und die Restzeit. Kehre für `falle holen` oder `falle abbauen` dorthin zurück.
+
+## Gaias Gleichgewicht
+
+Alle 144 Welttakte sucht Gaia eine freie Düne. Gras fasst Wurzeln und ein bisheriges Grasland wird zur Wüste. Bleibt die neue Wiese frei und gesund, wird sie im nächsten Zyklus zu Wald. Ein anderer Wald weicht dafür einer Wiese. Jede der drei Landschaften behält bei jedem Tausch ihre Fläche. Die Bodenart am Ort kann sich trotzdem mehrfach ändern, auch wenn niemand eingreift.
+
+Mit `land bilanz` siehst du die wandelbaren Flächen, beide Koordinaten und den Anlass der letzten Wechsel. Die Vorschau nennt den nächsten Naturzyklus und zeigt nach der Regenzeit, wo sich Wald bilden könnte. Im Terminal öffnet `z` die Bodenpflege und die Bilanz. `gaia` beschreibt zusätzlich die Schäden am Boden. Siedlungen, bewirtschaftete Außenposten, Bergzüge, Wasserflächen und besondere Wälder bleiben geschützt. Ohne geeignete Gegenfläche entfällt der Tausch. Ein stark geschädigter Standort braucht zuerst Erholung. Freier Boden mit negativer Vitalität erholt sich alle 144 Welttakte um sechs Punkte bis auf null. In dieser Zeit dürfen dort weder ein Lager noch ein laufendes Vorhaben stehen.
+
+* Erkunde mit `land` die Lage. Für `land begruenen` brauchst du in der Wüste zwei Nahrung und ein Brunnenwasser. Auf Grasland kostet `land pflanzen` zwei Nahrung. Nach jeweils 24 Welttakten wird getauscht, sofern die Gegenfläche frei ist. Auch nach einer Begrünung kann ohne weiteres Zutun Wald entstehen. `land` zeigt das früheste Ende der 144 Takte Jungwuchs an. Die Pflanzung auf Gras beschleunigt das Wachstum.
+* Für `holzfaellerlager bauen` brauchst du im Wald drei Holz und zwei Stein. Du erhältst beim Holzsammeln dort zwei Holz zusätzlich. `holzfaellerlager roden` bringt dem Besitzer acht Holz. Die Stümpfe zählen bereits zur Grasfläche und verschwinden nach 48 Welttakten.
+* Holzeinschlag senkt die Vitalität. Stark geschädigter Wald kann zu Grasland werden. Ab −30 Vitalität droht Grasland die Verödung. Bodenpflege mit `reinigen` kann den Wandel beschleunigen oder vor dem Umschlag aufhalten. Die Karte im Terminal, Gaias Ortsangabe, Sandabbau, Pflanzen, Wildtiere und Geländeziele von Aufträgen richten sich nach dem veränderten Boden. Wege und Tore bleiben an ihrem Ort.
+
+### Die Flur erkunden
+
+`flur` zeigt deinen Standort als @. Weltfeld und Flur haben getrennte Koordinaten. So liegt die Flur 540,250 in der Mitte des Weltfeldes 54,25. Für die Anreise zählt das Weltfeld. Gehe mit `flur n`, `flur o`, `flur s` oder `flur w`. Das große Kartenraster bleibt für Fernreisen erhalten. Jedes Feld enthält 100 Teilfelder. Im großen Atlas sind das 3 360 × 2 160 Positionen pro Ebene einschließlich Wasser und Fels. Am Rand einer Flur beginnt ein normaler Reiseabschnitt. Versperrte Wege bleiben gesperrt.
+
+`flur sammeln` kostet vier Ausdauer. H bedeutet Holz, S Stein, E Eisen, D Sand, K Kräuter, F Fasern und N Nahrung. Nimm für Holz die Holzfälleraxt mit, für Stein und Eisen eine Spitzhacke und für Sand eine Schaufel. Ein Punkt in halber Höhe markiert eine abgeerntete Stelle. Sie erholt sich für alle gemeinsam in 144 Welttakten.
+
 ## Vier Kontinente und acht Häfen
 
 `küsten` zeigt drei wachsende Risse und die Handelsziele. Alle vier Landmassen sind noch zu Fuß verbunden. Die Messwerte ändern sich in der Spielzeit. Bestehende Wege und Siedlungen bleiben begehbar.
@@ -59,6 +95,12 @@ Ohne ausdrückliche Wahl beginnst du gesund. Nur bei der Erschaffung kannst du *
 | Sonnenried | Sonnenkai · Rohrzucker | Seidenbucht · Bambus |
 
 Reise mit `gehe zu Frostkai` zur Mole. `werft` zeigt verfügbare Schiffe. Baue eines mit `werft bau <Schiff-ID>`. Halte Schiffsnieten und eine Nahrung bereit und schicke das Schiff mit `werft handel <Schiff-ID> Sonnenkai` los. Nach der Rückkehr erhältst du mit `werft ertrag` das Schiff und Rohrzucker. Für Fangfahrten gibt es `werft ausfahrt <Schiff-ID>`. Unterwegs bleibt das Schiff bei der Mannschaft.
+
+### Auf dem Handelsweg
+
+`karren wood 2` schickt zwei Holz mit Karren und Reiseproviant zu einem erreichbaren Käufer. Auf dem großen Atlas prüfen Händler Bestände, Preis und Geldbeutel. Der Wagen fährt pro Welttakt höchstens ein begehbares Feld. Der Fuhrmann kann beim Aufbruch eine Meldung mitnehmen, die am Ziel unbekannt ist. Erst bei der Ankunft erzählt er sie weiter, sofern sie dort noch neu ist. Datum, Quelle und Wahrheitsstatus bleiben gleich. Nach der Heimfahrt findest du dieselbe Tür und denselben Bewohner wieder. Erst die Ankunft entscheidet den Verkauf. Dein Karren kommt mit Erlös und Restware zurück.
+
+Am Hafen nutzt du einen Kutter mit `werft fischen ID`. Für einen Frachter wählst du mit `werft fracht ID Hafen Menge` einen Handelshafen und eine bis acht Ladungen. Die Mole hat begrenzten Warenumschlag. Prüfe die Fahrt mit `werft` und hole mit `werft ertrag` die Rückladung ab.
 
 ## Luftwege und Inseln
 
@@ -113,7 +155,7 @@ Suche einen freien Gründungsplatz. Am markierten Platz liefert `gebiet versorgu
 
 1. Baue mit `stadt bauen haus` dein erstes Wohnhaus. `stadt ausbau` bezahlt den nächsten Schritt, wenn du genug Häuser und Vorräte hast.
 2. Ab dem Weiler öffnet `königreich` die Übersicht. Zwei Grundplätze plus ein Platz je Wohnhaus stehen zur Verfügung. Jede Anwerbung kostet zwei Nahrung. Jede Rolle kann einmal besetzt werden.
-3. Beginne mit `stadt anwerben bauer`, `stadt anwerben holzfaeller` und `stadt anwerben bergarbeiter`. Alle zwölf Welttakte entstehen je vier Nahrung, Holz und Stein. Diese drei Erträge reichen für weitere Häuser und den Ausbau bis zum Schloss.
+3. Beginne mit `stadt anwerben bauer`, `stadt anwerben holzfaeller` und `stadt anwerben bergarbeiter`. Während der Arbeitszeiten entstehen alle zwölf Welttakte je vier Nahrung, Holz und Stein. Diese drei Erträge reichen für weitere Häuser und den Ausbau bis zum Schloss.
 4. Prüfe in der Übersicht Bestand, geplanten Bedarf, Ertrag, Saldo und fehlende Waren. Bei einer fehlenden Zutat siehst du den Grund direkt beim Beruf. Steuere eine Stelle mit `stadt pausieren bauer`, `stadt fortsetzen bauer` oder `stadt entlassen bauer`. Liefere fehlende Werkzeuge aus deiner Truhe zurück ins Gepäck.
 
 | Ausbauziel | Häuser insgesamt | Holz | Stein | Nahrung |
@@ -125,9 +167,23 @@ Suche einen freien Gründungsplatz. Am markierten Platz liefert `gebiet versorgu
 
 Die Tabelle zeigt die Kosten des jeweiligen Ausbaus. Hausbau und Anwerbung kommen hinzu. Gebäude im Bezirk haben eigene Stufen. `gebiet bau gerberei` errichtet eine Gerberei, `gebiet ausbau gerberei 2` erweitert sie. `gebiet bau wahrzeichen` wählt das Wahrzeichen des Gründervolks.
 
+Die Hauszahlen sind Mindestwerte für die nächste Stufe. Weitere Wohnhäuser kannst du ohne feste Obergrenze errichten. Der erste Weiler hat ein Wohnhaus und zwei Diensthäuser. Für jede Anwerbung vergibst du automatisch eine freie Adresse. Die Liste `stadt gebaeude` zeigt Bauwerke. Für eine gewöhnliche Werkstatt kannst du weitere Arbeitsorte bezahlen. `stadt zweig schreinerei` eröffnet nach der ersten Schreinerei einen eigenen Standort. Lege Material und Werkzeug dort ein, dann nutze etwa `lager schreinerei-2 herstellen werkzeugstiel`. Unikate, Brauerei und Abtei haben keine Zweigstellen.
+
+Stelle dich als Regent auf ein freies Nachbarfeld der Hauptstadt oder eines bereits angeschlossenen Feldes. `stadt besetzen` verbindet es in einer der vier Hauptrichtungen mit dem Reich. Bis zu acht zusätzliche Felder sind möglich. Jeder Anschluss kostet sechs Holz, vier Stein und zwei Nahrung, mit Rathaus drei Holz, zwei Stein und zwei Nahrung. Auf den angeschlossenen Feldern wächst der Ertrag einer Flursuche um ein Stück. Eine Badestube hilft beim Ausruhen. Der Taubenschlag beschleunigt Nachrichten und die Zehntscheune bringt bei jeder zehnten Getreideernte eine zusätzliche Einheit.
+
 ### Wer übernimmt welche Arbeit?
 
-Zur Wahl stehen **23 Spezialisten**. Holzfäller, Bergarbeiter und Bauer liefern die Grundversorgung. Hanfbauer, Seiler, Wagner, Papiermacher, Schäfer und Klosterbrauer ergänzen die Werkstätten. Der Hanfbauer braucht eine Sichel, der Seiler drei Litzen und ein Seilerrad. Der Schäfer in der Schäferei schert alle schurreifen Tiere mit einer Schafschere. Der Klosterbrauer prüft neben den Zutaten auch den Sockel der Abtei.
+`stadt bewerber schmied zwerg 1` zeigt drei Varianten. `stadt anwerben schmied zwerg 1 b` wählt die zweite aus. Insgesamt gibt es 100.000 Grundfiguren mit jeweils drei Varianten. Eine Kennung kann nur einmal gleichzeitig besetzt sein. Neben dem Namen steht die Arbeitszeit nach der Berliner Spieluhr. Variante a arbeitet von 9 bis 12 und von 14 bis 18 Uhr, b von 17 bis 20 und von 22 bis 2 Uhr, c von 1 bis 4 und von 6 bis 10 Uhr. Die Ruhezeiten und die Freilassung nach einem Streit verschieben sich mit der Schicht. Schlaf, Essenspausen und Haft unterbrechen die Arbeit. Ausgefallene Schichten werden nicht nachbezahlt. Der Zwergenschmied gibt einer passenden Metallwaffe oder Metallrüstung mit `schmiede auftrag CODE` einen Punkt Qualität. Dafür braucht er eine eigene Schmiede und die Zutaten. Ein menschliches Reich erwirbt so keine zwergischen Mithrilrezepte.
+
+### Vogelhandel und Grube
+
+Baue `stadt bauen vogelhandel` und `stadt bauen minenschacht`. Wirb Vogelfänger und Vogelhändler an. Lege Fangnetz, Vogelkäfig, Gerste und Wasser in den Vogelhandel. `vogelhandel lager` beauftragt Fang und Zähmung. Beim gezähmten Spatz bleibt der Käfig gebunden. `vogelhandel markt` beauftragt einen Verkauf und `vogelhandel schacht` die Lieferung in den freien Schacht. `vogelhandel pause` hält den Auftrag an.
+
+Lege Spitzhacke, Schaufel, zwei Grubenausbauten, Handhaspel, Förderkübel und Wasserrinne in das Schachtlager. Nutze `schacht ausbauen`, `schacht wetterstollen` und `schacht entwaessern`. `schacht` zeigt den Zustand. Ein versorgter Warnvogel braucht Gerste und Wasser. Mit `werk mine` arbeitest du am Schacht. Bei einer Sperre folgst du dem Hinweis auf `schacht lueften` oder `schacht schoepfen`. Der Warnspatz gehört zur Spielwelt.
+
+### Weitere Berufe
+
+Zur Wahl stehen **25 Spezialisten**. Vogelfänger und Vogelhändler arbeiten im Vogelhandel. Holzfäller, Bergarbeiter und Bauer liefern die Grundversorgung. Hanfbauer, Seiler, Wagner, Papiermacher, Schäfer und Klosterbrauer ergänzen die Werkstätten. Der Hanfbauer braucht eine Sichel, der Seiler drei Litzen und ein Seilerrad. Der Schäfer in der Schäferei schert alle schurreifen Tiere mit einer Schafschere. Der Klosterbrauer prüft neben den Zutaten auch den Sockel der Abtei.
 
 Außerdem liefern Schmied, Alchemist und Flachsbauer Eisen, Kräuter und Fasern. Der Bildhauer verarbeitet Stein für einen Auftrag. Der Wachszieher braucht Wachs, Docht und Wachszieherei. Winzer, Weintraubenstampferin, Halblingsgärtner und Brauer versorgen Hof und Brauerei. Walfänger, Totengräber, Kleriker und Druide helfen bei besonderen Tätigkeiten. Der Kundschafter führt die Expeditionen.
 
@@ -177,7 +233,7 @@ Ohne eigenen Sitz kannst du Lieferungen unterwegs abholen. Nach der Gründung ka
 
 * **Schmiede**. Für Schafschere, Sichel, Sense und viele Waffen brauchst du Amboss, Schmiedezange, Schmiedehammer und Esse. Baue zuerst den Blasebalg aus Brettern, Leder und Nieten. `kette fehlt esse` zeigt die Ofenbauteile. Die Werkzeuge bleiben erhalten. `acker ernten 1` benötigt bei Getreide eine Sense oder Sichel, `acker dreschen weizen` den Dreschflegel.
 * **Schäferei**. Suche Wildschafe zu Fuß in Steppe, Hügeln, Gebirge, Frostheide oder am Pass. Nutze `zaehmen wildschaf` dreimal auf demselben Feld mit jeweils einem Vorrat und mindestens einem Welttakt Abstand. Wiederhole die Annäherung für das zweite Tier. Zahme Tiere sind das Gründerpaar.
-* **Nachzucht**. Errichte `gebiet bau schaeferei`. `hof wildschaf zucht` kostet eine Portion Zuchtfutter aus Gerste und Treber. Wähle dreimal über je zehn Welttakte die ruhige Linie. Die Schäferei kreuzt fremde Weidelinien ein. `hof wildschaf aufnehmen` bringt ein Hausschaf in den Stall. Ist er voll, wartet es. Zwei Hausschafe vermehren sich bis zur Grenze von zwölf. `hof scheren` ist erstmals nach sechs Takten mit einer Schafschere möglich.
+* **Nachzucht**. Errichte `gebiet bau schaeferei`. Mit `hof wildschaf domestizieren` übernimmst du ein zahmes Wildschaf direkt. Für die Zucht aus zwei zahmen Tieren brauchst du einen aktiven Schäfer. `hof wildschaf zucht` kostet eine Portion Zuchtfutter aus Gerste und Treber. Wähle dreimal über je zehn Welttakte die ruhige Linie. Die Schäferei kreuzt fremde Weidelinien ein. `hof wildschaf aufnehmen` bringt ein Hausschaf in den Stall. Ist er voll, wartet es. Zwei Hausschafe vermehren sich bis zur Grenze von zwölf. Ein aktiver Schäfer braucht je angefangene vier Tiere alle zehn Takte ein Heu und ein Wasser im Lager der Schäferei. Heu fällt bei Gerste und Weizen an. Ohne Versorgung ruhen Wollwachstum und Nachwuchs. `hof scheren` ist erstmals nach sechs Takten mit einer Schafschere möglich.
 * **Hanf und Flachs**. `hof saeen hanf` liefert Faserhanf. Röste ihn mit Wasser und trenne mit Breche und Hechel Langfasern und Werg. Die Spindel braucht einen Stab und einen gebrannten Wirtel. Spinne Langhanf zu Garn und schlage in der Seilerei drei Litzen zum Seil. Mit Leinengarn entsteht Schiffstau. `hof saeen flachs`, `acker spinnen` und `acker weben` führen über die Spindel zum Webstuhl.
 * **Wagnerei**. Verbinde Nabe, Speichensatz und Felgenkranz mit einem eisernen Radreifen. Zwei Räder und eine Achse tragen den Marktkarren, vier Räder und zwei Achsen den Pferdewagen.
 * **Schreibstube**. Mische Werg mit Flachsfasern zu Hadern. Die Papiermühle schlägt sie mit Wasser zu Brei, schöpft nasse Bogen und presst sie mit Leim zu Schreibpapier. Schneide mit dem Reisemesser Schreibfedern aus einem Kielbündel. Für Abschriften brauchst du Feder, Tintenfass, Bogen, Tinte und Einband. Der Mörser hilft bei Eisengallus-, Ruß-, Tang- und Schilftinte. Prüfe deinen Bezug mit `kette fehlt iron-gall-ink`.
@@ -253,7 +309,7 @@ Im Flussland kannst du ab Stufe zwei mit `jagen furtraeuber` einen menschlichen 
 
 Entscheide vor dem Gerben. `gerben ork` verarbeitet eine rohe Orkhaut mit Salz zu orkischem Leder. `leder schneiden ork` liefert zwei Lederstücke. Eine gegerbte Haut hat ihre Gestalt verloren.
 
-Als Hautwechsler kannst du mit `wandel praegen orkhaut` eine rohe Haut für eine dauerhafte Identität verbrauchen. `menschenhaut` und `daemonenhaut` funktionieren ebenso. Alternativ bringt `wandel tauschen orkhaut` zwei Vorräte. `wandel archiv` zeigt bis zu 50 Identitäten. Im Spiegelhaus unter **Spionage und Spiegelwasser** siehst du die Namen und Gesichter. Beim Wechsel ändern sich der Anzeigename und das Porträt. Für Dämonenhaut zeigt das Porträt einen Dämon im Wirt. `wandel annehmen 1` kostet sechs Ausdauer. `wandel ablegen` bewahrt die Gestalt für später auf. Bei einer misslungenen Spionage wird nur die enttarnte Identität unbrauchbar. `wandel vergessen 1` entfernt sie unwiderruflich. Fähigkeiten, Herkunft, Eigentum und Fahndung bleiben an die Figur gebunden.
+Hautwechsler sind von der neuen Charakterwahl ausgeschlossen. Nur bei einer schon bestehenden Hautwechslerfigur kannst du mit `wandel praegen orkhaut` eine rohe Haut für eine dauerhafte Identität verbrauchen. `menschenhaut` und `daemonenhaut` funktionieren ebenso. Alternativ bringt `wandel tauschen orkhaut` zwei Vorräte. `wandel archiv` zeigt bis zu 50 Identitäten. Im Spiegelhaus unter **Spionage und Spiegelwasser** siehst du die Namen und Gesichter. Beim Wechsel ändern sich der Anzeigename und das Porträt. Für Dämonenhaut zeigt das Porträt einen Dämon im Wirt. `wandel annehmen 1` kostet sechs Ausdauer. `wandel ablegen` bewahrt die Gestalt für später auf. Bei einer misslungenen Spionage wird nur die enttarnte Identität unbrauchbar. `wandel vergessen 1` entfernt sie unwiderruflich. Fähigkeiten, Herkunft, Eigentum und Fahndung bleiben an die Figur gebunden.
 
 ## Die Anderwelt
 
@@ -273,6 +329,10 @@ Ein Nekromant kann die Toten befragen, die Ruhe eines Friedhofs stören oder ihn
 | `b0471` · `aschepakt` | An Veyrs erwachtem Aschetor unter Tage, Nacht, Holzkohle und Schatten | 14 | *Veyr, da mihi vim. Accipe vocem meam.* Zwölf eigene Takte lang +2 Zerstörung und −2 Redegewandheit. Der Pakt kostet drei Moral. |
 
 Nacht gilt von 22 bis vor 9 Uhr. Die Dämmerung für den Wirtebann reicht von 5 bis vor 10 Uhr oder von 19 bis vor 23 Uhr. Für andere Rufe können Mondphase, Weihe, Gilde oder Gegenstand maßgeblich sein. Das vierte Blatt nennt die Bedingungen.
+
+## Die kurzen Wege im Terminal
+
+Öffne mit `m` das Menü. Wähle eine Nummer, suche mit `/` oder kehre mit `0` zurück. Die Pfeiltasten oder `n o s w` gehen in eine Himmelsrichtung. `k` zeigt die Karte, `z` die Ziele und `x` bricht den Weg ab. Mit `i` prüfst du Ausrüstung und Gepäck. `j rucksack` zeigt die fehlenden Teile. `b` öffnet den Bau, `t` die Stadt, `q` die Aufträge und `c` den Kampf und die Rituale. `g` zeigt Meldungen, `y` die Völker und Bünde. Bei der Erschaffung prüfst du Frisur und Haarfarbe am fertigen Gesicht.
 
 ## Was zuerst ausprobieren?
 

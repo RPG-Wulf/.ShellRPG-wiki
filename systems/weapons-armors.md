@@ -1,6 +1,8 @@
 # Waffen- und Rüstungsfamilien
 
-## Pangae · v0.33.0 im Entwicklungsstand
+[Entwicklungsstand v0.34.0](pangae-spielanleitung.md#körper-und-schutz) · Silber hilft gegen Mondreißer. Ein Knoblauchkranz mildert sechs Vampyrtreffer.
+
+## Pangae · v0.34.0 im Entwicklungsstand
 
 Auf einem Rohstoffplatz nutzt du das Katapult gegen Wegelagerer und das Trebuchet gegen fremde Fraktionen. Nur wenn du die Maschine beim Vorstoß ausdrücklich wählst, verbrauchst du Felsbrocken. [Reisebefehle und Baupläne](pangae-spielanleitung.md#luftwege-und-inseln)
 

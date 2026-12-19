@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Langschild aus Quarz · Raukamm bis Luzerner Hammer · Titanarbeiten
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -46,12 +46,14 @@
 | Laubflügel | laubfluegel | 2 × Bambus, 2 × Leinen, 1 × Harzleim → 1 × Laubflügel | Textil und Leder · Weberei · Volk dryade | Segelflugzeug |
 | Laubkleid | elf-laubkleid | Auftrag · Stimmen aus Elfen | – | ausruesten elf-laubkleid |
 | Lebertran | lebertran | 2 × Dorschleber, 1 × Lagena · Tonflasche, 1 × Feuerholz → 1 × Lebertran · auch Markt · kaufe lebertran | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen lebertran |
-| Leder | leather-strip | 1 × Rohhaut, 1 × Salz → 2 × Leder | Textil und Leder | Stufenstiefel der tiefen Treppe, Ufergeflecht der Schleusen, Wallpanzer der Ersten Wacht · +648 weitere · verwendung leather-strip |
-| Ledergurt | ledergurt | 2 × Leder, 1 × Gurtschnalle, 2 × Kupferniete → 1 × Ledergurt | Textil und Leder · Gerberei | Uferlamellen, Aschenwams der Ruinenleser, Ufergeflecht der Schleusen · +572 weitere · verwendung ledergurt |
+| Leder | leather-strip | 1 × Rohhaut, 1 × Salz → 2 × Leder | Textil und Leder | Stufenstiefel der tiefen Treppe, Ufergeflecht der Schleusen, Wallpanzer der Ersten Wacht · +654 weitere · verwendung leather-strip |
+| Ledergurt | ledergurt | 2 × Leder, 1 × Gurtschnalle, 2 × Kupferniete → 1 × Ledergurt | Textil und Leder · Gerberei | Uferlamellen, Aschenwams der Ruinenleser, Ufergeflecht der Schleusen · +574 weitere · verwendung ledergurt |
 | Lederwams | leather-vest | 4 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Lederwams | Textil und Leder | ausruesten leather-vest |
 | Lehmfachwerk | lehmwand | 2 × Brett, 3 × Grubenlehm, 1 × Flachsfaser → 1 × Lehmfachwerk · auch Markt · kaufe lehmwand | Tischlerei | verkaufe lehmwand |
-| Leinen | linen-bolt | 2 × Leinengarn → 1 × Leinen | Textil und Leder · Weberei · Werkzeug bleibt · Webstuhl | Ballonhülle, Bergläufermantel, Laubflügel · +324 weitere · verwendung linen-bolt |
-| Leinengarn | flax-yarn | acker spinnen mit Handspindel · alternativ kaufe flax-yarn | – | acker weben · Furtbogen, Basaltlanze, Steppenkerbklinge · +53 weitere · verwendung flax-yarn |
+| Leinen | linen-bolt | 2 × Leinengarn → 1 × Leinen | Textil und Leder · Weberei · Werkzeug bleibt · Webstuhl | Ballonhülle, Bergläufermantel, Laubflügel · +332 weitere · verwendung linen-bolt |
+| Leinengarn | flax-yarn | acker spinnen mit Handspindel · alternativ kaufe flax-yarn | – | acker weben · Ahnenband, Furtbogen, Basaltlanze · +60 weitere · verwendung flax-yarn |
+| Leinenhemd | leinenhemd | 2 × Leinen, 1 × Leinengarn → 1 × Leinenhemd | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
+| Leinenhose | leinenhose | 2 × Leinen, 1 × Leinengarn → 1 × Leinenhose | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
 | Leinenrobe | linen-robe | 3 × Leinen → 1 × Leinenrobe | Textil und Leder | ausruesten linen-robe |
 | Leinenstoff | leinen | 2 × Leinengarn → 1 × Leinenstoff · auch Markt · kaufe leinen | Textil und Leder · Werkzeug bleibt · Webstuhl | verkaufe leinen · Banner, Edles Bett, Frischkäse · +9 weitere · verwendung leinen |
 | Leinentunika | linen-tunic | 3 × Leinen → 1 × Leinentunika | Textil und Leder | ausruesten linen-tunic |

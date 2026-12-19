@@ -1,12 +1,14 @@
 # Pangae
 
-[Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
+[Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md) · [Bünde und Dienste](rezepte/buende.md)
+
+Regen bringt Gras in die Wüste. Aus der Wiese kann Wald werden. `land bilanz` zeigt für jeden Wechsel die Gegenfläche. Prüfe vor dem Aufbruch `zustand` und `geruechte`. Im Terminal öffnet `m` das Menü.
 
 [Interaktive Weltkarte](/pangae/) · [Klassische Welt](/world/) · [Charaktere](/)
 
 ## Einstieg in die Welt
 
-Die [Spielanleitung für Pangae v0.33.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+Die [Spielanleitung für Pangae v0.34.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
 
 | Spielerfrage | Weg im Spiel |
 | --- | --- |

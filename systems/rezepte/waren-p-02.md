@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Panzertunika aus Schiefer · Tiefenkrone bis Pernach · Stahlarbeiten
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@
 | Pepino-Wein | wein-pepino | 4 × Pepino, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Pepino-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-pepino |
 | Pequi | pequi | ernte pequi · Bauernhof | – | verbrauchen pequi · Fruchtbrei mit Pequi, Pequi-Wein |
 | Pequi-Wein | wein-pequi | 4 × Pequi, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Pequi-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-pequi |
-| Pergamentblatt | parchment-leaf | 1 × Pergamenthaut → 1 × Pergamentblatt | Textil und Leder · Pergamentwerkstatt | Vergoldeter Riegelpsalter, Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf · +86 weitere · verwendung parchment-leaf |
+| Pergamentblatt | parchment-leaf | 1 × Pergamenthaut → 1 × Pergamentblatt | Textil und Leder · Pergamentwerkstatt | Vergoldeter Riegelpsalter, Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf · +90 weitere · verwendung parchment-leaf |
 | Pergamenthaut | raw-hide | 1 × Rohhaut, 1 × Salz → 1 × Pergamenthaut | Skriptorium · Pergamentwerkstatt | Feinleder, Pergamentblatt |
 | Perlmuttpanzer | fischwesen-perlmuttpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Perlmuttpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei fischwesen | ausruesten fischwesen-perlmuttpanzer |
 | Pernach · Bronzearbeiten | zeug-bronze-pernach | 2 × Bronze, 1 × Holzstab → 1 × Pernach · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-pernach |

@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Tiefenbeil aus Mithril · Silberfurt bis Torgleve aus Mithril · Silberfurt
+# Tiefenbeil aus Mithril · Harzwacht bis Torgleve aus Mithril · Harzwacht
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Tiefenbeil aus Mithril · Harzwacht | weapon-tiefenbeil-mithril-harzwacht | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-harzwacht |
+| Tiefenbeil aus Mithril · Raukamm | weapon-tiefenbeil-mithril-raukamm | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-raukamm |
 | Tiefenbeil aus Mithril · Silberfurt | weapon-tiefenbeil-mithril-silberfurt | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-silberfurt |
 | Tiefenbeil aus Mithril · Tiefenkrone | weapon-tiefenbeil-mithril-tiefenkrone | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-tiefenkrone |
 | Tiefenbeil aus Quarz · Glimmforst | weapon-tiefenbeil-quartz-glimmforst | 4 × Quarz, 1 × Holzstab → 1 × Tiefenbeil aus Quarz · Glimmforst | Schmiede · Stufe 5 | ausruesten weapon-tiefenbeil-quartz-glimmforst |
@@ -59,7 +61,7 @@
 | Tiefes Wasser · Die Post der Quallen | b6016 | Markt · kaufe b6016 | – | buch b6016 |
 | Tiefes Wasser · Die schwarze Tinte | b6316 | Markt · kaufe b6316 | – | buch b6316 |
 | Tierfutter | horse-feed | acker · Anbau, Verarbeitung oder Stall | – | Pferdezucht |
-| Tintenfass | tintenfass | 1 × Geschlämmter Töpferton, 1 × Feuerholz → 1 × Tintenfass | Skriptorium · Tintenwerkstatt | Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf, Schriftrolle · Rauchschirm · +94 weitere · verwendung tintenfass |
+| Tintenfass | tintenfass | 1 × Geschlämmter Töpferton, 1 × Feuerholz → 1 × Tintenfass | Skriptorium · Tintenwerkstatt | Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf, Schriftrolle · Rauchschirm · +98 weitere · verwendung tintenfass |
 | Tisch | table | 4 × Brett, 4 × Holzstab → 1 × Tisch · auch Markt · kaufe table | Tischlerei | gebiet moeblieren table |
 | Tischlöffel mit Holzgriff · Eisen | eisenloeffel | 1 × Löffellaffe aus Eisen, 1 × Holzgriff → 1 × Tischlöffel mit Holzgriff · Eisen · auch Markt · kaufe eisenloeffel | Tischlerei | verkaufe eisenloeffel |
 | Tischlöffel mit Holzgriff · Stahl | stahlloeffel | 1 × Löffellaffe aus Stahl, 1 × Holzgriff → 1 × Tischlöffel mit Holzgriff · Stahl · auch Markt · kaufe stahlloeffel | Tischlerei | verkaufe stahlloeffel |
@@ -69,7 +71,7 @@
 | Titanrahmen | titanrahmen | 1 × Titanbarren → 1 × Titanrahmen | Mechanik · Schmiede · Forschung · orunthal | Zwergen-Wächtermechanismus |
 | Tomate | tomate | ernte tomate · Bauernhof | – | Salat mit Tomate |
 | Tomatillo | tomatillo | ernte tomatillo · Bauernhof | – | Gemüsepfanne mit Tomatillo |
-| Tonbecher | tonbecher | 1 × Geschlämmter Töpferton → 1 × Tonbecher | Steinmetz und Schliff | Auenbier im Tonbecher |
+| Tonbecher | tonbecher | 1 × Geschlämmter Töpferton → 1 × Tonbecher | Steinmetz und Schliff | Auenbier im Tonbecher, Vogelkäfig |
 | Tonkrug | tonkrug | 2 × Geschlämmter Töpferton → 1 × Tonkrug | Steinmetz und Schliff | Auenbier im Tonbecher |
 | Torgleve aus Bronze · Glimmforst | weapon-torgleve-bronze-ingot-glimmforst | 1 × Stangenblatt aus Bronze, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Bronze · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-torgleve-bronze-ingot-glimmforst |
 | Torgleve aus Bronze · Harzwacht | weapon-torgleve-bronze-ingot-harzwacht | 1 × Stangenblatt aus Bronze, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Bronze · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-torgleve-bronze-ingot-harzwacht |
@@ -103,5 +105,3 @@
 | Torgleve aus Kupfer · Tiefenkrone | weapon-torgleve-copper-ingot-tiefenkrone | 1 × Stangenblatt aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Kupfer · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-torgleve-copper-ingot-tiefenkrone |
 | Torgleve aus Mithril · Glimmforst | weapon-torgleve-mithril-glimmforst | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-glimmforst |
 | Torgleve aus Mithril · Harzwacht | weapon-torgleve-mithril-harzwacht | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-harzwacht |
-| Torgleve aus Mithril · Raukamm | weapon-torgleve-mithril-raukamm | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-raukamm |
-| Torgleve aus Mithril · Silberfurt | weapon-torgleve-mithril-silberfurt | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-silberfurt |

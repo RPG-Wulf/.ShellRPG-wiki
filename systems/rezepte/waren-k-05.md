@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Küstenbogen aus Dämonit · Silberfurt bis Küstenfrachter · Orden der Gelösten Waage · Schutzplanken
+# Küstenbogen aus Bronze · Tiefenkrone bis Küstenfrachter · Menschen · Eisspant
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Küstenbogen aus Bronze · Tiefenkrone | weapon-kuestenbogen-bronze-ingot-tiefenkrone | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Tiefenkrone | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-tiefenkrone |
+| Küstenbogen aus Dämonit · Glimmforst | weapon-kuestenbogen-demonite-ingot-glimmforst | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Glimmforst | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-glimmforst |
+| Küstenbogen aus Dämonit · Harzwacht | weapon-kuestenbogen-demonite-ingot-harzwacht | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Harzwacht | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-harzwacht |
+| Küstenbogen aus Dämonit · Raukamm | weapon-kuestenbogen-demonite-ingot-raukamm | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Raukamm | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-raukamm |
 | Küstenbogen aus Dämonit · Silberfurt | weapon-kuestenbogen-demonite-ingot-silberfurt | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Silberfurt | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-silberfurt |
 | Küstenbogen aus Dämonit · Tiefenkrone | weapon-kuestenbogen-demonite-ingot-tiefenkrone | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Tiefenkrone | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-tiefenkrone |
 | Küstenbogen aus Ebenerz · Glimmforst | weapon-kuestenbogen-ebon-ore-ingot-glimmforst | 1 × Bogenrohling, 1 × Bogensehne, 1 × Ebenerz → 1 × Küstenbogen aus Ebenerz · Glimmforst | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-ebon-ore-ingot-glimmforst |
@@ -101,7 +105,3 @@
 | Küstenfrachter · Leersaum · Schutzplanken | ship-faction-leersaum-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Leersaum · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leersaum-segler |
 | Küstenfrachter · Linsenkapitel · Breitsegel | ship-faction-linsenkapitel-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Linsenkapitel · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-linsenkapitel-segler |
 | Küstenfrachter · Menschen · Eisspant | ship-race-human-segler | 18 × Brett, 6 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Menschen · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-human-segler |
-| Küstenfrachter · Moosnacht · Schutzplanken | ship-faction-moosnacht-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Moosnacht · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-moosnacht-segler |
-| Küstenfrachter · Nachtsamt · Breitsegel | ship-faction-nachtsamt-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Nachtsamt · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-nachtsamt-segler |
-| Küstenfrachter · Namenlose Halle · Breitsegel | ship-faction-namenlose-halle-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Namenlose Halle · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-namenlose-halle-segler |
-| Küstenfrachter · Orden der Gelösten Waage · Schutzplanken | ship-faction-geloeste-waage-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Orden der Gelösten Waage · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-geloeste-waage-segler |

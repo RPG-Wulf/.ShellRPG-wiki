@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Blutorange bis Brandwacht · Rüstung von Brannok unter den Glimmerbögen · Schild
+# Blaue Heckenkirsche bis Brandwacht · Rüstung von Bera vom Moosbruch · Bruststück
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Blaue Heckenkirsche | blaue-heckenkirsche | ernte blaue-heckenkirsche · Bauernhof | – | verbrauchen blaue-heckenkirsche · Fruchtaufstrich mit Blaue Heckenkirsche, Blaue Heckenkirsche-Wein |
+| Blaue Heckenkirsche-Wein | wein-blaue-heckenkirsche | 4 × Blaue Heckenkirsche, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Blaue Heckenkirsche-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-blaue-heckenkirsche |
 | Blutorange | blutorange | ernte blutorange · Bauernhof | – | verbrauchen blutorange · Marmelade mit Blutorange, Blutorange-Wein |
 | Blutorange-Wein | wein-blutorange | 4 × Blutorange, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Blutorange-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-blutorange |
 | Bodenkirsche | bodenkirsche | ernte bodenkirsche · Bauernhof | – | verbrauchen bodenkirsche · Fruchtaufstrich mit Bodenkirsche, Bodenkirsche-Wein |
@@ -99,9 +101,7 @@
 | Borstentalisman | hoglin-borstentalisman | Auftrag · Pfand für Hoglins | – | ausruesten hoglin-borstentalisman |
 | Boysenbeere | boysenbeere | ernte boysenbeere · Bauernhof | – | verbrauchen boysenbeere · Fruchtaufstrich mit Boysenbeere, Boysenbeere-Wein |
 | Boysenbeere-Wein | wein-boysenbeere | 4 × Boysenbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Boysenbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-boysenbeere |
+| Brandspindel | daemon-brandspindel | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Brandspindel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei daemon | ausruesten daemon-brandspindel |
 | Brandwacht · Rüstung von Anrik dem Nebelläufer · Bruststück | legend-armor-brandwacht-anrik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-brandwacht-anrik-armor |
 | Brandwacht · Rüstung von Anrik dem Nebelläufer · Schild | legend-armor-brandwacht-anrik-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-brandwacht-anrik-offhand |
 | Brandwacht · Rüstung von Bera vom Moosbruch · Bruststück | legend-armor-brandwacht-bera-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-brandwacht-bera-armor |
-| Brandwacht · Rüstung von Bera vom Moosbruch · Schild | legend-armor-brandwacht-bera-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-brandwacht-bera-offhand |
-| Brandwacht · Rüstung von Brannok unter den Glimmerbögen · Bruststück | legend-armor-brandwacht-brannok-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-brandwacht-brannok-armor |
-| Brandwacht · Rüstung von Brannok unter den Glimmerbögen · Schild | legend-armor-brandwacht-brannok-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-brandwacht-brannok-offhand |

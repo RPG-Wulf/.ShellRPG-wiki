@@ -2,7 +2,7 @@
 
 [Waren und Rezepte](../systems/rezepte/README.md) · [Betriebe und Bedarf](../systems/rezepte/betriebe.md) · [Rituale und Befehle](../systems/rezepte/aktionen.md)
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 ### Warum sehe ich einen Befehl aus der Anleitung nicht?
 

@@ -2,7 +2,7 @@
 
 [Waren und Rezepte](rezepte/README.md) · [Betriebe und Bedarf](rezepte/betriebe.md) · [Rituale und Befehle](rezepte/aktionen.md)
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 Dein eigenes Fernglas zeigt mit `fernglas 5` die Aussicht auf einen Fund. Ein Stundenglas gibt nach zwölf Takten ein Zeitzeichen. Mit einem eigenen Linienballon sparen Menschen die drei Gold Fahrpreis. [Reisebefehle und Baupläne](pangae-spielanleitung.md#luftwege-und-inseln)
 

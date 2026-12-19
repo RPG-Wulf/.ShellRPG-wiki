@@ -1,8 +1,10 @@
 # WWW-Guide
 
+[Entwicklungsstand v0.34.0](../systems/pangae-spielanleitung.md#deine-figur) · Wähle die Herkunft, dann das Gesicht. Frisuren hängen vom Gesicht ab. Bart und Haupthaar bekommen dieselbe Farbe.
+
 [Waren und Rezepte](../systems/rezepte/README.md) · [Betriebe und Bedarf](../systems/rezepte/betriebe.md) · [Rituale und Befehle](../systems/rezepte/aktionen.md)
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 Auf der Karte öffnet **Luftwege und Inseln** die Buchung und den Seeatlas. Vor dem Einstieg absteigen. Dein Standort bestimmt, welche Reisen du buchen kannst. [Reisebefehle und Baupläne](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 

@@ -1,10 +1,15 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Saumfalzblüte · Tiefquell bis Glimmgoldene Sichelbandmoos · Tiefquell
+# Glimmgoldene Saumbandhalm · Gratkante bis Glimmgoldene Sichelbandhalm · Aschensenke
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Saumbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-saum | pflücken plant-gratkante-grass-band-glimmgold-saum · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-saum |
+| Glimmgoldene Saumbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-saum | pflücken plant-wiesenrain-grass-band-glimmgold-saum · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-saum |
+| Glimmgoldene Saumbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-saum | pflücken plant-auensaum-moss-band-glimmgold-saum · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-saum |
+| Glimmgoldene Saumbandmoos · Schattendach | plant-schattendach-moss-band-glimmgold-saum | pflücken plant-schattendach-moss-band-glimmgold-saum · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-moss-band-glimmgold-saum |
+| Glimmgoldene Saumbandmoos · Tiefquell | plant-tiefquell-moss-band-glimmgold-saum | pflücken plant-tiefquell-moss-band-glimmgold-saum · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-moss-band-glimmgold-saum |
 | Glimmgoldene Saumfalzblüte · Tiefquell | plant-tiefquell-flower-falz-glimmgold-saum | pflücken plant-tiefquell-flower-falz-glimmgold-saum · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | stadt probe plant-tiefquell-flower-falz-glimmgold-saum · Alchemist · einmal je Sorte |
 | Glimmgoldene Saumfalzfarn · Gratkante | plant-gratkante-fern-falz-glimmgold-saum | pflücken plant-gratkante-fern-falz-glimmgold-saum · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-fern-falz-glimmgold-saum |
 | Glimmgoldene Saumfalzmoos · Aschensenke | plant-aschensenke-moss-falz-glimmgold-saum | pflücken plant-aschensenke-moss-falz-glimmgold-saum · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-moss-falz-glimmgold-saum |
@@ -100,8 +105,3 @@
 | Glimmgoldene Sichelbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-sichel | pflücken plant-glimmhain-fern-band-glimmgold-sichel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-sichel |
 | Glimmgoldene Sichelbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-sichel | pflücken plant-sporenmulde-fern-band-glimmgold-sichel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-sichel |
 | Glimmgoldene Sichelbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-sichel | pflücken plant-aschensenke-grass-band-glimmgold-sichel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-sichel |
-| Glimmgoldene Sichelbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-sichel | pflücken plant-gratkante-grass-band-glimmgold-sichel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-sichel |
-| Glimmgoldene Sichelbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-sichel | pflücken plant-wiesenrain-grass-band-glimmgold-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-sichel |
-| Glimmgoldene Sichelbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-sichel | pflücken plant-auensaum-moss-band-glimmgold-sichel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-sichel |
-| Glimmgoldene Sichelbandmoos · Schattendach | plant-schattendach-moss-band-glimmgold-sichel | pflücken plant-schattendach-moss-band-glimmgold-sichel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-moss-band-glimmgold-sichel |
-| Glimmgoldene Sichelbandmoos · Tiefquell | plant-tiefquell-moss-band-glimmgold-sichel | pflücken plant-tiefquell-moss-band-glimmgold-sichel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-moss-band-glimmgold-sichel |

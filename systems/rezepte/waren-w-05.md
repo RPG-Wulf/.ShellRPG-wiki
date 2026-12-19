@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Wurfaxt · Silberarbeiten bis Wurzelumhang
+# Wüstenschleier bis Wurzelumhang
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Wüstenschleier | schlangenwesen-wuestenschleier | Auftrag · Stimmen aus Sssrathi | – | ausruesten schlangenwesen-wuestenschleier |
+| Wurfaxt · Bronzearbeiten | zeug-bronze-wurfaxt | 2 × Bronze, 1 × Holzstab → 1 × Wurfaxt · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-wurfaxt |
+| Wurfaxt · Eisenarbeiten | zeug-eisen-wurfaxt | 2 × Eisenbarren, 1 × Holzstab → 1 × Wurfaxt · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-wurfaxt |
+| Wurfaxt · Kupferarbeiten | zeug-kupfer-wurfaxt | 2 × Kupfer, 1 × Holzstab → 1 × Wurfaxt · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-wurfaxt |
 | Wurfaxt · Silberarbeiten | zeug-silber-wurfaxt | 2 × Silberbarren, 1 × Holzstab → 1 × Wurfaxt · Silberarbeiten | Schmiede | ausruesten zeug-silber-wurfaxt |
 | Wurfaxt · Stahlarbeiten | zeug-stahl-wurfaxt | 2 × Stahl, 1 × Holzstab → 1 × Wurfaxt · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-wurfaxt |
 | Wurfaxt · Titanarbeiten | zeug-titan-wurfaxt | 2 × Titanbarren, 1 × Holzstab → 1 × Wurfaxt · Titanarbeiten | Schmiede | ausruesten zeug-titan-wurfaxt |

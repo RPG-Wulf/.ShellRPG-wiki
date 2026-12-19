@@ -1,6 +1,8 @@
-# Weltkarte — 4096×4096 Chunk-Welt
+# Die wandelbare Welt von Pangae
 
-## Pangae · v0.33.0 im Entwicklungsstand
+Jedes Kartenfeld umfasst 100 Teilfelder. Erkunde sie mit `flur`. Über `land bilanz` siehst du, wie Wald, Grasland und Wüste ihren Platz wechseln, während die Gesamtflächen gleich bleiben. [Gaias Gleichgewicht und Flurkarte](../systems/pangae-spielanleitung.md#gaias-gleichgewicht)
+
+## Pangae · v0.34.0 im Entwicklungsstand
 
 Zu jedem der vier Segelflugplätze gehören drei Flugziele. Auf den acht Ballonplätzen wählen Menschen eine sichere Linie, Goblins einen riskanten Raubzug. Die 100 Inseln erreichst du nur von der Küstenmole mit einem eigenen Schiff. [Reisebefehle und Baupläne](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 

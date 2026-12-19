@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Betriebe und Bedarf
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 ## Bauen und einlagern
 
@@ -13,6 +13,7 @@ Die Tabelle nennt den Grundpreis der ersten Baustufe. Rabatte und Ausbauten steh
 | Arzt | gebiet bau arzt | 4 × Holz, 2 × Stein, 1 × Nahrung | In der Praxis entstehen Heiltränke. |
 | Aschengießerei | gebiet bau aschenguss | 5 × Holz, 4 × Stein, 2 × Nahrung | Der Aschengießer verarbeitet Splitter aus den Ascherissen. |
 | Backhaus | gebiet bau backhaus | 7 × Holz, 3 × Stein, 2 × Nahrung | Bietet dem Bäcker den Arbeitsplatz für Lohnbrot. |
+| Badestube | gebiet bau badestube | 4 × Holz, 2 × Stein, 1 × Nahrung | Das warme Bad verbessert die Ausdauer bei der Rast im eigenen Bezirk. |
 | Bauernhof | gebiet bau bauernhof | 6 × Holz, 4 × Stein, 1 × Nahrung | Ernte Früchte, Zuckerrohr, Ingwer oder Bambus. Pflug und Bambuskorb erhöhen den Ertrag. |
 | Bibliothek | gebiet bau bibliothek | 5 × Holz, 2 × Stein, 2 × Nahrung | Die Vorlagen bringen bei Schreibarbeiten zusätzliche Erfahrung. |
 | Bienenstand | gebiet bau bienenstand | 7 × Holz, 4 × Stein, 2 × Nahrung | Der Imker versorgt die Völker und erntet Honig und Wachs. |
@@ -45,14 +46,16 @@ Die Tabelle nennt den Grundpreis der ersten Baustufe. Rabatte und Ausbauten steh
 | Markthalle | gebiet bau markt | 4 × Holz, 4 × Stein, 1 × Nahrung | Lokale Zwischenhändler senken Preise in der eigenen Siedlung. |
 | Maschinenhalle | gebiet bau maschinenhalle | 7 × Holz, 3 × Stein, 2 × Nahrung | Zwergenmechaniker montieren Automaten für den Bergbau. |
 | Stadtmauer | gebiet bau mauer | 6 × Holz, 4 × Stein, 1 × Nahrung | Befestigt das Wohngebiet gegen Kreaturen. |
+| Minenschacht | gebiet bau minenschacht | 7 × Holz, 2 × Stein, 2 × Nahrung | Stütze den Schacht, richte eine Haspel ein und sorge für Luft und Wasserabfluss. |
 | Mühle | gebiet bau muehle | 6 × Holz, 2 × Stein, 1 × Nahrung | Mahlt Korn am festen Arbeitsplatz. |
 | Palas | gebiet bau palast | 4 × Holz, 3 × Stein, 1 × Nahrung | Die Palastwache schützt Sitz und Besucher des Rats. |
 | Papiermühle | gebiet bau papiermuehle | 4 × Holz, 2 × Stein, 1 × Nahrung | Papiermacher fertigen Papier aus Fasern. |
 | Pergamentwerkstatt | gebiet bau pergamentwerkstatt | 5 × Holz, 3 × Stein, 2 × Nahrung | Pergamentmacher bereiten Häute zur Beschriftung auf. |
 | Pfeilmacherei | gebiet bau pfeilmacher | 6 × Holz, 4 × Stein, 1 × Nahrung | Pfeilmacher und Fletscher fertigen Schäfte und Befiederung. |
 | Plattnerei | gebiet bau plattnerei | 6 × Holz, 3 × Stein, 1 × Nahrung | Der Plattner verarbeitet Metallteile zu Rüstung. |
+| Rathaus | gebiet bau rathaus | 7 × Holz, 4 × Stein, 2 × Nahrung | Die Schreiber halbieren beim Gebietserwerb die Kosten für Holz und Stein. |
 | Saline | gebiet bau saline | 4 × Holz, 3 × Stein, 1 × Nahrung | Die Sieder fördern Sole. Siede daraus mit Feuerholz Salz. |
-| Schäferei | gebiet bau schaeferei | 5 × Holz, 2 × Stein, 2 × Nahrung | Züchte aus zahmen Wildschafen eine ruhige Herde. |
+| Schäferei | gebiet bau schaeferei | 5 × Holz, 2 × Stein, 2 × Nahrung | Nimm zahme Wildschafe auf. Der Schäfer füttert und züchtet die Herde. |
 | Scheune | gebiet bau scheune | 4 × Holz, 3 × Stein, 1 × Nahrung | Sie schützt das Erntegut und hält Arbeitsvorräte trocken. |
 | Schleiferei | gebiet bau schleiferei | 6 × Holz, 2 × Stein, 1 × Nahrung | Der Schleifer veredelt rohe Klingen. |
 | Schmiede | gebiet bau schmied | 5 × Holz, 4 × Stein, 2 × Nahrung | Der Schmied bringt Metall und Klingenrohlinge in Form. |
@@ -67,10 +70,12 @@ Die Tabelle nennt den Grundpreis der ersten Baustufe. Rabatte und Ausbauten steh
 | Stall | gebiet bau stall | 7 × Holz, 2 × Stein, 2 × Nahrung | Geschützter Arbeitsplatz für den Viehhof. |
 | Steinbruch | gebiet bau steinbruch | 7 × Holz, 2 × Stein, 2 × Nahrung | Der Bruchbetrieb erleichtert den Materialabbau im Bezirk. |
 | Steinbrücke | gebiet bau steinbruecke | 6 × Holz, 4 × Stein, 1 × Nahrung | Ein steinerner Handelsweg mindert die Einkaufskosten. |
+| Taubenschlag | gebiet bau taubenschlag | 6 × Holz, 4 × Stein, 1 × Nahrung | Brieftauben melden in der Hauptstadt Gerüchte aus bis zu 18 Feldern sofort. |
 | Taverne | gebiet bau taverne | 6 × Holz, 3 × Stein, 1 × Nahrung | Der Schankwirt bewirtet Reisende. Rasten bringt mehr Ausdauer. |
 | Tintenwerkstatt | gebiet bau tintenwerkstatt | 5 × Holz, 2 × Stein, 2 × Nahrung | Der Tintenmacher verarbeitet pflanzliche und mineralische Farben. |
 | Torhaus | gebiet bau torhaus | 4 × Holz, 2 × Stein, 1 × Nahrung | Das Tor ist bei einer Begegnung ein verteidigbarer Rückzugspunkt. |
 | Viehzucht | gebiet bau viehzucht | 7 × Holz, 3 × Stein, 2 × Nahrung | Der Hirte sammelt Milch und Eier. Schafwolle wird geschoren. |
+| Vogelhandel | gebiet bau vogelhandel | 6 × Holz, 3 × Stein, 1 × Nahrung | Vogelfänger und Vogelhändler versorgen fremde Gruben oder den eigenen Schacht. |
 | Waaghaus | gebiet bau waaghaus | 6 × Holz, 3 × Stein, 1 × Nahrung | Prüft vereinbarte Mengen bei der Warenübergabe. |
 | Wachszieherei | gebiet bau wachszieherei | 5 × Holz, 3 × Stein, 2 × Nahrung | Der Wachszieher zieht Kerzen aus Wachs und Dochten. |
 | Wachturm | gebiet bau wachturm | 5 × Holz, 3 × Stein, 2 × Nahrung | Wachgänge schaffen Vorwarnzeit. |
@@ -87,6 +92,7 @@ Die Tabelle nennt den Grundpreis der ersten Baustufe. Rabatte und Ausbauten steh
 | Spiegelhaus | gebiet bau wahrzeichen-gestaltwandler | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
 | Prismenwarte | gebiet bau wahrzeichen-gnom | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
 | Sporendom | gebiet bau wahrzeichen-goblin | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
+| Siebenreiserhof | gebiet bau wahrzeichen-halbling | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
 | Wabenturm | gebiet bau wahrzeichen-hive-minds | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
 | Sternenobservatorium | gebiet bau wahrzeichen-hochelf | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
 | Grubenfort | gebiet bau wahrzeichen-hoger | 12 × Holz, 12 × Stein, 6 × Nahrung | Wahrzeichen des Gründervolks. Stärkt die Wache. |
@@ -106,11 +112,12 @@ Die Tabelle nennt den Grundpreis der ersten Baustufe. Rabatte und Ausbauten steh
 | Wassermühle | gebiet bau wassermuehle | 7 × Holz, 2 × Stein, 2 × Nahrung | Rad und Mahlstein verarbeiten Korn zu Mehl. |
 | Weberei | gebiet bau weberei | 5 × Holz, 4 × Stein, 2 × Nahrung | Weber verbinden gesponnene Fasern zu Stoffen und Schutzgeweben. |
 | Wohnhaus | gebiet bau wohnhaus | 5 × Holz, 3 × Stein, 2 × Nahrung | Ein eigenes Bett erhöht die Erholung. |
+| Zehntscheune | gebiet bau zehntscheune | 5 × Holz, 3 × Stein, 2 × Nahrung | Bei jeder zehnten Kornernte wird ein zusätzlicher Sack als Saatreserve eingelagert. |
 | Zimmerplatz | gebiet bau zimmerplatz | 6 × Holz, 4 × Stein, 1 × Nahrung | Vorgefertigte Holzverbindungen sparen Material beim Ausbau. |
 | Zuckermühle | gebiet bau zuckermuehle | 6 × Holz, 2 × Stein, 1 × Nahrung | Presse Zuckerrohr. Beim Sieden kristallisiert Rohrzucker, Melasse bleibt zurück. |
 | Zunfthaus | gebiet bau zunfthaus | 5 × Holz, 2 × Stein, 2 × Nahrung | Gemeinsame Waagen und Register sparen Handelskosten. |
 
-## 23 Spezialisten
+## 25 Spezialisten
 
 Ab Weiler mit `stadt anwerben <Beruf>` für 2 Nahrung. Schichten dauern 12 Welttakte. Dienste wirken nach Anlass.
 
@@ -127,6 +134,8 @@ Ab Weiler mit `stadt anwerben <Beruf>` für 2 Nahrung. Schichten dauern 12 Weltt
 - Wagner · wagner · Wagnerei · 1 × Radnabe, 1 × Satz Radspeichen, 1 × Felgenkranz, 1 × Eiserner Radreifen → 1 × Wagenrad
 - Klosterbrauer · klosterbrauer · Abtei · Abteiurkunde, Brau- und Gärfass · Braufass, Gärfass · 2 × Gerstenmalz, 2 × Brunnenwasser, 1 × Hopfendolden, 1 × Klosterhefe, 1 × Glasflasche → 1 × Abteibier
 - Schäfer · schaefer · Schäferei · Schert alle schurreifen Tiere mit der Schafschere · Schafschere
+- Vogelfänger · vogelfaenger · Vogelhandel · Fängt und zähmt mit Fangnetz, Käfig, Gerste und Wasser
+- Vogelhändler · vogelhaendler · Vogelhandel · Verkauft oder liefert einen Spatz samt Käfig
 - Winzer · winzer · Bauernhof · – → 4 × Weintrauben
 - Weintraubenstampferin · weintraubenstampferin · Brauerei · Gärfass bleibt erhalten · Gärfass · 4 × Weintrauben, 1 × Brauhefe → 1 × Weinfass, 1 × Traubentrester
 - Wachszieher · wachszieher · Wachszieherei · 1 × Bienenwachs, 1 × Flachsdocht → 1 × Wachskerze
@@ -138,10 +147,45 @@ Ab Weiler mit `stadt anwerben <Beruf>` für 2 Nahrung. Schichten dauern 12 Weltt
 - Druide · druide · Reinigung der Umwelt wirkt um 6 stärker
 - Kundschafter · kundschafter · Suchtrupp für 2 Nahrung und 1 Holz je Reise
 
+## Herkunft der Fachkräfte
+
+`stadt bewerber schmied zwerg 1` zeigt drei Varianten. `stadt anwerben schmied zwerg 1 b` wählt die zweite. Es gibt 300.000 Profile. Nach sechs Schichten steigt die Erfahrung. Team und Betrieb verkürzen die Zeit bis zur Zusatzware.
+
+| Volk | Handwerk | Berufe | Zusammenarbeit | Zusatzware | Betrieb |
+| --- | --- | --- | --- | --- | --- |
+| Menschen | Marktordnung | Bauer, Winzer, Papiermacher | Wagner | Nahrung | Markthalle |
+| Zwerge | Bergfeuer | Schmied, Bergarbeiter | Bergarbeiter | Eisen aus aktivem Abbau | Schmiede |
+| Orks | Schwere Arbeit | Holzfäller, Schmied, Bauer | Bauer | Holz | Schreinerei |
+| Blutorks | Schlackensuche | Schmied, Bergarbeiter | Schmied | Kohle | Verhüttungsplatz |
+| Amazonen | Feldversorgung | Bauer, Flachsbauer, Winzer | Schäfer | Nahrung | Kornspeicher |
+| Balrogs | Glutpflege | Schmied, Wagner | Holzfäller | Holzkohle | Köhlerei |
+| Gnome | Feinarbeit | Schmied, Wagner, Papiermacher | Wagner | Eisennägel | Wagnerei |
+| Trolle | Felslese | Bergarbeiter, Bildhauer | Bildhauer | Stein | Steinbruch |
+| Oger | Holzrücken | Holzfäller, Wagner | Holzfäller | Baumstamm | Zimmerplatz |
+| Goblins | Resteverwertung | Schmied, Wagner, Seiler | Seiler | Holzkeil | Schreinerei |
+| Hoglins | Feldsuche | Bauer, Schäfer, Hanfbauer | Bauer | Gerste | Bauernhof |
+| Hoger | Stollenbau | Bergarbeiter, Holzfäller | Holzfäller | Holzstab | Minenschacht |
+| Katzenwesen | Leiser Schritt | Vogelfänger, Bauer, Winzer | Vogelhändler | Gerste | Vogelhandel |
+| Fischwesen | Küstenfasern | Seiler, Flachsbauer, Hanfbauer | Walfänger | Fasern | Seilerei |
+| Sssrathi | Kräuterkunde | Alchemist, Halblingsgärtner | Druide | Kräuter | Alchemiewerkstatt |
+| Elfen | Faserlese | Flachsbauer, Papiermacher, Seiler | Papiermacher | Flachsfaser | Weberei |
+| Dunkelelfen | Tiefensicht | Bergarbeiter, Alchemist | Kundschafter | Quarz | Minenschacht |
+| Hochelfen | Schriftpflege | Papiermacher, Wachszieher | Kleriker | Papierbogen | Skriptorium |
+| Waldelfen | Waldpflege | Holzfäller, Hanfbauer | Druide | Kräuter | Kräutergarten |
+| Dryaden | Bestäubung | Bauer, Halblingsgärtner, Winzer | Druide | Hofhonig | Bienenstand |
+| Riesenblütige | Lastzug | Bergarbeiter, Wagner | Wagner | Stein | Zimmerplatz |
+| Urzeitblütige | Saatlese | Bauer, Hanfbauer | Flachsbauer | Gereinigtes Korn | Scheune |
+| Lycaner | Herdenschutz | Schäfer, Bauer | Schäfer | Heu | Schäferei |
+| Gestaltwandler | Handelswege | Vogelhändler, Bildhauer, Winzer | Kundschafter | coins | Markthalle |
+| Halblinge | Gartenküche | Bauer, Winzer, Halblingsgärtner, Klosterbrauer | Brauer | Weintrauben | Bauernhof |
+
 ## Felder und Tiere
+
+Gerste und Weizen bringen zusätzlich Heu. Alle zehn Takte braucht der aktive Schäfer pro angefangene vier Schafe je ein Heu und ein Wasser im Lager der Schäferei. Ohne Versorgung ruhen Wollwachstum und Nachwuchs.
 
 | Säen | Ernte | Takte |
 | --- | --- | --- |
+| hof saeen knoblauch | 3 × Knoblauch | 6 |
 | hof saeen hanf | 3 × Faserhanfstängel | 6 |
 | hof saeen hopfen | 2 × Hopfendolden | 7 |
 | hof saeen baumwolle | 3 × Baumwollkapsel | 7 |

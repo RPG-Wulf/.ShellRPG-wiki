@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Brustplatte aus Quarz · Schattentau bis Butternuss
+# Brustplatte aus Quarz · Harzwacht bis Butternuss
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Brustplatte aus Quarz · Harzwacht | armor-brustplatte-quartz-harzwacht | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Harzwacht | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-harzwacht |
+| Brustplatte aus Quarz · Quarzsteg | armor-brustplatte-quartz-quarzsteg | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Quarzsteg | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-quarzsteg |
+| Brustplatte aus Quarz · Raukamm | armor-brustplatte-quartz-raukamm | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Raukamm | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-raukamm |
 | Brustplatte aus Quarz · Schattentau | armor-brustplatte-quartz-schattentau | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Schattentau | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-schattentau |
 | Brustplatte aus Quarz · Silberfurt | armor-brustplatte-quartz-silberfurt | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Silberfurt | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-silberfurt |
 | Brustplatte aus Quarz · Tiefenkrone | armor-brustplatte-quartz-tiefenkrone | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Tiefenkrone | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-tiefenkrone |

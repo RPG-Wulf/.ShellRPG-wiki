@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schleifsäbel aus Mithril · Tiefenkrone bis Schriftrolle · Leisetrittsegen
+# Schleifsäbel aus Mithril · Harzwacht bis Schriftrolle · Kiemensegen
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schleifsäbel aus Mithril · Harzwacht | weapon-schleifsaebel-mithril-harzwacht | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-harzwacht |
+| Schleifsäbel aus Mithril · Raukamm | weapon-schleifsaebel-mithril-raukamm | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-raukamm |
+| Schleifsäbel aus Mithril · Silberfurt | weapon-schleifsaebel-mithril-silberfurt | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-silberfurt |
 | Schleifsäbel aus Mithril · Tiefenkrone | weapon-schleifsaebel-mithril-tiefenkrone | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-tiefenkrone |
 | Schleifsäbel aus Quarz · Glimmforst | weapon-schleifsaebel-quartz-glimmforst | 4 × Quarz, 1 × Leder → 1 × Schleifsäbel aus Quarz · Glimmforst | Schmiede · Stufe 5 | ausruesten weapon-schleifsaebel-quartz-glimmforst |
 | Schleifsäbel aus Quarz · Harzwacht | weapon-schleifsaebel-quartz-harzwacht | 4 × Quarz, 1 × Leder → 1 × Schleifsäbel aus Quarz · Harzwacht | Schmiede · Stufe 5 | ausruesten weapon-schleifsaebel-quartz-harzwacht |
@@ -46,9 +49,9 @@
 | Schleifsäbel · Erbstück von Tovik am Roten Stein | legend-weapon-schleifsaebel-tovik | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-schleifsaebel-tovik |
 | Schleifsäbel · Erbstück von Vevin dem Grashüter | legend-weapon-schleifsaebel-vevin | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-schleifsaebel-vevin |
 | Schleifsäbel · Erbstück von Yarro aus der Hallenwerft | legend-weapon-schleifsaebel-yarro | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-schleifsaebel-yarro |
-| Schmiedeesse | esse | 3 × Geschlämmter Töpferton, 3 × Felsbrocken, 1 × Blasebalg → 1 × Schmiedeesse | Schmiede | gebiet moeblieren esse · Furtbogen, Uferlamellen, Weidenlanze · +925 weitere · verwendung esse |
-| Schmiedehammer | schmiedehammer | 1 × Hammerkopf aus Eisen, 1 × Holzgriff → 1 × Schmiedehammer | Schmiede | Furtbogen, Uferlamellen, Weidenlanze · +925 weitere · verwendung schmiedehammer |
-| Schmiedezange | schmiedezange | 2 × Eisenbarren, 1 × Kupferniete → 1 × Schmiedezange | Schmiede | Furtbogen, Uferlamellen, Weidenlanze · +925 weitere · verwendung schmiedezange |
+| Schmiedeesse | esse | 3 × Geschlämmter Töpferton, 3 × Felsbrocken, 1 × Blasebalg → 1 × Schmiedeesse | Schmiede | gebiet moeblieren esse · Furtbogen, Uferlamellen, Weidenlanze · +940 weitere · verwendung esse |
+| Schmiedehammer | schmiedehammer | 1 × Hammerkopf aus Eisen, 1 × Holzgriff → 1 × Schmiedehammer | Schmiede | Furtbogen, Uferlamellen, Weidenlanze · +946 weitere · verwendung schmiedehammer |
+| Schmiedezange | schmiedezange | 2 × Eisenbarren, 1 × Kupferniete → 1 × Schmiedezange | Schmiede | Furtbogen, Uferlamellen, Weidenlanze · +940 weitere · verwendung schmiedezange |
 | Schnee im Backhaus · Das Kind im Ruß | b6332 | Markt · kaufe b6332 | – | buch b6332 |
 | Schnee im Backhaus · Das Lied aus dem Mund | b5732 | Markt · kaufe b5732 | – | buch b5732 |
 | Schnee im Backhaus · Der Dieb der Stunde | b5832 | Markt · kaufe b5832 | – | buch b5832 |
@@ -62,11 +65,12 @@
 | Schöpfkelle der Ahnen | oger-schoepfkelle-der-ahnen | Auftrag · Pfand für Oger | – | ausruesten oger-schoepfkelle-der-ahnen |
 | Schöpfsieb | schoepfsieb | 4 × Holzstab, 2 × Leinengarn → 1 × Schöpfsieb | Tischlerei · Schreinerei | Feuchter Papierbogen, Gesiebter, trockener Uhrensand |
 | Schokoriegel | schokoriegel | 1 × Kakaomasse, 1 × Rohrzucker → 1 × Schokoriegel | Küche | verbrauchen schokoriegel |
-| Schreibfeder | schreibfeder | 1 × Kielbündel → 3 × Schreibfeder | Skriptorium · Werkzeug bleibt · Reisemesser | Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf, Schriftrolle · Rauchschirm · +94 weitere · verwendung schreibfeder |
+| Schreibfeder | schreibfeder | 1 × Kielbündel → 3 × Schreibfeder | Skriptorium · Werkzeug bleibt · Reisemesser | Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf, Schriftrolle · Rauchschirm · +98 weitere · verwendung schreibfeder |
 | Schreibgummi | gum-resin | Markt · kaufe gum-resin | – | verkaufe gum-resin · Eisengallustinte, Tangtinte, Schilftinte · +8 weitere · verwendung gum-resin |
 | Schreibtisch | writing-desk | 5 × Brett, 4 × Holzstab → 1 × Schreibtisch · auch Markt · kaufe writing-desk | Tischlerei | gebiet moeblieren writing-desk |
 | Schriftrolle · Aschenhaut | scroll-glimmhueter-aschenhaut | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Aschenhaut · auch Markt · kaufe scroll-glimmhueter-aschenhaut | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-glimmhueter-aschenhaut |
 | Schriftrolle · Aschenschutz | scroll-glutpakt-aschenschutz | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Aschenschutz · auch Markt · kaufe scroll-glutpakt-aschenschutz | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-glutpakt-aschenschutz |
+| Schriftrolle · Aschenstoß | scroll-daemon-aschenstoss | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Aschenstoß · auch Markt · kaufe scroll-daemon-aschenstoss | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-daemon-aschenstoss |
 | Schriftrolle · Astschnitt | scroll-waldelf-astschnitt | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Astschnitt · auch Markt · kaufe scroll-waldelf-astschnitt | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-waldelf-astschnitt |
 | Schriftrolle · Bogenschlag | scroll-brueckenbund-bogenschlag | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Bogenschlag · auch Markt · kaufe scroll-brueckenbund-bogenschlag | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-brueckenbund-bogenschlag |
 | Schriftrolle · Dachflimmer | scroll-nachtsamt-dachflimmer | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Dachflimmer · auch Markt · kaufe scroll-nachtsamt-dachflimmer | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-nachtsamt-dachflimmer |
@@ -101,7 +105,3 @@
 | Schriftrolle · Keimstoß | scroll-goblin-keimstoss | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Keimstoß · auch Markt · kaufe scroll-goblin-keimstoss | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-goblin-keimstoss |
 | Schriftrolle · Keimverband | scroll-hoglin-keimverband | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Keimverband · auch Markt · kaufe scroll-hoglin-keimverband | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-hoglin-keimverband |
 | Schriftrolle · Kiemensegen | scroll-fischwesen-kiemensegen | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Kiemensegen · auch Markt · kaufe scroll-fischwesen-kiemensegen | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-fischwesen-kiemensegen |
-| Schriftrolle · Knotensegen | scroll-brueckenbund-knotensegen | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Knotensegen · auch Markt · kaufe scroll-brueckenbund-knotensegen | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-brueckenbund-knotensegen |
-| Schriftrolle · Kreideblitz | scroll-dunkelelf-kreideblitz | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Kreideblitz · auch Markt · kaufe scroll-dunkelelf-kreideblitz | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-dunkelelf-kreideblitz |
-| Schriftrolle · Kronenklang | scroll-dryade-kronenklang | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Kronenklang · auch Markt · kaufe scroll-dryade-kronenklang | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-dryade-kronenklang |
-| Schriftrolle · Leisetrittsegen | scroll-katzenwesen-leisetrittsegen | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Leisetrittsegen · auch Markt · kaufe scroll-katzenwesen-leisetrittsegen | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-katzenwesen-leisetrittsegen |

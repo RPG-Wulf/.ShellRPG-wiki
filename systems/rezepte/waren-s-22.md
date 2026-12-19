@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schildbeschlag aus Bronze bis Schleifsäbel aus Mithril · Silberfurt
+# Schieferharnisch bis Schleifsäbel aus Mithril · Glimmforst
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schieferharnisch | zwerg-schieferharnisch | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Schieferharnisch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei zwerg | ausruesten zwerg-schieferharnisch |
+| Schiefermesser | slate-knife | 2 × Schiefer, 1 × Holzbündel → 1 × Schiefermesser | Steinmetz und Schliff | ausruesten slate-knife |
+| Schiffsnieten | ship-nails | 2 × Eisen aus aktivem Abbau → 1 × Schiffsnieten | Schmiede | Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken, Fischerboot · Aschenbecken · Starktakelung · +321 weitere · verwendung ship-nails |
 | Schildbeschlag aus Bronze | bronze-schildbeschlag | 1 × Bronze → 1 × Schildbeschlag aus Bronze | Schmiede | Langschild aus Bronze · Aschensund, Langschild aus Bronze · Frostgrat, Langschild aus Bronze · Glimmforst · +27 weitere · verwendung bronze-schildbeschlag |
 | Schildbeschlag aus Dämonit | daemonit-schildbeschlag | 1 × Dämonitbarren → 1 × Schildbeschlag aus Dämonit | Schmiede | Langschild aus Dämonit · Aschensund, Langschild aus Dämonit · Frostgrat, Langschild aus Dämonit · Glimmforst · +27 weitere · verwendung daemonit-schildbeschlag |
 | Schildbeschlag aus Ebenerz | ebenerz-schildbeschlag | 1 × Ebenerz → 1 × Schildbeschlag aus Ebenerz | Schmiede | Langschild aus Ebenerz · Aschensund, Langschild aus Ebenerz · Frostgrat, Langschild aus Ebenerz · Glimmforst · +27 weitere · verwendung ebenerz-schildbeschlag |
@@ -102,6 +105,3 @@
 | Schleifsäbel aus Kupfer · Silberfurt | weapon-schleifsaebel-copper-ingot-silberfurt | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-silberfurt |
 | Schleifsäbel aus Kupfer · Tiefenkrone | weapon-schleifsaebel-copper-ingot-tiefenkrone | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-tiefenkrone |
 | Schleifsäbel aus Mithril · Glimmforst | weapon-schleifsaebel-mithril-glimmforst | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-glimmforst |
-| Schleifsäbel aus Mithril · Harzwacht | weapon-schleifsaebel-mithril-harzwacht | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-harzwacht |
-| Schleifsäbel aus Mithril · Raukamm | weapon-schleifsaebel-mithril-raukamm | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-raukamm |
-| Schleifsäbel aus Mithril · Silberfurt | weapon-schleifsaebel-mithril-silberfurt | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-silberfurt |

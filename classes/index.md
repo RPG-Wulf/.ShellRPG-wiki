@@ -1,6 +1,8 @@
 # Klassen
 
-## Pangae · v0.33.0 im Entwicklungsstand
+[Entwicklungsstand v0.34.0](../systems/pangae-spielanleitung.md#die-ersten-24-stunden) · Lycaner erwachen nach einem Werwolfsbiss. Für andere Völker gibt es den freiwilligen Infektionsstart. Dämonen beginnen im Aschekreis.
+
+## Pangae · v0.34.0 im Entwicklungsstand
 
 Kampfklasse, Startberuf und Herkunft sind getrennte Entscheidungen. Ein Holzfäller kann beispielsweise Nekromant sein. Wähle zwischen fünf Startberufen und verteile 18 Punkte einzeln. Der frühere Democharakter ist keine Vorgabe für neue Figuren. [Herkunft, Beruf und Infektion](../systems/pangae-spielanleitung.md#deine-figur)
 

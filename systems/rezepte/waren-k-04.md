@@ -1,14 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Königliches Himmelbett bis Küstenbogen aus Dämonit · Raukamm
+# Knotenjacke bis Küstenbogen aus Bronze · Silberfurt
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Knotenjacke | brueckenbund-knotenjacke | Auftrag · Stimmen aus Brückenbund | – | ausruesten brueckenbund-knotenjacke |
+| Kochbanane | kochbanane | ernte kochbanane · Bauernhof | – | Gemüsepfanne mit Kochbanane |
+| Kochplattenpanzer | oger-kochplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Kochplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei oger | ausruesten oger-kochplattenpanzer |
 | Königliches Himmelbett | koenigsbett | 1 × Edles Bett, 1 × Goldbarren, 1 × Gewebter Teppich → 1 × Königliches Himmelbett · auch Markt · kaufe koenigsbett | Tischlerei | gebiet moeblieren koenigsbett |
 | Königspfennig | diebesgilde-koenigspfennig | Auftrag · Pfand für Diebesgilde | – | ausruesten diebesgilde-koenigspfennig |
 | Kohle | coal | werk mine · abhängig vom Vorkommen | – | Kupfer, Goldbarren, Mithrilbarren · +3 weitere · verwendung coal |
 | Kohleglas | balrog-kohleglas | Auftrag · Pfand für Balrogs | – | ausruesten balrog-kohleglas |
+| Kohlenschild | daemon-kohlenschild | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Kohlenschild | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei daemon | ausruesten daemon-kohlenschild |
 | Kohlenstoffplattenpanzer | wuerfelwacht-kohlenstoffplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Kohlenstoffplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei wuerfelwacht | ausruesten wuerfelwacht-kohlenstoffplattenpanzer |
 | Kokosnuss | kokosnuss | ernte kokosnuss · Bauernhof | – | verbrauchen kokosnuss · Röstbrot mit Kokosnuss |
 | Kokospflaume | kokospflaume | ernte kokospflaume · Bauernhof | – | verbrauchen kokospflaume · Mus mit Kokospflaume, Kokospflaume-Wein |
@@ -53,7 +57,7 @@
 | Kornelkirsche | kornelkirsche | ernte kornelkirsche · Bauernhof | – | verbrauchen kornelkirsche · Mus mit Kornelkirsche, Kornelkirschwein |
 | Kornelkirschwein | wein-kornelkirsche | 4 × Kornelkirsche, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Kornelkirschwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kornelkirsche |
 | Kräuterkäse | kraeuterkaese | 1 × Frischkäse, 1 × Kräuter → 1 × Kräuterkäse | Küche · Bibliothek · rezept studieren kraeuterkaese → rezept lernen kraeuterkaese | verbrauchen kraeuterkaese |
-| Kräutersud | kraeutersud | 2 × Kräuter, 1 × Quarzfläschchen → 1 × Kräutersud | Alchemie | verbrauchen kraeutersud · Bergwachtelixier |
+| Kräutersud | kraeutersud | 2 × Kräuter, 1 × Quarzfläschchen → 1 × Kräutersud | Alchemie | verbrauchen kraeutersud · Bergwachtelixier, Gegentinktur |
 | Kratzbeere | kratzbeere | ernte kratzbeere · Bauernhof | – | verbrauchen kratzbeere · Fruchtaufstrich mit Kratzbeere, Kratzbeere-Wein |
 | Kratzbeere-Wein | wein-kratzbeere | 4 × Kratzbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Kratzbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kratzbeere |
 | Kratzsteg | scratching-bridge | 3 × Brett, 2 × Holzstab, 3 × Fasern → 1 × Kratzsteg · auch Markt · kaufe scratching-bridge | Tischlerei | gebiet moeblieren scratching-bridge |
@@ -101,7 +105,3 @@
 | Küstenbogen aus Bronze · Harzwacht | weapon-kuestenbogen-bronze-ingot-harzwacht | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Harzwacht | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-harzwacht |
 | Küstenbogen aus Bronze · Raukamm | weapon-kuestenbogen-bronze-ingot-raukamm | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Raukamm | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-raukamm |
 | Küstenbogen aus Bronze · Silberfurt | weapon-kuestenbogen-bronze-ingot-silberfurt | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Silberfurt | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-silberfurt |
-| Küstenbogen aus Bronze · Tiefenkrone | weapon-kuestenbogen-bronze-ingot-tiefenkrone | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Tiefenkrone | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-tiefenkrone |
-| Küstenbogen aus Dämonit · Glimmforst | weapon-kuestenbogen-demonite-ingot-glimmforst | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Glimmforst | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-glimmforst |
-| Küstenbogen aus Dämonit · Harzwacht | weapon-kuestenbogen-demonite-ingot-harzwacht | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Harzwacht | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-harzwacht |
-| Küstenbogen aus Dämonit · Raukamm | weapon-kuestenbogen-demonite-ingot-raukamm | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Raukamm | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-raukamm |

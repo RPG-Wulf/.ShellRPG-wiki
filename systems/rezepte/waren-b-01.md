@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Babaco bis Blaue Heckenkirsche-Wein
+# Babaco bis Blasebalg
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -9,9 +9,9 @@
 | Babaco-Wein | wein-babaco | 4 × Babaco, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Babaco-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-babaco |
 | Bären-Leder | leder-baer | 1 × Fell eines Bären, 1 × Salz → 1 × Bären-Leder | Textil und Leder · Gerberei | leder schneiden baer |
 | Bärenfellrüstung | fellruestung-baer | 2 × Fell eines Bären, 2 × Fasern, 1 × Ledergurt, 2 × Riemenband → 1 × Bärenfellrüstung | Textil und Leder · Gerberei | ausruesten fellruestung-baer |
-| Balken | beams | 2 × Baumstamm → 1 × Balken · auch Markt · kaufe beams | Tischlerei | verkaufe beams · Bettgestell, Brückenholz, Deichsel · +331 weitere · verwendung beams |
+| Balken | beams | 2 × Baumstamm → 1 × Balken · auch Markt · kaufe beams | Tischlerei | verkaufe beams · Bettgestell, Brückenholz, Deichsel · +338 weitere · verwendung beams |
 | Ballonhülle | ballonhuelle | 4 × Leinen, 2 × Papierbogen, 2 × Lastband, 2 × Kammgarn, 1 × Harzleim → 1 × Ballonhülle | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Linienballon, Raubballon |
-| Bambus | bambus | ernte bambus · Bauernhof | – | Bambuskorb, Bambusständer, Laubflügel · +1 weitere · verwendung bambus |
+| Bambus | bambus | ernte bambus · Bauernhof | – | Bambuskorb, Bambusständer, Satz Käfigstäbe · +2 weitere · verwendung bambus |
 | Bambuskorb | bambuskorb | 3 × Bambus, 1 × Fasern → 1 × Bambuskorb | Tischlerei | ernte apfel · zusätzliche Portion |
 | Bambusständer | bambusstaender | 4 × Bambus, 2 × Riemenband → 1 × Bambusständer | Tischlerei | gebiet moeblieren bambusstaender |
 | Banane | banane | ernte banane · Bauernhof | – | verbrauchen banane · Fruchtbrei mit Banane, Bananenwein |
@@ -25,6 +25,7 @@
 | Bannerschildpanzer | eisenkiefer-bannerschildpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Bannerschildpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei eisenkiefer | ausruesten eisenkiefer-bannerschildpanzer |
 | Bannerspalter | eisenkiefer-bannerspalter | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Bannerspalter | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei eisenkiefer | ausruesten eisenkiefer-bannerspalter |
 | Bannerweste | eisenkiefer-bannerweste | Auftrag · Stimmen aus Eisenkiefer | – | ausruesten eisenkiefer-bannerweste |
+| Bannfalle | bannfalle | 1 × Silberbarren, 1 × Hanfseil, 1 × Quarz → 1 × Bannfalle | Schmiede | falle bann · verlangsamt den nächsten Mondreißer an diesem Ort. |
 | Bardiche · Bronzearbeiten | zeug-bronze-bardiche | 3 × Bronze, 1 × Holzstab → 1 × Bardiche · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-bardiche |
 | Bardiche · Eisenarbeiten | zeug-eisen-bardiche | 3 × Eisenbarren, 1 × Holzstab → 1 × Bardiche · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-bardiche |
 | Bardiche · Kupferarbeiten | zeug-kupfer-bardiche | 3 × Kupfer, 1 × Holzstab → 1 × Bardiche · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-bardiche |
@@ -48,7 +49,7 @@
 | Baumharz | harz | kaufe tanne-setzling → hain pflanzen tanne → 18 Takte → hain ernten tanne | – | Harzfackel, Harzleim |
 | Baumstachelbeere | baumstachelbeere | ernte baumstachelbeere · Bauernhof | – | verbrauchen baumstachelbeere · Fruchtkaltschale mit Baumstachelbeere, Baumstachelbeere-Wein |
 | Baumstachelbeere-Wein | wein-baumstachelbeere | 4 × Baumstachelbeere, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Baumstachelbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-baumstachelbeere |
-| Baumstamm | logs | 2 × Holz → 1 × Baumstamm · auch Markt · kaufe logs | Tischlerei | verkaufe logs · Amboss, Balken, Brett · +5 weitere · verwendung logs |
+| Baumstamm | logs | 2 × Holz → 1 × Baumstamm · auch Markt · kaufe logs | Tischlerei | verkaufe logs · Amboss, Balken, Brett · +6 weitere · verwendung logs |
 | Baumwolle | baumwolle | 1 × Baumwollkapsel → 2 × Baumwolle · auch Markt · kaufe baumwolle | Textil und Leder | verkaufe baumwolle · Baumwollgarn |
 | Baumwollgarn | baumwollgarn | 1 × Baumwolle → 2 × Baumwollgarn · auch Markt · kaufe baumwollgarn | Textil und Leder · Werkzeug bleibt · Handspindel | verkaufe baumwollgarn · Baumwollstoff, Unterhemd · Damenschnitt, Unterhemd · Herrenschnitt · +2 weitere · verwendung baumwollgarn |
 | Baumwollkapsel | baumwollkapsel | Markt · kaufe baumwollkapsel | – | verkaufe baumwollkapsel · Baumwolle |
@@ -66,7 +67,8 @@
 | Beilkopf aus Eisen | eisen-beilkopf | 1 × Eisenbarren → 1 × Beilkopf aus Eisen | Schmiede | Tiefenbeil aus Eisen · Glimmforst, Tiefenbeil aus Eisen · Harzwacht, Tiefenbeil aus Eisen · Raukamm · +2 weitere · verwendung eisen-beilkopf |
 | Beilkopf aus Kupfer | kupfer-beilkopf | 1 × Kupfer → 1 × Beilkopf aus Kupfer | Schmiede | Tiefenbeil aus Kupfer · Glimmforst, Tiefenbeil aus Kupfer · Harzwacht, Tiefenbeil aus Kupfer · Raukamm · +2 weitere · verwendung kupfer-beilkopf |
 | Beilkopf aus Mithril | mithril-beilkopf | 1 × Mithrilbarren → 1 × Beilkopf aus Mithril | Schmiede | Tiefenbeil aus Mithril · Glimmforst, Tiefenbeil aus Mithril · Harzwacht, Tiefenbeil aus Mithril · Raukamm · +2 weitere · verwendung mithril-beilkopf |
-| Beilkopf aus Stahl | stahl-beilkopf | 1 × Stahl → 1 × Beilkopf aus Stahl | Schmiede | Tiefenbeil aus Stahl · Glimmforst, Tiefenbeil aus Stahl · Harzwacht, Tiefenbeil aus Stahl · Raukamm · +2 weitere · verwendung stahl-beilkopf |
+| Beilkopf aus Stahl | stahl-beilkopf | 1 × Stahl → 1 × Beilkopf aus Stahl | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Geschliffener Axtkopf, Tiefenbeil aus Stahl · Glimmforst, Tiefenbeil aus Stahl · Harzwacht · +3 weitere · verwendung stahl-beilkopf |
+| Beinschienen | beinschienen | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Beinschienen | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |
 | Beinschraube | beinschraube | 2 × Eisenbarren → 1 × Beinschraube | Schmiede | Gefangenenmenü · Verhör |
 | Belegtes Brot | belegtes-brot | 1 × Ofenbrot, 1 × Hofkäse → 2 × Belegtes Brot · auch Markt · kaufe belegtes-brot | Küche | verbrauchen belegtes-brot |
 | Berberitze | berberitze | ernte berberitze · Bauernhof | – | Gelee mit Berberitze, Berberitze-Wein |
@@ -86,7 +88,7 @@
 | Bidenhänder-Flamberge · Silberarbeiten | zeug-silber-bidenhaender-flamberge | 3 × Silberbarren, 1 × Leder → 1 × Bidenhänder-Flamberge · Silberarbeiten | Schmiede | ausruesten zeug-silber-bidenhaender-flamberge |
 | Bidenhänder-Flamberge · Stahlarbeiten | zeug-stahl-bidenhaender-flamberge | 3 × Stahl, 1 × Leder → 1 × Bidenhänder-Flamberge · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-bidenhaender-flamberge |
 | Bidenhänder-Flamberge · Titanarbeiten | zeug-titan-bidenhaender-flamberge | 3 × Titanbarren, 1 × Leder → 1 × Bidenhänder-Flamberge · Titanarbeiten | Schmiede | ausruesten zeug-titan-bidenhaender-flamberge |
-| Bienenwachs | beeswax | imkerei arbeiten · Bienenstand | – | Ratifiziertes Rezept · Abteibier, Ratifiziertes Rezept · Auenbier, Ratifiziertes Rezept · Hopfenbier · +5 weitere · verwendung beeswax |
+| Bienenwachs | beeswax | imkerei arbeiten · Bienenstand | – | Heilsbringer, Ratifiziertes Rezept · Abteibier, Ratifiziertes Rezept · Auenbier · +6 weitere · verwendung beeswax |
 | Biermaische | biermaische | 2 × Malzschrot, 3 × Brunnenwasser → 1 × Biermaische | Brauerei · Werkzeug bleibt · Maischbottich | Bierwürze |
 | Biertreber | treber | 2 × als Nebenprodukt von Bierwürze · kette bierwuerze | – | Treberbrot, Schafmischfutter |
 | Bierwürze | bierwuerze | 1 × Biermaische, 1 × Feuerholz → 3 × Bierwürze + 2 × Biertreber | Brauerei · Werkzeug bleibt · Läuterbottich | Hopfenbier, Malzbier |
@@ -103,5 +105,3 @@
 | Bisento · Titanarbeiten | zeug-titan-bisento | 3 × Titanbarren, 1 × Holzstab → 1 × Bisento · Titanarbeiten | Schmiede | ausruesten zeug-titan-bisento |
 | Bitlanze | wuerfelwacht-bitlanze | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Bitlanze | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei wuerfelwacht | ausruesten wuerfelwacht-bitlanze |
 | Blasebalg | blasebalg | 2 × Brett, 2 × Leder, 2 × Kupferniete → 1 × Blasebalg | Tischlerei · Schreinerei | Schmiedeesse |
-| Blaue Heckenkirsche | blaue-heckenkirsche | ernte blaue-heckenkirsche · Bauernhof | – | verbrauchen blaue-heckenkirsche · Fruchtaufstrich mit Blaue Heckenkirsche, Blaue Heckenkirsche-Wein |
-| Blaue Heckenkirsche-Wein | wein-blaue-heckenkirsche | 4 × Blaue Heckenkirsche, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Blaue Heckenkirsche-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-blaue-heckenkirsche |

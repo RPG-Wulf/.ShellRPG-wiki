@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Hangwacht · Rüstung von Torun der Pegler · Bruststück bis Hyūganatsu-Wein
+# Hangwacht · Rüstung von Tavin vor dem Morgentor · Schild bis Hyūganatsu-Wein
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Hangwacht · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-hangwacht-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-hangwacht-tavin-offhand |
 | Hangwacht · Rüstung von Torun der Pegler · Bruststück | legend-armor-hangwacht-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-hangwacht-torun-armor |
 | Hangwacht · Rüstung von Torun der Pegler · Schild | legend-armor-hangwacht-torun-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-hangwacht-torun-offhand |
 | Hangwacht · Rüstung von Tovik am Roten Stein · Bruststück | legend-armor-hangwacht-tovik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-hangwacht-tovik-armor |
@@ -28,6 +29,7 @@
 | Hautmarke | schilfgericht-hautmarke | Auftrag · Pfand für Schilfgericht | – | ausruesten schilfgericht-hautmarke |
 | Heidelbeere | heidelbeere | ernte heidelbeere · Bauernhof | – | verbrauchen heidelbeere · Fruchtaufstrich mit Heidelbeere, Heidelbeerwein |
 | Heidelbeerwein | wein-heidelbeere | 4 × Heidelbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Heidelbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-heidelbeere |
+| Heilsbringer | heilsbringer | 1 × Bienenwachs, 1 × Riemenband, 1 × Silberbarren → 1 × Heilsbringer | Schmiede | Anlegen · mehr Heilung bei Rast, kürzeres Gift. |
 | Heiltrank | heiltrank | 2 × Schafgarbe, 1 × Alchemie-Fläschchen → 1 × Heiltrank | Alchemie · Arzt · Werkzeug bleibt · Mörser und Stößel | verbrauchen heiltrank |
 | Heizkorb | heizkorb | 2 × Eisenbarren, 4 × Kupferniete → 1 × Heizkorb | Schmiede | Linienballon, Raubballon |
 | Hellebarde · Bronzearbeiten | zeug-bronze-hellebarde | 3 × Bronze, 1 × Holzstab → 1 × Hellebarde · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-hellebarde |
@@ -47,9 +49,10 @@
 | Hitzesamen | glimmhueter-hitzesamen | Auftrag · Pfand für Glimmhüter | – | ausruesten glimmhueter-hitzesamen |
 | Höfisches Silberbesteck | tafelsilber | 1 × Silbermesser, 1 × Silbergabel, 1 × Silberlöffel → 1 × Höfisches Silberbesteck | Tischlerei · Adel ab Burg | werkstatt tafel |
 | Höhenpfand | gratwacht-hoehenpfand | Auftrag · Pfand für Gratwacht | – | ausruesten gratwacht-hoehenpfand |
+| Hölzernes Schaufelblatt | schaufelblatt | 1 × Brett → 1 × Hölzernes Schaufelblatt | Tischlerei · Schreinerei · Werkzeug bleibt · Reisemesser | Schaufel |
 | Hof-Talg | tallow | hof · Tierhaltung, Felder oder Betrieb | – | wachszieherei talg · Lampenruß |
-| Hofblumen | meadow-flowers | hof · Tierhaltung, Felder oder Betrieb | – | ritual vorbereiten ahnenrat |
-| Hofhonig | honey | imkerei arbeiten · Bienenstand | – | verbrauchen honey · Klosterhefe, Fruchtkaltschale mit Amazonas Guave, Fruchtkaltschale mit Amla · +79 weitere · verwendung honey |
+| Hofblumen | meadow-flowers | hof · Tierhaltung, Felder oder Betrieb | – | ritual vorbereiten ahnenrat · Ahnenband |
+| Hofhonig | honey | imkerei arbeiten · Bienenstand | – | verbrauchen honey · Klosterhefe, Gegentinktur, Fruchtkaltschale mit Amazonas Guave · +80 weitere · verwendung honey |
 | Hofkäse | kaese | 2 × Hofmilch, 1 × Salz → 1 × Hofkäse · auch Markt · kaufe kaese | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen kaese · Belegtes Brot |
 | Hofmilch | milk | Markt · kaufe milk | – | verbrauchen milk · Rührei, Frischkäse, Fruchtbrei mit Abiu · +36 weitere · verwendung milk |
 | Hohlbolzen | diebesgilde-hohlbolzen | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Hohlbolzen | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei diebesgilde | ausruesten diebesgilde-hohlbolzen |
@@ -58,13 +61,13 @@
 | Holzapfel | holzapfel | ernte holzapfel · Bauernhof | – | verbrauchen holzapfel · Kompott mit Holzapfel, Holzapfelwein |
 | Holzapfelwein | wein-holzapfel | 4 × Holzapfel, 1 × Brauhefe, 1 × Glasflasche → 1 × Holzapfelwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-holzapfel |
 | Holzbündel | wood-bundle | 1 × Holzstab → 2 × Holzbündel · auch Auftrag · Pegelbuch · Aufnahme um die stumme Glocke | Tischlerei | Feuersteinspieß, Schieferbeil, Schiefermesser |
-| Holzfälleraxt | lumberjack-axe | 2 × Holz, 1 × Eisenbarren → 1 × Holzfälleraxt · auch Markt · kaufe lumberjack-axe | Schmiede | verkaufe lumberjack-axe |
-| Holzgriff | holzgriff | 1 × Holzstab → 3 × Holzgriff · auch Markt · kaufe holzgriff | Tischlerei | verkaufe holzgriff · Weidenlanze, Glutklaue, Rotgrasgleve · +55 weitere · verwendung holzgriff |
-| Holzkeil | wedges | 1 × Brett → 3 × Holzkeil | Tischlerei | Armbrustschaft, Bohlenschrank, Bücherregal · +6 weitere · verwendung wedges |
-| Holzkohle | holzkohle | 1 × Baumstamm → 3 × Holzkohle · auch Markt · kaufe holzkohle | Tischlerei · Köhlerei · Dryaden, Wald- und Hochelfen kaufen Kohle | ritual vorbereiten aschepakt · Amphora · Transportgefäß, Dämonitbarren, Dolium · Gärgefäß · +11 weitere · verwendung holzkohle |
+| Holzfälleraxt | lumberjack-axe | 1 × Geschliffener Axtkopf, 1 × Werkzeugstiel, 1 × Holzkeil → 1 × Holzfälleraxt · auch Markt · kaufe lumberjack-axe | Tischlerei · Schreinerei · Werkzeug bleibt · Schmiedehammer | sammeln wood · +1 im Gepäck als Holzfäller · Grubenausbau · Grubenausbau |
+| Holzgriff | holzgriff | 1 × Holzstab → 3 × Holzgriff · auch Markt · kaufe holzgriff | Tischlerei | verkaufe holzgriff · Weidenlanze, Glutklaue, Rotgrasgleve · +57 weitere · verwendung holzgriff |
+| Holzkeil | wedges | 1 × Brett → 3 × Holzkeil | Tischlerei | Armbrustschaft, Bohlenschrank, Bücherregal · +9 weitere · verwendung wedges |
+| Holzkohle | holzkohle | 1 × Baumstamm → 3 × Holzkohle · auch Markt · kaufe holzkohle | Tischlerei · Köhlerei · Dryaden, Wald- und Hochelfen kaufen Kohle | ritual vorbereiten aschepakt · Amphora · Transportgefäß, Dämonitbarren, Dolium · Gärgefäß · +13 weitere · verwendung holzkohle |
 | Holzlöffel | holzloeffel | 1 × Brett → 3 × Holzlöffel · auch Markt · kaufe holzloeffel | Tischlerei | verkaufe holzloeffel |
-| Holzstab | staves | 1 × Baumstamm → 2 × Holzstab | Tischlerei | Furtbogen, Grauhammer des Gewölbes, Sternenlanze der Schleusenwacht · +846 weitere · verwendung staves |
-| Holzteer | ship-tar | 2 × Baumstamm → 1 × Holzteer | Tischlerei | Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken, Fischerboot · Aschenbecken · Starktakelung · +315 weitere · verwendung ship-tar |
+| Holzstab | staves | 1 × Baumstamm → 2 × Holzstab | Tischlerei | Furtbogen, Grauhammer des Gewölbes, Sternenlanze der Schleusenwacht · +852 weitere · verwendung staves |
+| Holzteer | ship-tar | 2 × Baumstamm → 1 × Holzteer | Tischlerei | Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken, Fischerboot · Aschenbecken · Starktakelung · +321 weitere · verwendung ship-tar |
 | Holztür | wooden-door | 4 × Brett, 1 × Eisen → 1 × Holztür · auch Markt · kaufe wooden-door | Tischlerei | verkaufe wooden-door |
 | Hongkong Kumquat | hongkong-kumquat | ernte hongkong-kumquat · Bauernhof | – | verbrauchen hongkong-kumquat · Marmelade mit Hongkong Kumquat, Hongkong Kumquat-Wein |
 | Hongkong Kumquat-Wein | wein-hongkong-kumquat | 4 × Hongkong Kumquat, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Hongkong Kumquat-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-hongkong-kumquat |

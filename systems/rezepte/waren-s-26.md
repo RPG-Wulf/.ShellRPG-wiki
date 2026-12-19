@@ -1,10 +1,17 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schuppenwams aus Feuerstein · Silberfurt bis Shamshir · Titanarbeiten
+# Schuppenwams aus Feuerstein · Aschensund bis Sense
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schuppenwams aus Feuerstein · Aschensund | armor-schuppenwams-flint-nodule-aschensund | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Aschensund | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-aschensund |
+| Schuppenwams aus Feuerstein · Frostgrat | armor-schuppenwams-flint-nodule-frostgrat | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Frostgrat | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-frostgrat |
+| Schuppenwams aus Feuerstein · Glimmforst | armor-schuppenwams-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Glimmforst | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-glimmforst |
+| Schuppenwams aus Feuerstein · Harzwacht | armor-schuppenwams-flint-nodule-harzwacht | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Harzwacht | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-harzwacht |
+| Schuppenwams aus Feuerstein · Quarzsteg | armor-schuppenwams-flint-nodule-quarzsteg | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Quarzsteg | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-quarzsteg |
+| Schuppenwams aus Feuerstein · Raukamm | armor-schuppenwams-flint-nodule-raukamm | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Raukamm | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-raukamm |
+| Schuppenwams aus Feuerstein · Schattentau | armor-schuppenwams-flint-nodule-schattentau | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Schattentau | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-schattentau |
 | Schuppenwams aus Feuerstein · Silberfurt | armor-schuppenwams-flint-nodule-silberfurt | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Silberfurt | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-silberfurt |
 | Schuppenwams aus Feuerstein · Tiefenkrone | armor-schuppenwams-flint-nodule-tiefenkrone | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Tiefenkrone | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-tiefenkrone |
 | Schuppenwams aus Feuerstein · Windkessel | armor-schuppenwams-flint-nodule-windkessel | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Windkessel | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-windkessel |
@@ -98,10 +105,3 @@
 | Seilpanzer | brueckenbund-seilpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Seilpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei brueckenbund | ausruesten brueckenbund-seilpanzer |
 | Sengendolch | glimmhueter-sengendolch | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Sengendolch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei glimmhueter | ausruesten glimmhueter-sengendolch |
 | Sense | sense | 1 × Eisenbarren, 1 × Holzstab → 1 × Sense | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Korn auf dem Acker ernten · acker ernten |
-| Sesam | sesam | ernte sesam · Bauernhof | – | verbrauchen sesam · Röstbrot mit Sesam |
-| Shamshir · Bronzearbeiten | zeug-bronze-shamshir | 2 × Bronze, 1 × Leder → 1 × Shamshir · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-shamshir |
-| Shamshir · Eisenarbeiten | zeug-eisen-shamshir | 2 × Eisenbarren, 1 × Leder → 1 × Shamshir · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-shamshir |
-| Shamshir · Kupferarbeiten | zeug-kupfer-shamshir | 2 × Kupfer, 1 × Leder → 1 × Shamshir · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-shamshir |
-| Shamshir · Silberarbeiten | zeug-silber-shamshir | 2 × Silberbarren, 1 × Leder → 1 × Shamshir · Silberarbeiten | Schmiede | ausruesten zeug-silber-shamshir |
-| Shamshir · Stahlarbeiten | zeug-stahl-shamshir | 2 × Stahl, 1 × Leder → 1 × Shamshir · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-shamshir |
-| Shamshir · Titanarbeiten | zeug-titan-shamshir | 2 × Titanbarren, 1 × Leder → 1 × Shamshir · Titanarbeiten | Schmiede | ausruesten zeug-titan-shamshir |

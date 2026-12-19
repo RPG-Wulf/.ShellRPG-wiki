@@ -1,10 +1,17 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fuchsbogen · Erbstück von Skadi der Kreidechronik bis Furtversprechen · Rüstung von Fendan vom Geisterlicht · Bruststück
+# Fuchsbogen · Erbstück von Merris von den Tauterrassen bis Furtversprechen · Rüstung von Cendra der Glockenstube · Schild
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fuchsbogen · Erbstück von Merris von den Tauterrassen | legend-weapon-fuchsbogen-merris | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-fuchsbogen-merris |
+| Fuchsbogen · Erbstück von Mirve von den Neun Furtsteinen | legend-weapon-fuchsbogen-mirve | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-weapon-fuchsbogen-mirve |
+| Fuchsbogen · Erbstück von Norvek der Salzsucher | legend-weapon-fuchsbogen-norvek | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-fuchsbogen-norvek |
+| Fuchsbogen · Erbstück von Orev der Kartenweber | legend-weapon-fuchsbogen-orev | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-fuchsbogen-orev |
+| Fuchsbogen · Erbstück von Pelka der Farnschreiberin | legend-weapon-fuchsbogen-pelka | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-fuchsbogen-pelka |
+| Fuchsbogen · Erbstück von Rulgar aus dem Schattenzug | legend-weapon-fuchsbogen-rulgar | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-fuchsbogen-rulgar |
+| Fuchsbogen · Erbstück von Sanna am Kupferseil | legend-weapon-fuchsbogen-sanna | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-fuchsbogen-sanna |
 | Fuchsbogen · Erbstück von Skadi der Kreidechronik | legend-weapon-fuchsbogen-skadi | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-weapon-fuchsbogen-skadi |
 | Fuchsbogen · Erbstück von Sorell vom Stummen Fluss | legend-weapon-fuchsbogen-sorell | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-sorell |
 | Fuchsbogen · Erbstück von Tavin vor dem Morgentor | legend-weapon-fuchsbogen-tavin | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-weapon-fuchsbogen-tavin |
@@ -98,10 +105,3 @@
 | Furtversprechen · Rüstung von Brannok unter den Glimmerbögen · Schild | legend-armor-furtversprechen-brannok-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-furtversprechen-brannok-offhand |
 | Furtversprechen · Rüstung von Cendra der Glockenstube · Bruststück | legend-armor-furtversprechen-cendra-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-furtversprechen-cendra-armor |
 | Furtversprechen · Rüstung von Cendra der Glockenstube · Schild | legend-armor-furtversprechen-cendra-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-furtversprechen-cendra-offhand |
-| Furtversprechen · Rüstung von Enda die Hallenwächterin · Bruststück | legend-armor-furtversprechen-enda-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-furtversprechen-enda-armor |
-| Furtversprechen · Rüstung von Enda die Hallenwächterin · Schild | legend-armor-furtversprechen-enda-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-furtversprechen-enda-offhand |
-| Furtversprechen · Rüstung von Enva die Funkenhüterin · Bruststück | legend-armor-furtversprechen-enva-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-furtversprechen-enva-armor |
-| Furtversprechen · Rüstung von Enva die Funkenhüterin · Schild | legend-armor-furtversprechen-enva-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-furtversprechen-enva-offhand |
-| Furtversprechen · Rüstung von Fara von den Schilfstegen · Bruststück | legend-armor-furtversprechen-fara-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-furtversprechen-fara-armor |
-| Furtversprechen · Rüstung von Fara von den Schilfstegen · Schild | legend-armor-furtversprechen-fara-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-furtversprechen-fara-offhand |
-| Furtversprechen · Rüstung von Fendan vom Geisterlicht · Bruststück | legend-armor-furtversprechen-fendan-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-furtversprechen-fendan-armor |

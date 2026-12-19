@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Vauns letzte Münze · Das Buch der Schulden bis Voulge · Titanarbeiten
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,8 @@
 | Vogel Kirsche | vogel-kirsche | ernte vogel-kirsche · Bauernhof | – | Gelee mit Vogel Kirsche, Vogel Kirsche-Wein |
 | Vogel Kirsche-Wein | wein-vogel-kirsche | 4 × Vogel Kirsche, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Vogel Kirsche-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-vogel-kirsche |
 | Vogelbeerwein | wein-eberesche | 4 × Eberesche, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Vogelbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-eberesche |
+| Vogelfangnetz | fangnetz | 2 × Hanfgarn, 1 × Holzstab → 1 × Vogelfangnetz | Textil und Leder · Seilerei | Vogelfänger · bleibt im Lager des Vogelhandels |
+| Vogelkäfig | vogelkaefig | 1 × Satz Käfigstäbe, 1 × Brett, 1 × Holzstab, 1 × Türscharnier, 2 × Tonbecher, 1 × Hanfgarn → 1 × Vogelkäfig | Tischlerei · Schreinerei | Vogelhandel · ein Käfig je Spatz |
 | Vorhänge | vorhang | 2 × Baumwollstoff, 1 × Holzstab → 1 × Vorhänge · auch Markt · kaufe vorhang | Textil und Leder | gebiet moeblieren vorhang · Edles Bett |
 | Voulge · Bronzearbeiten | zeug-bronze-voulge | 2 × Bronze, 1 × Holzstab → 1 × Voulge · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-voulge |
 | Voulge · Eisenarbeiten | zeug-eisen-voulge | 2 × Eisenbarren, 1 × Holzstab → 1 × Voulge · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-voulge |

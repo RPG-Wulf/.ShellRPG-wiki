@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Kabosu bis Kerbdolch aus Kupfer · Harzwacht
+# Kabosu bis Kerbdolch aus Kupfer · Glimmforst
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,7 @@
 | Karobfrucht | karobfrucht | ernte karobfrucht · Bauernhof | – | verbrauchen karobfrucht · Fruchtbrei mit Karobfrucht, Karobfrucht-Wein |
 | Karobfrucht-Wein | wein-karobfrucht | 4 × Karobfrucht, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Karobfrucht-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-karobfrucht |
 | Kastaniensuppe | kastaniensuppe | 2 × Esskastanie, 1 × Salz, 1 × Feuerholz → 1 × Kastaniensuppe · auch Markt · kaufe kastaniensuppe | Küche · Werkzeug bleibt · Eiserner Kochtopf, Gemauerte Kochstelle | verbrauchen kastaniensuppe |
+| Kastenfalle | kastenfalle | 1 × Weidenkorb, 2 × Brett, 1 × Türscharnier, 1 × Hanfgarn → 1 × Kastenfalle | Tischlerei · Schreinerei | falle jagd · im Wald oder Grasland mit Gerste bestücken. Liefert Fell und Wildbret. |
 | Katana · Bronzearbeiten | zeug-bronze-katana | 2 × Bronze, 1 × Leder → 1 × Katana · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-katana |
 | Katana · Eisenarbeiten | zeug-eisen-katana | 2 × Eisenbarren, 1 × Leder → 1 × Katana · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-katana |
 | Katana · Kupferarbeiten | zeug-kupfer-katana | 2 × Kupfer, 1 × Leder → 1 × Katana · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-katana |
@@ -104,4 +105,3 @@
 | Kerbdolch aus Feuerstein · Silberfurt | weapon-kurzdolch-flint-nodule-silberfurt | 2 × Feuerstein, 1 × Leder → 1 × Kerbdolch aus Feuerstein · Silberfurt | Schmiede · Stufe 1 | ausruesten weapon-kurzdolch-flint-nodule-silberfurt |
 | Kerbdolch aus Feuerstein · Tiefenkrone | weapon-kurzdolch-flint-nodule-tiefenkrone | 2 × Feuerstein, 1 × Leder → 1 × Kerbdolch aus Feuerstein · Tiefenkrone | Schmiede · Stufe 1 | ausruesten weapon-kurzdolch-flint-nodule-tiefenkrone |
 | Kerbdolch aus Kupfer · Glimmforst | weapon-kurzdolch-copper-ingot-glimmforst | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kerbdolch aus Kupfer · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-kurzdolch-copper-ingot-glimmforst |
-| Kerbdolch aus Kupfer · Harzwacht | weapon-kurzdolch-copper-ingot-harzwacht | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kerbdolch aus Kupfer · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-kurzdolch-copper-ingot-harzwacht |

@@ -1,12 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Wachmantel bis Weidenkorb
+# Wachmantel bis Wasserzitrone-Wein
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
 | Wachmantel | lycaner-wachmantel | Auftrag · Stimmen aus Lycaner | – | ausruesten lycaner-wachmantel |
 | Wachskerze | church-wax-candle | hof · Tierhaltung, Felder oder Betrieb | – | ritual kerze |
+| Wachstiefel | wachstiefel | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Wachstiefel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |
 | Wachtproviant | wachtproviant | 1 × Lagerbrot, 2 × Nahrung, 1 × Salz → 1 × Wachtproviant | Küche | verbrauchen wachtproviant |
 | Wachtüberwurf | wuerfelwacht-wachtueberwurf | Auftrag · Stimmen aus Würfelwacht | – | ausruesten wuerfelwacht-wachtueberwurf |
 | Waffenrock | waffenrock | 1 × Wollstoff, 1 × Leinenstoff, 1 × Leinengarn → 1 × Waffenrock | Textil und Leder | ausruesten waffenrock |
@@ -100,8 +101,7 @@
 | Wassermelone-Wein | wein-wassermelone | 4 × Wassermelone, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Wassermelone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-wassermelone |
 | Wassernuss | wassernuss | ernte wassernuss · Bauernhof | – | verbrauchen wassernuss · Röstbrot mit Wassernuss |
 | Wasserrad | wasserrad | 1 × Mühlrad, 6 × Brett, 6 × Eisennägel → 1 × Wasserrad | Mechanik | Feines Mühlenmehl |
+| Wasserrinne | wasserrinne | 3 × Brett, 4 × Eisennägel → 1 × Wasserrinne | Tischlerei · Schreinerei · Werkzeug bleibt · Schmiedehammer | schacht entwaessern · Wasser im Erbstollen ableiten |
 | Wasserschale des Saums | blutork-wasserschale-des-saums | Auftrag · Pfand für Blutorks | – | ausruesten blutork-wasserschale-des-saums |
 | Wasserzitrone | wasserzitrone | ernte wasserzitrone · Bauernhof | – | verbrauchen wasserzitrone · Fruchtkaltschale mit Wasserzitrone, Wasserzitrone-Wein |
 | Wasserzitrone-Wein | wein-wasserzitrone | 4 × Wasserzitrone, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Wasserzitrone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-wasserzitrone |
-| Webstuhl | webstuhl | 1 × Balken, 2 × Brett, 2 × Holzstab, 4 × Eisennägel → 1 × Webstuhl · auch Markt · kaufe webstuhl | Tischlerei | gebiet moeblieren webstuhl · Feiner Wollschal, Lastband, Leinenstoff · +4 weitere · verwendung webstuhl |
-| Weidenkorb | weidenkorb | 4 × Weidenrute → 1 × Weidenkorb · auch Markt · kaufe weidenkorb | Tischlerei | verkaufe weidenkorb · Obstkorb |

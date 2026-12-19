@@ -1,12 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Weidenlanze bis Windschwert aus Eisen · Tiefenkrone
+# Webstuhl bis Windschwert aus Eisen · Harzwacht
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Webstuhl | webstuhl | 1 × Balken, 2 × Brett, 2 × Holzstab, 4 × Eisennägel → 1 × Webstuhl · auch Markt · kaufe webstuhl | Tischlerei | gebiet moeblieren webstuhl · Feiner Wollschal, Lastband, Leinenstoff · +4 weitere · verwendung webstuhl |
+| Weidenkorb | weidenkorb | 4 × Weidenrute → 1 × Weidenkorb · auch Markt · kaufe weidenkorb | Tischlerei | verkaufe weidenkorb · Fischreuse, Kastenfalle, Obstkorb |
 | Weidenlanze | amazone-weidenlanze | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Weidenlanze | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei amazone | ausruesten amazone-weidenlanze |
-| Weidenrute | weidenrute | Markt · kaufe weidenrute | – | verkaufe weidenrute · Weidenkorb |
+| Weidenrute | weidenrute | Markt · kaufe weidenrute | – | verkaufe weidenrute · Fischreuse, Weidenkorb |
 | Weihwasser | holy-water | werk kirche | – | weihwasser · Kampf gegen Untote |
 | Weinbrand | weinbrand | 1 × Traubenwein, 1 × Feuerholz → 1 × Weinbrand | Brauerei · Werkzeug bleibt · Braufass | verbrauchen weinbrand |
 | Weinfass | weinfass | 4 × Weintrauben, 1 × Brauhefe → 1 × Weinfass + 1 × Traubentrester | Brauerei · Werkzeug bleibt · Gärfass | keltern Weintraube · Traubenwein |
@@ -23,6 +25,7 @@
 | Weizen | wheat | Markt · kaufe wheat | – | acker mahlen · Gereinigtes Korn |
 | Weizengarbe | wheat-sheaf | acker · Anbau, Verarbeitung oder Stall | – | acker weizen |
 | Weizenmehl | wheat-flour | acker · Anbau, Verarbeitung oder Stall | – | acker backen |
+| Werkzeugstiel | werkzeugstiel | 1 × Holzstab → 1 × Werkzeugstiel | Tischlerei · Schreinerei · Werkzeug bleibt · Reisemesser | Holzfälleraxt, Schaufel, Spitzhacke |
 | Wettergewicht | riesenblut-wettergewicht | Auftrag · Pfand für Riesenblütige | – | ausruesten riesenblut-wettergewicht |
 | Wetterhaken | gratwacht-wetterhaken | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Wetterhaken | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei gratwacht | ausruesten gratwacht-wetterhaken |
 | Wickelband | wickelband | 1 × Leinen → 2 × Wickelband | Textil und Leder | verbrauchen wickelband · Fugenbalsam |
@@ -102,6 +105,3 @@
 | Windschwert aus Ebenerz · Tiefenkrone | weapon-windschwert-ebon-ore-ingot-tiefenkrone | 1 × Schwertklinge aus Ebenerz, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Ebenerz · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-windschwert-ebon-ore-ingot-tiefenkrone |
 | Windschwert aus Eisen · Glimmforst | weapon-windschwert-iron-ore-glimmforst | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-glimmforst |
 | Windschwert aus Eisen · Harzwacht | weapon-windschwert-iron-ore-harzwacht | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-harzwacht |
-| Windschwert aus Eisen · Raukamm | weapon-windschwert-iron-ore-raukamm | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-raukamm |
-| Windschwert aus Eisen · Silberfurt | weapon-windschwert-iron-ore-silberfurt | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-silberfurt |
-| Windschwert aus Eisen · Tiefenkrone | weapon-windschwert-iron-ore-tiefenkrone | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-tiefenkrone |

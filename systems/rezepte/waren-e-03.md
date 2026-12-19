@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Erzhammer aus Ebenerz · Silberfurt bis Erzwache · Rüstung von Skadi der Kreidechronik · Bruststück
+# Erzhammer aus Ebenerz · Harzwacht bis Erzwache · Rüstung von Sanna am Kupferseil · Bruststück
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Erzhammer aus Ebenerz · Harzwacht | weapon-erzhammer-ebon-ore-ingot-harzwacht | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-harzwacht |
+| Erzhammer aus Ebenerz · Raukamm | weapon-erzhammer-ebon-ore-ingot-raukamm | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-raukamm |
 | Erzhammer aus Ebenerz · Silberfurt | weapon-erzhammer-ebon-ore-ingot-silberfurt | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-silberfurt |
 | Erzhammer aus Ebenerz · Tiefenkrone | weapon-erzhammer-ebon-ore-ingot-tiefenkrone | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-tiefenkrone |
 | Erzhammer aus Eisen · Glimmforst | weapon-erzhammer-iron-ore-glimmforst | 1 × Hammerkopf aus Eisen, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Eisen · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-erzhammer-iron-ore-glimmforst |
@@ -103,5 +105,3 @@
 | Erzwache · Rüstung von Rulgar aus dem Schattenzug · Bruststück | legend-armor-erzwache-rulgar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-erzwache-rulgar-armor |
 | Erzwache · Rüstung von Rulgar aus dem Schattenzug · Schild | legend-armor-erzwache-rulgar-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-erzwache-rulgar-offhand |
 | Erzwache · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-erzwache-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-erzwache-sanna-armor |
-| Erzwache · Rüstung von Sanna am Kupferseil · Schild | legend-armor-erzwache-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-erzwache-sanna-offhand |
-| Erzwache · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-erzwache-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-erzwache-skadi-armor |

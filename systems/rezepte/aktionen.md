@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Rituale und Befehle
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 ## Den Kreis in einer Aktion vollziehen
 
@@ -15,6 +15,8 @@ Friedhof · Nacht (22 bis 9 Uhr) · 12 Mana · 1 × Talgkerze
 
 Stelle eine Talgkerze auf das Grab. Für 36 Welttakte bleiben die Toten dieses Friedhofs in der Erde.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · -2
+
 ### Eine Stimme aus dem Grab
 
 `buch b0469 4` · `ritual ausfuehren ahnenrat`
@@ -22,6 +24,8 @@ Stelle eine Talgkerze auf das Grab. Für 36 Welttakte bleiben die Toten dieses F
 Friedhof · Nacht (22 bis 9 Uhr) · 10 Mana · 1 × Hofblumen
 
 Lege Hofblumen nieder. Ein verstorbener Reisender nennt eine verschollene Straße. Ein Nekromant hört auch den zweiten Zeugen.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · -1
 
 ### Der eigene Name
 
@@ -31,6 +35,8 @@ beim besessenen Wirt · Morgen- oder Abenddämmerung (5–10 oder 19–23 Uhr in
 
 Nenne den Namen des Wirts im Kreis und öffne das Weihwasser. Der Dämon verliert seinen Wirt.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · -3
+
 ### Der Name der versunkenen Stadt
 
 `buch b0471 4` · `ritual ausfuehren aschepakt`
@@ -38,6 +44,8 @@ Nenne den Namen des Wirts im Kreis und öffne das Weihwasser. Der Dämon verlier
 an Veyrs erwachtem Aschetor · Nacht (22 bis 9 Uhr) · 14 Mana · 1 × Holzkohle · gebundener Irrschatten
 
 Die Glocke von Veyr trägt den Namen des Dämons. Suche ihn nach seiner Erweckung unter Tage auf. Sein Echo stärkt Zerstörung um zwei und senkt Redegewandheit um zwei für 12 Takte.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +2
 
 ### Schutzgeist rufen
 
@@ -47,6 +55,8 @@ am vorbereiteten Kreis · jede Mondphase · 8 Mana
 
 Stell die fünfte Kerze vor deine Füße. Der Geist fängt den nächsten Fluch ab und zieht weiter.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · -2
+
 ### Vampyr wiederbeleben
 
 `buch b5100 4` · `ritual ausfuehren vampyr wiederbeleben`
@@ -54,6 +64,8 @@ Stell die fünfte Kerze vor deine Füße. Der Geist fängt den nächsten Fluch a
 am vorbereiteten Kreis · Vollmond (±12 Stunden) · 18 Mana · gebundener Irrschatten
 
 Eine zweite Liturgie für Silians Grab. Stelle den Kelch hinter den Grabstein und rufe ihn beim Namen.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
 
 ### Untote herbeirufen
 
@@ -63,6 +75,8 @@ am vorbereiteten Kreis · Nacht (22 bis 9 Uhr) · 16 Mana · gebundener Irrschat
 
 Drei gefallene Schildträger erheben sich. Jeder begleitet einen deiner nächsten Treffer für 5 zusätzlichen Schaden.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +2
+
 ### Fluch bannen
 
 `buch b5300 4` · `ritual ausfuehren fluch bannen`
@@ -70,6 +84,8 @@ Drei gefallene Schildträger erheben sich. Jeder begleitet einen deiner nächste
 am vorbereiteten Kreis · jede Mondphase · 10 Mana
 
 Streiche eine Lücke in die Salzlinie. Der Bann löst sowohl deinen eigenen Fluch als auch den deiner Waffe.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · -2
 
 ### Gegenstand verfluchen
 
@@ -79,6 +95,8 @@ am vorbereiteten Kreis · Nacht (22 bis 9 Uhr) · 12 Mana
 
 Lege die angelegte Waffe in den Kreis. Sie gewinnt vier Angriffskraft und kostet dich zwei Punkte beider Widerstände.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +2
+
 ### Silians Nachtkelch
 
 `buch b0460 4` · `ritual ausfuehren silian`
@@ -86,6 +104,8 @@ Lege die angelegte Waffe in den Kreis. Sie gewinnt vier Angriffskraft und kostet
 am vorbereiteten Kreis · Vollmond (±12 Stunden) · 18 Mana · gebundener Irrschatten
 
 Am Grab des Vampyrs Silian steht ein Kelch. Sein Spiegelbild erscheint vor ihm.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
 
 ### Das Tor aus kalter Asche
 
@@ -95,6 +115,8 @@ am vorbereiteten Kreis · Neumond (±12 Stunden) · 20 Mana · gebundener Irrsch
 
 Unter Tage wartet Veyr, der einst die Stimmen der Asche zählte, auf einen Ruf aus dem Fels.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
+
 ### Der geliehene Puls
 
 `buch b0462 4` · `ritual ausfuehren leben`
@@ -102,6 +124,8 @@ Unter Tage wartet Veyr, der einst die Stimmen der Asche zählte, auf einen Ruf a
 am vorbereiteten Kreis · abnehmender Mond · 10 Mana · gebundener Irrschatten
 
 Auf der Rückseite schlägt eine dunkle Ader. Du übernimmst bis zu 25 fehlende Lebenspunkte.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +1
 
 ### Die Hände des Echos
 
@@ -111,6 +135,8 @@ am vorbereiteten Kreis · erstes Viertel (±12 Stunden) · 14 Mana · gebundener
 
 Die Spur des Schattens lehrt dich seine Heimlichkeit. Ein Rang bleibt als Erinnerung.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +2
+
 ### Die offene Schwelle
 
 `buch b0464 4` · `ritual ausfuehren weihen`
@@ -118,6 +144,8 @@ Die Spur des Schattens lehrt dich seine Heimlichkeit. Ein Rang bleibt als Erinne
 am vorbereiteten Kreis · jede Mondphase · 8 Mana
 
 Eine Antwort wie ferner Glockenschlag hebt die Weihe von Ort und Reisendem.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · -2
 
 ### Die stumme Glocke
 
@@ -127,6 +155,8 @@ am vorbereiteten Kreis · jede Mondphase · 8 Mana
 
 Wenn die Glocke verstummt, verdunkelt sich der Aspekt von Ort und Reisendem.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +2
+
 ### Die Totenwache
 
 `buch b0466 4` · `ritual ausfuehren friedhof verderben`
@@ -135,6 +165,8 @@ am vorbereiteten Kreis · Vollmond (±12 Stunden) · 8 Mana · gebundener Irrsch
 
 Nur Nekromanten und die Totenbeschwörergilde rufen die Toten am Friedhof zurück.
 
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
+
 ### Der Preis der Stimme
 
 `buch b0467 4` · `ritual ausfuehren pakt`
@@ -142,6 +174,8 @@ Nur Nekromanten und die Totenbeschwörergilde rufen die Toten am Friedhof zurüc
 am vorbereiteten Kreis · Nacht (22 bis 9 Uhr) · 8 Mana
 
 Ein Schatten stärkt die nächste Probe um zwei. Sein Fluch folgt dir über die Schwelle.
+
+Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
 
 ## Befehlsübersicht
 
@@ -222,6 +256,18 @@ Ein Schatten stärkt die nächste Probe um zwei. Sein Fluch folgt dir über die 
 - `rezept lernen &lt;Ware&gt;`
 - `brauerei sockeln &lt;Sorte&gt;`
 - `abtei sockeln abteibier`
+- `flur`
+- `flur sammeln`
+- `land bilanz`
+- `stadt besetzen`
+- `stadt zweig`
+- `fraktion dienst`
+- `haus`
+- `geruechte`
+- `orden`
+- `schacht`
+- `vogelhandel`
+- `stadt bewerber`
 - `lager &lt;Gebäude&gt;`
 - `wandel archiv`
 - `hof wildschaf`

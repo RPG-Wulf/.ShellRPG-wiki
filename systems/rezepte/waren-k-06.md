@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Küstenfrachter · Pfortenlitanei · Eisspant bis Kusarigama · Titanarbeiten
+# Küstenfrachter · Moosnacht · Schutzplanken bis Kusarigama · Titanarbeiten
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Küstenfrachter · Moosnacht · Schutzplanken | ship-faction-moosnacht-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Moosnacht · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-moosnacht-segler |
+| Küstenfrachter · Nachtsamt · Breitsegel | ship-faction-nachtsamt-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Nachtsamt · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-nachtsamt-segler |
+| Küstenfrachter · Namenlose Halle · Breitsegel | ship-faction-namenlose-halle-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Namenlose Halle · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-namenlose-halle-segler |
+| Küstenfrachter · Orden der Gelösten Waage · Schutzplanken | ship-faction-geloeste-waage-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Orden der Gelösten Waage · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-geloeste-waage-segler |
 | Küstenfrachter · Pfortenlitanei · Eisspant | ship-faction-pfortenlitanei-segler | 18 × Brett, 6 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Pfortenlitanei · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-pfortenlitanei-segler |
 | Küstenfrachter · Quellstollenbund · Breitsegel | ship-faction-quellstollenbund-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Quellstollenbund · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-quellstollenbund-segler |
 | Küstenfrachter · Rationiersaal · Eisspant | ship-faction-rationiersaal-segler | 18 × Brett, 6 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Rationiersaal · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-rationiersaal-segler |
@@ -38,7 +42,7 @@
 | Kupfer Felsenbirne-Wein | wein-kupfer-felsenbirne | 4 × Kupfer Felsenbirne, 1 × Brauhefe, 1 × Glasflasche → 1 × Kupfer Felsenbirne-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kupfer-felsenbirne |
 | Kupferdolch | copper-knife | 1 × Dolchklinge aus Kupfer, 1 × Klingengriff → 1 × Kupferdolch | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten copper-knife |
 | Kupfererz | copper | abbau copper | – | Kupfer, Kieltruhe, Gezeitenpult |
-| Kupferniete | kupfer-niete | 1 × Kupfer → 3 × Kupferniete | Mechanik | Blasebalg, Erzsucher des Messingzirkels, Fernglas · +9 weitere · verwendung kupfer-niete |
+| Kupferniete | kupfer-niete | 1 × Kupfer → 3 × Kupferniete | Mechanik | Blasebalg, Erzsucher des Messingzirkels, Fernglas · +10 weitere · verwendung kupfer-niete |
 | Kupferrundschild | copper-guard | 4 × Kupfer → 1 × Kupferrundschild | Schmiede | ausruesten copper-guard |
 | Kupferschuppenpanzer | copper-scale | 2 × Lamellensatz aus Kupfer, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Kupferschuppenpanzer | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten copper-scale |
 | Kupferspule | kupferspule | 1 × Kupfer → 1 × Kupferspule | Mechanik · Schmiede · Forschung · veyr | Lotkäfer, Zwergen-Wächtermechanismus |

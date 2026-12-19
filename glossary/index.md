@@ -1,6 +1,6 @@
 # Glossar
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 - **Gepäckplatz** – Ein Platz nimmt einen Stapel derselben Ware auf.
 - **Abholung** – Gesicherte Lieferungen, für die kein freier Platz vorhanden war.

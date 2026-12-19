@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Tartsche aus Mithril · Schattentau bis Taupendel · Erbstück von Pelka der Farnschreiberin
+# Tartsche aus Mithril · Quarzsteg bis Taupendel · Erbstück von Norvek der Salzsucher
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Tartsche aus Mithril · Quarzsteg | armor-tartsche-mithril-quarzsteg | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Quarzsteg | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-quarzsteg |
+| Tartsche aus Mithril · Raukamm | armor-tartsche-mithril-raukamm | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Raukamm | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-raukamm |
 | Tartsche aus Mithril · Schattentau | armor-tartsche-mithril-schattentau | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Schattentau | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-schattentau |
 | Tartsche aus Mithril · Silberfurt | armor-tartsche-mithril-silberfurt | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Silberfurt | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-silberfurt |
 | Tartsche aus Mithril · Tiefenkrone | armor-tartsche-mithril-tiefenkrone | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Tiefenkrone | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-tiefenkrone |
@@ -103,5 +105,3 @@
 | Taupendel · Erbstück von Merris von den Tauterrassen | legend-weapon-taupendel-merris | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-taupendel-merris |
 | Taupendel · Erbstück von Mirve von den Neun Furtsteinen | legend-weapon-taupendel-mirve | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-weapon-taupendel-mirve |
 | Taupendel · Erbstück von Norvek der Salzsucher | legend-weapon-taupendel-norvek | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-taupendel-norvek |
-| Taupendel · Erbstück von Orev der Kartenweber | legend-weapon-taupendel-orev | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-taupendel-orev |
-| Taupendel · Erbstück von Pelka der Farnschreiberin | legend-weapon-taupendel-pelka | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-taupendel-pelka |

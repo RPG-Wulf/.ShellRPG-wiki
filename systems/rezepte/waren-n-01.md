@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Nachtbogen bis Nutka Himbeere-Wein
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -15,6 +15,7 @@
 | Naginata · Stahlarbeiten | zeug-stahl-naginata | 2 × Stahl, 1 × Holzstab → 1 × Naginata · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-naginata |
 | Naginata · Titanarbeiten | zeug-titan-naginata | 2 × Titanbarren, 1 × Holzstab → 1 × Naginata · Titanarbeiten | Schmiede | ausruesten zeug-titan-naginata |
 | Nahtbeil | zwerg-nahtbeil | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Nahtbeil | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei zwerg | ausruesten zwerg-nahtbeil |
+| Namensfessel | daemon-namensfessel | Auftrag · Pfand für Dämonen | – | ausruesten daemon-namensfessel |
 | Namensmantel der Überlebenden | antiker-namensmantel | 2 × Antiker-Gedächtnisfaden, 1 × Schafwolle → 1 × Namensmantel der Überlebenden | Schmiede · Weberei · Stufe 8 · Lehrmeister 2 | ausruesten antiker-namensmantel |
 | Nance | nance | ernte nance · Bauernhof | – | verbrauchen nance · Fruchtkaltschale mit Nance, Nance-Wein |
 | Nance-Wein | wein-nance | 4 × Nance, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Nance-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-nance |

@@ -1,15 +1,19 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Winterwacht · Rüstung von Tovik am Roten Stein · Schild bis Wurfaxt · Kupferarbeiten
+# Winterwacht · Rüstung von Torun der Pegler · Bruststück bis Wollstoff
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Winterwacht · Rüstung von Torun der Pegler · Bruststück | legend-armor-winterwacht-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-winterwacht-torun-armor |
+| Winterwacht · Rüstung von Torun der Pegler · Schild | legend-armor-winterwacht-torun-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-winterwacht-torun-offhand |
+| Winterwacht · Rüstung von Tovik am Roten Stein · Bruststück | legend-armor-winterwacht-tovik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-winterwacht-tovik-armor |
 | Winterwacht · Rüstung von Tovik am Roten Stein · Schild | legend-armor-winterwacht-tovik-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-winterwacht-tovik-offhand |
 | Winterwacht · Rüstung von Vevin dem Grashüter · Bruststück | legend-armor-winterwacht-vevin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-winterwacht-vevin-armor |
 | Winterwacht · Rüstung von Vevin dem Grashüter · Schild | legend-armor-winterwacht-vevin-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-winterwacht-vevin-offhand |
 | Winterwacht · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-winterwacht-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-winterwacht-yarro-armor |
 | Winterwacht · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-winterwacht-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-winterwacht-yarro-offhand |
+| Wohnungsschlüssel | wohnungsschluessel | 1 × Eisenbarren → 1 × Wohnungsschlüssel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Schlüsselrohling ohne Hausbindung |
 | Wolfs-Leder | leder-wolf | 1 × Fell eines Wolfes, 1 × Salz → 1 × Wolfs-Leder | Textil und Leder · Gerberei | leder schneiden wolf |
 | Wolfsbrünne | lycaner-wolfsbruenne | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Wolfsbrünne | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei lycaner | ausruesten lycaner-wolfsbruenne |
 | Wolfsfellrüstung | fellruestung-wolf | 2 × Fell eines Wolfes, 2 × Fasern, 1 × Ledergurt, 2 × Riemenband → 1 × Wolfsfellrüstung | Textil und Leder · Gerberei | ausruesten fellruestung-wolf |
@@ -92,7 +96,7 @@
 | Wolle | wool-bolt | 2 × Rohwolle → 1 × Wolle | Textil und Leder | Reisekappe aus Bronze · Aschensund, Reisekappe aus Bronze · Frostgrat, Reisekappe aus Bronze · Glimmforst · +204 weitere · verwendung wool-bolt |
 | Wollfett | wollfett | 1 × als Nebenprodukt von Gewaschene Schafwolle · kette waschwolle | – | verkaufe wollfett · Wollfettbalsam |
 | Wollfettbalsam | wollbalsam | 2 × Wollfett, 1 × Bienenwachs, 1 × Ringelblume → 1 × Wollfettbalsam · auch Markt · kaufe wollbalsam | Alchemie · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen wollbalsam |
-| Wollfilz | filz | 1 × Kardierte Wolle, 1 × Feuerholz → 1 × Wollfilz · auch Markt · kaufe filz | Textil und Leder · Werkzeug bleibt · Waschzuber | verkaufe filz · Uferlamellen, Erkalteter Kernpanzer, Saumschuppenhemd · +44 weitere · verwendung filz |
+| Wollfilz | filz | 1 × Kardierte Wolle, 1 × Feuerholz → 1 × Wollfilz · auch Markt · kaufe filz | Textil und Leder · Werkzeug bleibt · Waschzuber | verkaufe filz · Uferlamellen, Erkalteter Kernpanzer, Saumschuppenhemd · +46 weitere · verwendung filz |
 | Wollgarn | wollgarn | 1 × Kardierte Wolle → 2 × Wollgarn · auch Markt · kaufe wollgarn | Textil und Leder · Werkzeug bleibt · Handspindel | verkaufe wollgarn · Kleid · Damenschnitt, Wams · Herrenschnitt, Walkmantel · +2 weitere · verwendung wollgarn |
 | Wollkamm | wollkamm | 1 × Holzgriff, 1 × Eisenbarren → 1 × Wollkamm · auch Markt · kaufe wollkamm | Schmiede | verkaufe wollkamm · Kammzug |
 | Wollmispel | wollmispel | ernte wollmispel · Bauernhof | – | verbrauchen wollmispel · Kompott mit Wollmispel, Wollmispel-Wein |
@@ -101,7 +105,3 @@
 | Wollritualrobe | wool-ritual-robe | 3 × Wolle → 1 × Wollritualrobe | Textil und Leder | ausruesten wool-ritual-robe |
 | Wollsocken | wollsocken | 2 × Wollgarn → 1 × Wollsocken · auch Markt · kaufe wollsocken | Textil und Leder | ausruesten wollsocken |
 | Wollstoff | wollstoff | 2 × Wollgarn → 1 × Wollstoff · auch Markt · kaufe wollstoff | Textil und Leder · Werkzeug bleibt · Webstuhl | verkaufe wollstoff · Wolldecke, Rossdecke, Rüstungspuppe · +3 weitere · verwendung wollstoff |
-| Wüstenschleier | schlangenwesen-wuestenschleier | Auftrag · Stimmen aus Sssrathi | – | ausruesten schlangenwesen-wuestenschleier |
-| Wurfaxt · Bronzearbeiten | zeug-bronze-wurfaxt | 2 × Bronze, 1 × Holzstab → 1 × Wurfaxt · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-wurfaxt |
-| Wurfaxt · Eisenarbeiten | zeug-eisen-wurfaxt | 2 × Eisenbarren, 1 × Holzstab → 1 × Wurfaxt · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-wurfaxt |
-| Wurfaxt · Kupferarbeiten | zeug-kupfer-wurfaxt | 2 × Kupfer, 1 × Holzstab → 1 × Wurfaxt · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-wurfaxt |

@@ -1,9 +1,9 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
 # Waren und Rezepte
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
-**12.881 Waren · 4.393 Herstellungsrezepte** · v0.33.0
+**12.939 Waren · 4.444 Herstellungsrezepte** · v0.34.0
 
 Wähle den Anfangsbuchstaben des Warennamens. Umlaute stehen bei A, O und U. Für eine ganze Kette gib im Spiel `kette <ID>` ein. `kette fehlt <ID>` zieht deinen Vorrat ab. Die Tabellen nennen die Grundausbeute vor Boni.
 
@@ -11,17 +11,17 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 
 ## A
 
-- [Abdrucksiegel bis Aschefokus aus Eisen · Glimmforst](waren-a-01.md) · 100 Einträge
-- [Aschefokus aus Eisen · Harzwacht bis Aschenschild · Rüstung von Sorell vom Stummen Fluss · Schild](waren-a-02.md) · 100 Einträge
-- [Aschenschild · Rüstung von Tavin vor dem Morgentor · Bruststück bis Avocado](waren-a-03.md) · 25 Einträge
+- [Abdrucksiegel bis Aschefokus aus Ebenerz · Silberfurt](waren-a-01.md) · 100 Einträge
+- [Aschefokus aus Ebenerz · Tiefenkrone bis Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück](waren-a-02.md) · 100 Einträge
+- [Aschenschild · Rüstung von Skadi der Kreidechronik · Schild bis Avocado](waren-a-03.md) · 29 Einträge
 
 ## B
 
-- [Babaco bis Blaue Heckenkirsche-Wein](waren-b-01.md) · 100 Einträge
-- [Blutorange bis Brandwacht · Rüstung von Brannok unter den Glimmerbögen · Schild](waren-b-02.md) · 100 Einträge
-- [Brandwacht · Rüstung von Cendra der Glockenstube · Bruststück bis Brückeneid · Rüstung von Norvek der Salzsucher · Schild](waren-b-03.md) · 100 Einträge
-- [Brückeneid · Rüstung von Orev der Kartenweber · Bruststück bis Brustplatte aus Quarz · Raukamm](waren-b-04.md) · 100 Einträge
-- [Brustplatte aus Quarz · Schattentau bis Butternuss](waren-b-05.md) · 32 Einträge
+- [Babaco bis Blasebalg](waren-b-01.md) · 100 Einträge
+- [Blaue Heckenkirsche bis Brandwacht · Rüstung von Bera vom Moosbruch · Bruststück](waren-b-02.md) · 100 Einträge
+- [Brandwacht · Rüstung von Bera vom Moosbruch · Schild bis Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Bruststück](waren-b-03.md) · 100 Einträge
+- [Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Schild bis Brustplatte aus Quarz · Glimmforst](waren-b-04.md) · 100 Einträge
+- [Brustplatte aus Quarz · Harzwacht bis Butternuss](waren-b-05.md) · 35 Einträge
 
 ## C
 
@@ -58,43 +58,43 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 ## E
 
 - [Ebenerz bis Ein schiefer Schatten im Federgras · Thora](waren-e-01.md) · 100 Einträge
-- [Ein schiefer Schatten im Federgras · Yven bis Erzhammer aus Ebenerz · Raukamm](waren-e-02.md) · 100 Einträge
-- [Erzhammer aus Ebenerz · Silberfurt bis Erzwache · Rüstung von Skadi der Kreidechronik · Bruststück](waren-e-03.md) · 100 Einträge
-- [Erzwache · Rüstung von Skadi der Kreidechronik · Schild bis Estoc · Titanarbeiten](waren-e-04.md) · 21 Einträge
+- [Ein schiefer Schatten im Federgras · Yven bis Erzhammer aus Ebenerz · Glimmforst](waren-e-02.md) · 100 Einträge
+- [Erzhammer aus Ebenerz · Harzwacht bis Erzwache · Rüstung von Sanna am Kupferseil · Bruststück](waren-e-03.md) · 100 Einträge
+- [Erzwache · Rüstung von Sanna am Kupferseil · Schild bis Estoc · Titanarbeiten](waren-e-04.md) · 23 Einträge
 
 ## F
 
 - [Falchion · Bronzearbeiten bis Feiner Wollschal](waren-f-01.md) · 100 Einträge
 - [Feines Brotmehl bis Ferras Messer · Der Schreiber im Sand](waren-f-02.md) · 100 Einträge
-- [Ferras Messer · Der Tintenfisch bis Fischerboot · Menschen · Eisspant](waren-f-03.md) · 100 Einträge
-- [Fischerboot · Messingzirkel · Starktakelung bis Flachklinge aus Feuerstein · Silberfurt](waren-f-04.md) · 100 Einträge
-- [Flachklinge aus Feuerstein · Tiefenkrone bis Fruchtaufstrich mit Haskapbeere](waren-f-05.md) · 100 Einträge
-- [Fruchtaufstrich mit Heidelbeere bis Fruchtkaltschale mit Litschi](waren-f-06.md) · 100 Einträge
-- [Fruchtkaltschale mit Longan bis Fuchsbogen · Erbstück von Sanna am Kupferseil](waren-f-07.md) · 100 Einträge
-- [Fuchsbogen · Erbstück von Skadi der Kreidechronik bis Furtversprechen · Rüstung von Fendan vom Geisterlicht · Bruststück](waren-f-08.md) · 100 Einträge
-- [Furtversprechen · Rüstung von Fendan vom Geisterlicht · Schild bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild](waren-f-09.md) · 35 Einträge
+- [Ferras Messer · Der Tintenfisch bis Fischerboot · Litanei der Tiefe · Starktakelung](waren-f-03.md) · 100 Einträge
+- [Fischerboot · Lycaner · Breitsegel bis Flachklinge aus Eisen · Silberfurt](waren-f-04.md) · 100 Einträge
+- [Flachklinge aus Eisen · Tiefenkrone bis Fruchtaufstrich mit Brombeere](waren-f-05.md) · 100 Einträge
+- [Fruchtaufstrich mit Camu Camu bis Fruchtkaltschale mit Jabuticaba](waren-f-06.md) · 100 Einträge
+- [Fruchtkaltschale mit Javaapfel bis Fuchsbogen · Erbstück von Linna vom Fenstergrat](waren-f-07.md) · 100 Einträge
+- [Fuchsbogen · Erbstück von Merris von den Tauterrassen bis Furtversprechen · Rüstung von Cendra der Glockenstube · Schild](waren-f-08.md) · 100 Einträge
+- [Furtversprechen · Rüstung von Enda die Hallenwächterin · Bruststück bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild](waren-f-09.md) · 42 Einträge
 
 ## G
 
-- [Gabelkopf aus Eisen bis Glimmgoldene Bruchbandmoos · Tiefquell](waren-g-01.md) · 100 Einträge
-- [Glimmgoldene Bruchfalzblüte · Tiefquell bis Glimmgoldene Dornbandmoos · Tiefquell](waren-g-02.md) · 100 Einträge
-- [Glimmgoldene Dornfalzblüte · Tiefquell bis Glimmgoldene Hangbandmoos · Tiefquell](waren-g-03.md) · 100 Einträge
-- [Glimmgoldene Hangfalzblüte · Tiefquell bis Glimmgoldene Lehmbandmoos · Tiefquell](waren-g-04.md) · 100 Einträge
-- [Glimmgoldene Lehmfalzblüte · Tiefquell bis Glimmgoldene Nebelbandmoos · Tiefquell](waren-g-05.md) · 100 Einträge
-- [Glimmgoldene Nebelfalzblüte · Tiefquell bis Glimmgoldene Regenbandmoos · Tiefquell](waren-g-06.md) · 100 Einträge
-- [Glimmgoldene Regenfalzblüte · Tiefquell bis Glimmgoldene Rinnenbandmoos · Tiefquell](waren-g-07.md) · 100 Einträge
-- [Glimmgoldene Rinnenfalzblüte · Tiefquell bis Glimmgoldene Saumbandmoos · Tiefquell](waren-g-08.md) · 100 Einträge
-- [Glimmgoldene Saumfalzblüte · Tiefquell bis Glimmgoldene Sichelbandmoos · Tiefquell](waren-g-09.md) · 100 Einträge
-- [Glimmgoldene Sichelfalzblüte · Tiefquell bis Glimmgoldene Taubandmoos · Tiefquell](waren-g-10.md) · 100 Einträge
-- [Glimmgoldene Taufalzblüte · Tiefquell bis Glockenwacht · Rüstung von Leskar von der Sternenbank · Bruststück](waren-g-11.md) · 100 Einträge
-- [Glockenwacht · Rüstung von Leskar von der Sternenbank · Schild bis Großes Langschiff · Pfotenpfade · Eisspant](waren-g-12.md) · 100 Einträge
-- [Großes Langschiff · Pilzmarkt · Breitsegel bis Gussbrustplatte](waren-g-13.md) · 56 Einträge
+- [Gabelkopf aus Eisen bis Glimmgoldene Bruchbandhalm · Aschensenke](waren-g-01.md) · 100 Einträge
+- [Glimmgoldene Bruchbandhalm · Gratkante bis Glimmgoldene Dornbandhalm · Aschensenke](waren-g-02.md) · 100 Einträge
+- [Glimmgoldene Dornbandhalm · Gratkante bis Glimmgoldene Hangbandhalm · Aschensenke](waren-g-03.md) · 100 Einträge
+- [Glimmgoldene Hangbandhalm · Gratkante bis Glimmgoldene Lehmbandhalm · Aschensenke](waren-g-04.md) · 100 Einträge
+- [Glimmgoldene Lehmbandhalm · Gratkante bis Glimmgoldene Nebelbandhalm · Aschensenke](waren-g-05.md) · 100 Einträge
+- [Glimmgoldene Nebelbandhalm · Gratkante bis Glimmgoldene Regenbandhalm · Aschensenke](waren-g-06.md) · 100 Einträge
+- [Glimmgoldene Regenbandhalm · Gratkante bis Glimmgoldene Rinnenbandhalm · Aschensenke](waren-g-07.md) · 100 Einträge
+- [Glimmgoldene Rinnenbandhalm · Gratkante bis Glimmgoldene Saumbandhalm · Aschensenke](waren-g-08.md) · 100 Einträge
+- [Glimmgoldene Saumbandhalm · Gratkante bis Glimmgoldene Sichelbandhalm · Aschensenke](waren-g-09.md) · 100 Einträge
+- [Glimmgoldene Sichelbandhalm · Gratkante bis Glimmgoldene Taubandhalm · Aschensenke](waren-g-10.md) · 100 Einträge
+- [Glimmgoldene Taubandhalm · Gratkante bis Glockenwacht · Rüstung von Fara von den Schilfstegen · Schild](waren-g-11.md) · 100 Einträge
+- [Glockenwacht · Rüstung von Fendan vom Geisterlicht · Bruststück bis Großes Langschiff · Leerforstkreis · Starktakelung](waren-g-12.md) · 100 Einträge
+- [Großes Langschiff · Leuchtmoosgärten · Schutzplanken bis Gussbrustplatte](waren-g-13.md) · 63 Einträge
 
 ## H
 
 - [Hadernstampfe bis Hallstab aus Schiefer · Harzwacht](waren-h-01.md) · 100 Einträge
-- [Hallstab aus Schiefer · Raukamm bis Hangwacht · Rüstung von Tavin vor dem Morgentor · Schild](waren-h-02.md) · 100 Einträge
-- [Hangwacht · Rüstung von Torun der Pegler · Bruststück bis Hyūganatsu-Wein](waren-h-03.md) · 73 Einträge
+- [Hallstab aus Schiefer · Raukamm bis Hangwacht · Rüstung von Tavin vor dem Morgentor · Bruststück](waren-h-02.md) · 100 Einträge
+- [Hangwacht · Rüstung von Tavin vor dem Morgentor · Schild bis Hyūganatsu-Wein](waren-h-03.md) · 76 Einträge
 
 ## I
 
@@ -106,18 +106,18 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 
 ## K
 
-- [Kabosu bis Kerbdolch aus Kupfer · Harzwacht](waren-k-01.md) · 100 Einträge
-- [Kerbdolch aus Kupfer · Raukamm bis Kettenrock aus Feuerstein · Glimmforst](waren-k-02.md) · 100 Einträge
-- [Kettenrock aus Feuerstein · Harzwacht bis Kochplattenpanzer](waren-k-03.md) · 100 Einträge
-- [Königliches Himmelbett bis Küstenbogen aus Dämonit · Raukamm](waren-k-04.md) · 100 Einträge
-- [Küstenbogen aus Dämonit · Silberfurt bis Küstenfrachter · Orden der Gelösten Waage · Schutzplanken](waren-k-05.md) · 100 Einträge
-- [Küstenfrachter · Pfortenlitanei · Eisspant bis Kusarigama · Titanarbeiten](waren-k-06.md) · 55 Einträge
+- [Kabosu bis Kerbdolch aus Kupfer · Glimmforst](waren-k-01.md) · 100 Einträge
+- [Kerbdolch aus Kupfer · Harzwacht bis Kettenrock aus Feuerstein · Frostgrat](waren-k-02.md) · 100 Einträge
+- [Kettenrock aus Feuerstein · Glimmforst bis Knochenplattenpanzer](waren-k-03.md) · 100 Einträge
+- [Knotenjacke bis Küstenbogen aus Bronze · Silberfurt](waren-k-04.md) · 100 Einträge
+- [Küstenbogen aus Bronze · Tiefenkrone bis Küstenfrachter · Menschen · Eisspant](waren-k-05.md) · 100 Einträge
+- [Küstenfrachter · Moosnacht · Schutzplanken bis Kusarigama · Titanarbeiten](waren-k-06.md) · 59 Einträge
 
 ## L
 
 - [Labrys · Bronzearbeiten bis Lamellenpanzer aus Schiefer · Tiefenkrone](waren-l-01.md) · 100 Einträge
 - [Lamellenpanzer aus Schiefer · Windkessel bis Langschild aus Quarz · Quarzsteg](waren-l-02.md) · 100 Einträge
-- [Langschild aus Quarz · Raukamm bis Luzerner Hammer · Titanarbeiten](waren-l-03.md) · 89 Einträge
+- [Langschild aus Quarz · Raukamm bis Luzerner Hammer · Titanarbeiten](waren-l-03.md) · 91 Einträge
 
 ## M
 
@@ -137,7 +137,7 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 
 ## N
 
-- [Nachtbogen bis Nutka Himbeere-Wein](waren-n-01.md) · 93 Einträge
+- [Nachtbogen bis Nutka Himbeere-Wein](waren-n-01.md) · 94 Einträge
 
 ## O
 
@@ -147,7 +147,7 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 
 - [Paktkohle bis Panzertunika aus Schiefer · Silberfurt](waren-p-01.md) · 100 Einträge
 - [Panzertunika aus Schiefer · Tiefenkrone bis Pernach · Stahlarbeiten](waren-p-02.md) · 100 Einträge
-- [Pernach · Titanarbeiten bis Purpurgranadilla-Wein](waren-p-03.md) · 71 Einträge
+- [Pernach · Titanarbeiten bis Purpurgranadilla-Wein](waren-p-03.md) · 72 Einträge
 
 ## Q
 
@@ -156,10 +156,10 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 ## R
 
 - [Rabenschnabel · Bronzearbeiten bis Reisekappe aus Mithril · Harzwacht](waren-r-01.md) · 100 Einträge
-- [Reisekappe aus Mithril · Quarzsteg bis Ritterschwert · Eisenarbeiten](waren-r-02.md) · 100 Einträge
-- [Ritterschwert · Kupferarbeiten bis Rundschild aus Ebenerz · Silberfurt](waren-r-03.md) · 100 Einträge
-- [Rundschild aus Ebenerz · Tiefenkrone bis Rundstab aus Kupfer · Raukamm](waren-r-04.md) · 100 Einträge
-- [Rundstab aus Kupfer · Silberfurt bis Rutilerz](waren-r-05.md) · 57 Einträge
+- [Reisekappe aus Mithril · Quarzsteg bis Ritterschwert · Bronzearbeiten](waren-r-02.md) · 100 Einträge
+- [Ritterschwert · Eisenarbeiten bis Rundschild aus Ebenerz · Schattentau](waren-r-03.md) · 100 Einträge
+- [Rundschild aus Ebenerz · Silberfurt bis Rundstab aus Kupfer · Harzwacht](waren-r-04.md) · 100 Einträge
+- [Rundstab aus Kupfer · Raukamm bis Rutilerz](waren-r-05.md) · 58 Einträge
 
 ## S
 
@@ -173,36 +173,36 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 - [Salzweiße Rinnenringfarn · Auensaum bis Salzweiße Saumringblüte · Windrain](waren-s-08.md) · 100 Einträge
 - [Salzweiße Saumringfarn · Auensaum bis Salzweiße Sichelringblüte · Windrain](waren-s-09.md) · 100 Einträge
 - [Salzweiße Sichelringfarn · Auensaum bis Salzweiße Tauringblüte · Windrain](waren-s-10.md) · 100 Einträge
-- [Salzweiße Tauringfarn · Auensaum bis Schiefergrüne Bruchaderblüte · Wiesenrain](waren-s-11.md) · 100 Einträge
-- [Schiefergrüne Bruchaderfarn · Harzwald bis Schiefergrüne Dornaderblüte · Wiesenrain](waren-s-12.md) · 100 Einträge
-- [Schiefergrüne Dornaderfarn · Harzwald bis Schiefergrüne Hangaderblüte · Wiesenrain](waren-s-13.md) · 100 Einträge
-- [Schiefergrüne Hangaderfarn · Harzwald bis Schiefergrüne Lehmaderblüte · Wiesenrain](waren-s-14.md) · 100 Einträge
-- [Schiefergrüne Lehmaderfarn · Harzwald bis Schiefergrüne Nebeladerblüte · Wiesenrain](waren-s-15.md) · 100 Einträge
-- [Schiefergrüne Nebeladerfarn · Harzwald bis Schiefergrüne Regenaderblüte · Wiesenrain](waren-s-16.md) · 100 Einträge
-- [Schiefergrüne Regenaderfarn · Harzwald bis Schiefergrüne Rinnenaderblüte · Wiesenrain](waren-s-17.md) · 100 Einträge
-- [Schiefergrüne Rinnenaderfarn · Harzwald bis Schiefergrüne Saumaderblüte · Wiesenrain](waren-s-18.md) · 100 Einträge
-- [Schiefergrüne Saumaderfarn · Harzwald bis Schiefergrüne Sicheladerblüte · Wiesenrain](waren-s-19.md) · 100 Einträge
-- [Schiefergrüne Sicheladerfarn · Harzwald bis Schiefergrüne Tauaderblüte · Wiesenrain](waren-s-20.md) · 100 Einträge
-- [Schiefergrüne Tauaderfarn · Harzwald bis Schiffsnieten](waren-s-21.md) · 100 Einträge
-- [Schildbeschlag aus Bronze bis Schleifsäbel aus Mithril · Silberfurt](waren-s-22.md) · 100 Einträge
-- [Schleifsäbel aus Mithril · Tiefenkrone bis Schriftrolle · Leisetrittsegen](waren-s-23.md) · 100 Einträge
-- [Schriftrolle · Licht der Zinnen bis Schultermantel aus Feuerstein · Windkessel](waren-s-24.md) · 100 Einträge
-- [Schultermantel aus Kupfer · Aschensund bis Schuppenwams aus Feuerstein · Schattentau](waren-s-25.md) · 100 Einträge
-- [Schuppenwams aus Feuerstein · Silberfurt bis Shamshir · Titanarbeiten](waren-s-26.md) · 100 Einträge
-- [Shillelagh · Bronzearbeiten bis Snekkja · Deltachor · Eisspant](waren-s-27.md) · 100 Einträge
-- [Snekkja · Dryaden · Breitsegel bis Stangenblatt aus Ebenerz](waren-s-28.md) · 100 Einträge
-- [Stangenblatt aus Eisen bis Sternschleuder aus Mithril · Silberfurt](waren-s-29.md) · 100 Einträge
-- [Sternschleuder aus Mithril · Tiefenkrone bis Storch](waren-s-30.md) · 100 Einträge
-- [Streckbank bis Surinamkirsche-Wein](waren-s-31.md) · 33 Einträge
+- [Salzweiße Tauringfarn · Auensaum bis Schieferfarbener Umhang](waren-s-11.md) · 100 Einträge
+- [Schiefergrüne Bruchaderalge · Auensaum bis Schiefergrüne Bruchtropfmoos · Wiesenrain](waren-s-12.md) · 100 Einträge
+- [Schiefergrüne Dornaderalge · Auensaum bis Schiefergrüne Dorntropfmoos · Wiesenrain](waren-s-13.md) · 100 Einträge
+- [Schiefergrüne Hangaderalge · Auensaum bis Schiefergrüne Hangtropfmoos · Wiesenrain](waren-s-14.md) · 100 Einträge
+- [Schiefergrüne Lehmaderalge · Auensaum bis Schiefergrüne Lehmtropfmoos · Wiesenrain](waren-s-15.md) · 100 Einträge
+- [Schiefergrüne Nebeladeralge · Auensaum bis Schiefergrüne Nebeltropfmoos · Wiesenrain](waren-s-16.md) · 100 Einträge
+- [Schiefergrüne Regenaderalge · Auensaum bis Schiefergrüne Regentropfmoos · Wiesenrain](waren-s-17.md) · 100 Einträge
+- [Schiefergrüne Rinnenaderalge · Auensaum bis Schiefergrüne Rinnentropfmoos · Wiesenrain](waren-s-18.md) · 100 Einträge
+- [Schiefergrüne Saumaderalge · Auensaum bis Schiefergrüne Saumtropfmoos · Wiesenrain](waren-s-19.md) · 100 Einträge
+- [Schiefergrüne Sicheladeralge · Auensaum bis Schiefergrüne Sicheltropfmoos · Wiesenrain](waren-s-20.md) · 100 Einträge
+- [Schiefergrüne Tauaderalge · Auensaum bis Schiefergrüne Tautropfmoos · Wiesenrain](waren-s-21.md) · 100 Einträge
+- [Schieferharnisch bis Schleifsäbel aus Mithril · Glimmforst](waren-s-22.md) · 100 Einträge
+- [Schleifsäbel aus Mithril · Harzwacht bis Schriftrolle · Kiemensegen](waren-s-23.md) · 100 Einträge
+- [Schriftrolle · Knotensegen bis Schultermantel aus Feuerstein · Glimmforst](waren-s-24.md) · 100 Einträge
+- [Schultermantel aus Feuerstein · Harzwacht bis Schuppenwams aus Eisen · Windkessel](waren-s-25.md) · 100 Einträge
+- [Schuppenwams aus Feuerstein · Aschensund bis Sense](waren-s-26.md) · 100 Einträge
+- [Sesam bis Slivovitz](waren-s-27.md) · 100 Einträge
+- [Snekkja · Abgewandte Wurzel · Schutzplanken bis Stahlhelm mit Nasenschutz](waren-s-28.md) · 100 Einträge
+- [Stahlkettenhemd bis Sternschleuder aus Eisen · Silberfurt](waren-s-29.md) · 100 Einträge
+- [Sternschleuder aus Eisen · Tiefenkrone bis Stollenwacht · Rüstung von Sanna am Kupferseil · Schild](waren-s-30.md) · 100 Einträge
+- [Stollenwacht · Rüstung von Skadi der Kreidechronik · Bruststück bis Surinamkirsche-Wein](waren-s-31.md) · 48 Einträge
 
 ## T
 
-- [Tabar · Bronzearbeiten bis Tartsche aus Mithril · Raukamm](waren-t-01.md) · 100 Einträge
-- [Tartsche aus Mithril · Schattentau bis Taupendel · Erbstück von Pelka der Farnschreiberin](waren-t-02.md) · 100 Einträge
-- [Taupendel · Erbstück von Rulgar aus dem Schattenzug bis Tiefenbeil aus Mithril · Raukamm](waren-t-03.md) · 100 Einträge
-- [Tiefenbeil aus Mithril · Silberfurt bis Torgleve aus Mithril · Silberfurt](waren-t-04.md) · 100 Einträge
-- [Torgleve aus Mithril · Tiefenkrone bis Trauerweide · Setzling](waren-t-05.md) · 100 Einträge
-- [Treberbrot bis Turmlamellen](waren-t-06.md) · 9 Einträge
+- [Tabar · Bronzearbeiten bis Tartsche aus Mithril · Harzwacht](waren-t-01.md) · 100 Einträge
+- [Tartsche aus Mithril · Quarzsteg bis Taupendel · Erbstück von Norvek der Salzsucher](waren-t-02.md) · 100 Einträge
+- [Taupendel · Erbstück von Orev der Kartenweber bis Tiefenbeil aus Mithril · Glimmforst](waren-t-03.md) · 100 Einträge
+- [Tiefenbeil aus Mithril · Harzwacht bis Torgleve aus Mithril · Harzwacht](waren-t-04.md) · 100 Einträge
+- [Torgleve aus Mithril · Raukamm bis Traubentrester](waren-t-05.md) · 100 Einträge
+- [Traubenwein bis Turmlamellen](waren-t-06.md) · 11 Einträge
 
 ## U
 
@@ -210,15 +210,15 @@ Bier und Met benötigen die gesiegelte Urkunde der jeweiligen Brauerei. Bei ande
 
 ## V
 
-- [Vauns letzte Münze · Das Buch der Schulden bis Voulge · Titanarbeiten](waren-v-01.md) · 25 Einträge
+- [Vauns letzte Münze · Das Buch der Schulden bis Voulge · Titanarbeiten](waren-v-01.md) · 27 Einträge
 
 ## W
 
-- [Wachmantel bis Weidenkorb](waren-w-01.md) · 100 Einträge
-- [Weidenlanze bis Windschwert aus Eisen · Tiefenkrone](waren-w-02.md) · 100 Einträge
-- [Windschwert aus Feuerstein · Glimmforst bis Winterwacht · Rüstung von Tovik am Roten Stein · Bruststück](waren-w-03.md) · 100 Einträge
-- [Winterwacht · Rüstung von Tovik am Roten Stein · Schild bis Wurfaxt · Kupferarbeiten](waren-w-04.md) · 100 Einträge
-- [Wurfaxt · Silberarbeiten bis Wurzelumhang](waren-w-05.md) · 19 Einträge
+- [Wachmantel bis Wasserzitrone-Wein](waren-w-01.md) · 100 Einträge
+- [Webstuhl bis Windschwert aus Eisen · Harzwacht](waren-w-02.md) · 100 Einträge
+- [Windschwert aus Eisen · Raukamm bis Winterwacht · Rüstung von Tavin vor dem Morgentor · Schild](waren-w-03.md) · 100 Einträge
+- [Winterwacht · Rüstung von Torun der Pegler · Bruststück bis Wollstoff](waren-w-04.md) · 100 Einträge
+- [Wüstenschleier bis Wurzelumhang](waren-w-05.md) · 23 Einträge
 
 ## X
 

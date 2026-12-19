@@ -1,10 +1,19 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Snekkja · Dryaden · Breitsegel bis Stangenblatt aus Ebenerz
+# Snekkja · Abgewandte Wurzel · Schutzplanken bis Stahlhelm mit Nasenschutz
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Snekkja · Abgewandte Wurzel · Schutzplanken | ship-faction-abgewandte-wurzel-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Abgewandte Wurzel · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-abgewandte-wurzel-snekkja |
+| Snekkja · Bleigewichte · Eisspant | ship-faction-bleigewichte-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Bleigewichte · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-bleigewichte-snekkja |
+| Snekkja · Blindsteinsaat · Breitsegel | ship-faction-blindsteinsaat-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Blindsteinsaat · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-blindsteinsaat-snekkja |
+| Snekkja · Bluthof · Starktakelung | ship-faction-bluthof-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Bluthof · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-bluthof-snekkja |
+| Snekkja · Blutorks · Eisspant | ship-race-blutork-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Blutorks · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-blutork-snekkja |
+| Snekkja · Brückenglocken · Starktakelung | ship-faction-brueckenglocken-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Brückenglocken · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-brueckenglocken-snekkja |
+| Snekkja · Brunnenpfand · Schutzplanken | ship-faction-brunnenpfand-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Brunnenpfand · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-brunnenpfand-snekkja |
+| Snekkja · Deckenwacht · Starktakelung | ship-faction-deckenwacht-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Deckenwacht · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-deckenwacht-snekkja |
+| Snekkja · Deltachor · Eisspant | ship-faction-deltachor-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Deltachor · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-deltachor-snekkja |
 | Snekkja · Dryaden · Breitsegel | ship-race-dryade-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Dryaden · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-race-dryade-snekkja |
 | Snekkja · Echopfänder · Eisspant | ship-faction-echopfaender-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Echopfänder · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-echopfaender-snekkja |
 | Snekkja · Erste Haut · Starktakelung | ship-faction-erste-haut-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Erste Haut · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-erste-haut-snekkja |
@@ -16,6 +25,7 @@
 | Snekkja · Glutpakt · Eisspant | ship-faction-glutpakt-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Glutpakt · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-glutpakt-snekkja |
 | Snekkja · Hainwacht · Starktakelung | ship-faction-hainwacht-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Hainwacht · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-hainwacht-snekkja |
 | Snekkja · Halbe Wand · Breitsegel | ship-faction-halbe-wand-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Halbe Wand · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-halbe-wand-snekkja |
+| Snekkja · Halblinge · Breitsegel | ship-race-halbling-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Halblinge · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-race-halbling-snekkja |
 | Snekkja · Heckenpfad · Eisspant | ship-faction-heckenpfad-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Heckenpfad · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-heckenpfad-snekkja |
 | Snekkja · Heldengilde · Schutzplanken | ship-faction-heldengilde-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Heldengilde · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-heldengilde-snekkja |
 | Snekkja · Herdweihe · Schutzplanken | ship-faction-herdweihe-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Herdweihe · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-herdweihe-snekkja |
@@ -45,6 +55,7 @@
 | Snekkja · Trolle · Schutzplanken | ship-race-troll-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Trolle · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-race-troll-snekkja |
 | Snekkja · Uferband · Eisspant | ship-faction-uferband-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Uferband · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-uferband-snekkja |
 | Snekkja · Uferweidenbund · Eisspant | ship-faction-uferweidenbund-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Uferweidenbund · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-uferweidenbund-snekkja |
+| Snekkja · Wolfsmeisterei · Breitsegel | ship-faction-wolfsmeisterei-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Wolfsmeisterei · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-wolfsmeisterei-snekkja |
 | Snekkja · Wurzeldurst · Breitsegel | ship-faction-wurzeldurst-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Wurzeldurst · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-wurzeldurst-snekkja |
 | Snekkja · Wurzelschwund · Breitsegel | ship-faction-wurzelschwund-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Wurzelschwund · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-wurzelschwund-snekkja |
 | Snekkja · Zehntaktbörse · Starktakelung | ship-faction-zehntaktboerse-snekkja | 22 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 5 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Zehntaktbörse · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-zehntaktboerse-snekkja |
@@ -60,6 +71,7 @@
 | Spatha · Silberarbeiten | zeug-silber-spatha | 2 × Silberbarren, 1 × Leder → 1 × Spatha · Silberarbeiten | Schmiede | ausruesten zeug-silber-spatha |
 | Spatha · Stahlarbeiten | zeug-stahl-spatha | 2 × Stahl, 1 × Leder → 1 × Spatha · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-spatha |
 | Spatha · Titanarbeiten | zeug-titan-spatha | 2 × Titanbarren, 1 × Leder → 1 × Spatha · Titanarbeiten | Schmiede | ausruesten zeug-titan-spatha |
+| Spatz (gezähmt) im Käfig | spatz-gezaehmt | Vogelhandel · Vogelfänger und Vogelhändler anwerben · vogelhandel lager | – | Nur Vogelhändler · vogelhandel schacht oder vogelhandel markt |
 | Speer · Bronzearbeiten | zeug-bronze-speer | 2 × Bronze, 1 × Holzstab → 1 × Speer · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-speer |
 | Speer · Eisenarbeiten | zeug-eisen-speer | 2 × Eisenbarren, 1 × Holzstab → 1 × Speer · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-speer |
 | Speer · Kupferarbeiten | zeug-kupfer-speer | 2 × Kupfer, 1 × Holzstab → 1 × Speer · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-speer |
@@ -82,6 +94,7 @@
 | Spieß · Stahlarbeiten | zeug-stahl-spiess | 2 × Stahl, 1 × Holzstab → 1 × Spieß · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-spiess |
 | Spieß · Titanarbeiten | zeug-titan-spiess | 2 × Titanbarren, 1 × Holzstab → 1 × Spieß · Titanarbeiten | Schmiede | ausruesten zeug-titan-spiess |
 | Spinnwirtel | spinnwirtel | 1 × Geschlämmter Töpferton, 1 × Feuerholz → 2 × Spinnwirtel | Textil und Leder · Weberei | Handspindel |
+| Spitzhacke | spitzhacke | 1 × Gehärteter Hackenkopf, 1 × Werkzeugstiel, 1 × Holzkeil → 1 × Spitzhacke | Tischlerei · Schreinerei · Werkzeug bleibt · Schmiedehammer | abbau stone, iron, copper oder obsidian · +1 im Gepäck · auch im Tiefbau |
 | Sporenharpune | hoglin-sporenharpune | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Sporenharpune | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei hoglin | ausruesten hoglin-sporenharpune |
 | Sporenklinge | goblin-sporenklinge | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Sporenklinge | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei goblin | ausruesten goblin-sporenklinge |
 | Sporensiegel | goblin-sporensiegel | Auftrag · Pfand für Goblins | – | ausruesten goblin-sporensiegel |
@@ -90,18 +103,5 @@
 | Stachelbeere | stachelbeere | ernte stachelbeere · Bauernhof | – | verbrauchen stachelbeere · Fruchtaufstrich mit Stachelbeere, Stachelbeerwein |
 | Stachelbeerwein | wein-stachelbeere | 4 × Stachelbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Stachelbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-stachelbeere |
 | Stadzollsäbel | freistadt-stadzollsaebel | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Stadzollsäbel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei freistadt | ausruesten freistadt-stadzollsaebel |
-| Stahl | steel-ingot | 1 × Eisenbarren, 1 × Holzkohle → 1 × Stahl · auch Markt · kaufe steel-ingot | Schmiede · Verhüttungsplatz | verkaufe steel-ingot · Reisekappe aus Stahl · Aschensund, Reisekappe aus Stahl · Frostgrat, Reisekappe aus Stahl · Glimmforst · +202 weitere · verwendung steel-ingot |
-| Stahlkettenhemd | steel-hauberk | 2 × Ringgeflecht aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Stahlkettenhemd | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten steel-hauberk |
-| Stahlnadel | naehnadel | 1 × Stahl → 4 × Stahlnadel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Ballonhülle, Reiseschuhe, Gefütterter Wollmantel |
-| Stahlplattenrüstung | steel-plate | 2 × Panzerplatte aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Stahlplattenrüstung | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten steel-plate |
-| Stallmist | stable-manure | acker · Anbau, Verarbeitung oder Stall | – | acker duenger |
-| Standschürze | pilzmarkt-standschuerze | Auftrag · Stimmen aus Pilzmarkt | – | ausruesten pilzmarkt-standschuerze |
-| Stangenbeil · Bronzearbeiten | zeug-bronze-stangenbeil | 2 × Bronze, 1 × Holzstab → 1 × Stangenbeil · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-stangenbeil |
-| Stangenbeil · Eisenarbeiten | zeug-eisen-stangenbeil | 2 × Eisenbarren, 1 × Holzstab → 1 × Stangenbeil · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-stangenbeil |
-| Stangenbeil · Kupferarbeiten | zeug-kupfer-stangenbeil | 2 × Kupfer, 1 × Holzstab → 1 × Stangenbeil · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-stangenbeil |
-| Stangenbeil · Silberarbeiten | zeug-silber-stangenbeil | 2 × Silberbarren, 1 × Holzstab → 1 × Stangenbeil · Silberarbeiten | Schmiede | ausruesten zeug-silber-stangenbeil |
-| Stangenbeil · Stahlarbeiten | zeug-stahl-stangenbeil | 2 × Stahl, 1 × Holzstab → 1 × Stangenbeil · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-stangenbeil |
-| Stangenbeil · Titanarbeiten | zeug-titan-stangenbeil | 2 × Titanbarren, 1 × Holzstab → 1 × Stangenbeil · Titanarbeiten | Schmiede | ausruesten zeug-titan-stangenbeil |
-| Stangenblatt aus Bronze | bronze-stangenblatt | 2 × Bronze → 1 × Stangenblatt aus Bronze | Schmiede | Torgleve aus Bronze · Glimmforst, Torgleve aus Bronze · Harzwacht, Torgleve aus Bronze · Raukamm · +7 weitere · verwendung bronze-stangenblatt |
-| Stangenblatt aus Dämonit | daemonit-stangenblatt | 2 × Dämonitbarren → 1 × Stangenblatt aus Dämonit | Schmiede | Dämonitgleve, Torgleve aus Dämonit · Glimmforst, Torgleve aus Dämonit · Harzwacht · +8 weitere · verwendung daemonit-stangenblatt |
-| Stangenblatt aus Ebenerz | ebenerz-stangenblatt | 2 × Ebenerz → 1 × Stangenblatt aus Ebenerz | Schmiede | Torgleve aus Ebenerz · Glimmforst, Torgleve aus Ebenerz · Harzwacht, Torgleve aus Ebenerz · Raukamm · +7 weitere · verwendung ebenerz-stangenblatt |
+| Stahl | steel-ingot | 1 × Eisenbarren, 1 × Holzkohle → 1 × Stahl · auch Markt · kaufe steel-ingot | Schmiede · Verhüttungsplatz | verkaufe steel-ingot · Reisekappe aus Stahl · Aschensund, Reisekappe aus Stahl · Frostgrat, Reisekappe aus Stahl · Glimmforst · +208 weitere · verwendung steel-ingot |
+| Stahlhelm mit Nasenschutz | wachhelm | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Stahlhelm mit Nasenschutz | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |

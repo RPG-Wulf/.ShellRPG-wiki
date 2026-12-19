@@ -1,7 +1,7 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Tabar · Bronzearbeiten bis Tartsche aus Mithril · Raukamm
+# Tabar · Bronzearbeiten bis Tartsche aus Mithril · Harzwacht
 
-[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Rituale und Befehle](aktionen.md)
+[Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,9 @@
 | Tamarinde-Wein | wein-tamarinde | 4 × Tamarinde, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Tamarinde-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-tamarinde |
 | Tangerine | tangerine | ernte tangerine · Bauernhof | – | verbrauchen tangerine · Marmelade mit Tangerine, Tangerine-Wein |
 | Tangerine-Wein | wein-tangerine | 4 × Tangerine, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Tangerine-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-tangerine |
+| Tanghemd | tanghemd | 2 × Gluttang, 1 × Leinengarn → 1 × Tanghemd | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
 | Tangkoje | kelp-bunk | 3 × Brett, 4 × Fasern, 2 × Felsbrocken → 1 × Tangkoje · auch Markt · kaufe kelp-bunk | Tischlerei | gebiet moeblieren kelp-bunk |
+| Tangrock | tangrock | 2 × Gluttang, 1 × Leinengarn → 1 × Tangrock | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
 | Tangtinte | kelp-ink | 2 × Kräuter, 1 × Salz, 1 × Schreibgummi, 1 × Brunnenwasser → 1 × Tangtinte · auch Markt · kaufe kelp-ink | Alchemie · Tintenwerkstatt · Werkzeug bleibt · Mörser und Stößel · Schreiber · fischwesen | verkaufe kelp-ink |
 | Tanne · Setzling | tanne-setzling | Markt · kaufe tanne-setzling | – | verkaufe tanne-setzling |
 | Tanto · Bronzearbeiten | zeug-bronze-tanto | 1 × Bronze, 1 × Leder → 1 × Tanto · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-tanto |
@@ -103,5 +105,3 @@
 | Tartsche aus Mithril · Frostgrat | armor-tartsche-mithril-frostgrat | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Frostgrat | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-frostgrat |
 | Tartsche aus Mithril · Glimmforst | armor-tartsche-mithril-glimmforst | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Glimmforst | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-glimmforst |
 | Tartsche aus Mithril · Harzwacht | armor-tartsche-mithril-harzwacht | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Harzwacht | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-harzwacht |
-| Tartsche aus Mithril · Quarzsteg | armor-tartsche-mithril-quarzsteg | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Quarzsteg | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-quarzsteg |
-| Tartsche aus Mithril · Raukamm | armor-tartsche-mithril-raukamm | 1 × Schildbeschlag aus Mithril, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Mithril · Raukamm | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-tartsche-mithril-raukamm |

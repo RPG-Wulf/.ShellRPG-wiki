@@ -1,8 +1,10 @@
 # Terminal-Guide
 
+[Entwicklungsstand v0.34.0](../systems/pangae-spielanleitung.md#die-kurzen-wege-im-terminal) · `m` öffnet die Auswahl. Nutze `i` fürs Gepäck, `t` für die Stadt und `j` fürs Handwerk. `0` kehrt aus einer Auswahlliste zurück.
+
 [Waren und Rezepte](../systems/rezepte/README.md) · [Betriebe und Bedarf](../systems/rezepte/betriebe.md) · [Rituale und Befehle](../systems/rezepte/aktionen.md)
 
-## Pangae · v0.33.0 im Entwicklungsstand
+## Pangae · v0.34.0 im Entwicklungsstand
 
 `flugplatz` und `ballon` zeigen die Startorte. Für einen Segelflug probiere `gehe zu Eschenkrone` und nach der Ankunft `fliegen Reifgrat`. An einer Mole führt `insel reise 5` mit eigenem Schiff auf die fünfte Insel, `insel zurück` bringt dich heim. [Luftwege und Seeatlas](../systems/pangae-spielanleitung.md#luftwege-und-inseln)
 

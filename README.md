@@ -1,10 +1,12 @@
-# ShellRPG-wiki · v0.11.0
+# ShellRPG-wiki · v0.12.0
 
-[Waren und Rezepte](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md)
+[Waren und Rezepte](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md) · [Bünde und Dienste](systems/rezepte/buende.md)
+
+Regen bringt Gras in die Wüste. Aus der Wiese kann Wald werden. `land bilanz` zeigt für jeden Wechsel die Gegenfläche. Prüfe vor dem Aufbruch `zustand` und `geruechte`. Im Terminal öffnet `m` das Menü.
 
 Deutsch · [English](README.en.md) · [Inhaltsverzeichnis](index.md)
 
-## Pangae · Spielanleitung für v0.33.0
+## Pangae · Spielanleitung für v0.34.0
 
 **Entwicklungsstand.** Die Versionsnummer des Wikis ist unabhängig von der Spielversion. Prüfe beim Einstieg, welchen Stand deine Spielwelt anbietet.
 
