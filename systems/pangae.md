@@ -8,7 +8,9 @@ Regen bringt Gras in die Wüste. Aus der Wiese kann Wald werden. `land bilanz` z
 
 ## Einstieg in die Welt
 
-Die [Spielanleitung für Pangae v0.35.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+Die [Spielanleitung für Pangae v0.36.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+
+[Bücher und Handschriften](rezepte/buecher.md) · 28 Sprachen, umschaltbare Ausgaben und Wortpaare. Jedes menschliche Gesicht hat acht Ansichten, darunter Wellen und Locken.
 
 Mit `sprache schlangenwesen` hörst du den Namen der Sssrathi in der eigenen Sprache. `reiche` zeigt die Karte deines Volkes. In `ort Khervad` und `ort Vardûr` findest du zwei getrennte Reiseziele. `sage vardur` erzählt, warum die Krone im Exil blieb.
 

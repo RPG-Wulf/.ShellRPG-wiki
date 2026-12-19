@@ -1,12 +1,12 @@
-# Pangae spielen · v0.35.0
+# Pangae spielen · v0.36.0
 
-**Entwicklungsstand.** Diese Anleitung beschreibt v0.35.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
+**Entwicklungsstand.** Diese Anleitung beschreibt v0.36.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
 
 [Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Gerüchte](#gerüchte-häuser-und-aufträge) · [Schutz](#körper-und-schutz) · [Terminal](#die-kurzen-wege-im-terminal) · [Landschaft](#gaias-gleichgewicht) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Siedlungslager](#wenn-das-gepäck-voll-ist) · [Schafzucht](#werkzeuge-und-tierzucht) · [Identitäten](#häute-und-identitäten) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
 
 ## Deine Figur
 
-Wähle Volk, Herkunft und Gesicht. Probiere danach die für dieses Gesicht gezeichneten Frisuren. Alle 120 menschlichen Gesichter sind 20 bis 30 Jahre alt. Jedes besitzt sechs vollständige Ansichten. Orks, Blutorks und Katzenwesen haben ebenfalls je einen eigenen Irokesen. Ältere Menschen triffst du im Handel. Mit `herkunft` liest du die Geschichte deiner Heimat nach. Andere Gesichter haben eigene Varianten oder ihre natürliche Kontur. Eine Glatze steht nicht zur Wahl. Bei färbbarem Haar gibt es Schwarz, Dunkelbraun, Blond, Kupferrot und Grau. Bart und Haupthaar bekommen denselben Farbton. Später geht zum Beispiel `haarfarbe copper`. Fell, Hörner und Schuppen behalten ihre Form.
+Wähle Volk, Herkunft und Gesicht. Probiere danach die für dieses Gesicht gezeichneten Frisuren. Alle 120 menschlichen Gesichter sind 20 bis 30 Jahre alt. Jedes besitzt acht vollständige Ansichten. **Wellig** und **Lockig** sind wie Zopf, Kamm, kurzer, langer und gebundener Schnitt jeweils eigene Porträts desselben Gesichts. Mit `frisur wellig` und `frisur lockig` wechselst du später im Spiel. Orks, Blutorks und Katzenwesen haben ebenfalls je einen eigenen Irokesen. Ältere Menschen triffst du im Handel. Mit `herkunft` liest du die Geschichte deiner Heimat nach. Andere Gesichter haben eigene Varianten oder ihre natürliche Kontur. Eine Glatze steht nicht zur Wahl. Bei färbbarem Haar gibt es Schwarz, Dunkelbraun, Blond, Kupferrot und Grau. Bart und Haupthaar bekommen denselben Farbton. Später geht zum Beispiel `haarfarbe copper`. Fell, Hörner und Schuppen behalten ihre Form.
 
 Wähle Kampfklasse, Startberuf und bei Bedarf einen Bund. 25 Völker stehen zur Wahl. Antiker und Hautwechsler bleiben Figuren der Spielwelt. `fraktionen alle` listet die Bünde auf. Mit `fraktionen wolfsmeisterei` liest du die Geschichte eines Bundes. `fraktion dienst` kostet je nach Auftrag zwei Nahrung, Holz oder Stein. Frühestens 144 Welttakte später kannst du wieder dienen. Dein Ruf beim Bund steigt, ein benannter Gegenbund reagiert ablehnend. Ein Saatdienst verbessert den Boden um sechs Punkte, ein Kahlschlag schwächt ihn ebenso stark. Im Umland wird darüber gesprochen.
 
@@ -43,6 +43,32 @@ Eine Händlerin zeigt dir auf der Karte Kerven. Ihr Großvater nennt die Stadt *
 - `sprache schlangenwesen`, `alphabet zwerg` und `lexikon elf` zeigen Satzbau, Schriftzeichen und Wörter. `schrift zwerg Khervad` schreibt einen Namen. Die Umschrift steht darüber. Die Handschriften werden im Terminal mit Punktzeichen dargestellt.
 - `sprich zwerg heute ich suche Wasser` bildet einen Satz. Probiere auch `sprich elf wir bringen nicht Brot`. Ein Verb und ein Hauptwort genügen. `wir`, `heute`, `nicht` und `mehrere` ändern Person, Satzfolge, Verneinung oder Zahl. Das Wörterbuch ist auf diese Reisesätze beschränkt.
 - Die **Sssrathi** haben sich selbst so genannt. Das Zischen setzt jedes Wort ein, auch einen fremden Reichsnamen. Für `Sss` gibt es ein eigenes Zeichen. `stimme Sssrathi Ich suche Wasser` gibt die Gemeinsprache als „Sssich Sssuche Ssswasser“ wieder. Die Antwortoptionen bleiben in der gewohnten Schreibweise.
+
+## Bücher in den Sprachen der Völker
+
+Edda wird nach einer Glocke gefragt, die jemand in ein Tuch gewickelt hat. Auf der Tafel ihrer Familie in Khervad steht **throk**. Im deutschen Text liest du **Glocke**. Schlägst du ein anderes Buch der Urvân auf, findest du dasselbe Wort wieder. Probiere `lexikon zwerg Glocke` und `buch b0000 1`.
+
+Die 6.500 Bände sind nach der Sprache der überlieferten Aussage oder Erzählung geordnet. Das gilt auch für die 1.500 Bände, die du im Gepäck tragen kannst. Die 28 Überlieferungen schließen die Antiker, die Hautwechsler und Fünfklang ein. Ein fremdes Buch kannst du sofort lesen.
+
+Im **Kompendium** unter **Bücher** wählst du die Ursprungssprache. Suche nach Titel, Umschrift, Person oder Kennung. Im offenen Buch liegen Schrift und Deutsch nebeneinander. Wähle ein Wort, um seine Bedeutung an dieser Stelle zu sehen. Klappe den Herkunftsvermerk auf, um zu erfahren, wer das Blatt aufbewahrt hat. Unter **Ausgabe** liest du dieselbe Seite in einer anderen Sprache. Die Kennung bleibt gleich.
+
+Im Terminal öffnet `y` die **Chroniken**. Wähle **Bibliothek** und dann die gewünschte Sprache. Die kurzen Eingaben funktionieren auch im Browser.
+
+| Eingabe | Wirkung |
+| --- | --- |
+| `buecher meine` | Texte aus der eigenen Sprachgemeinschaft |
+| `buecher Sssrathi` | Die 90 Überlieferungen der Sssrathi, zehn Treffer in der Kurzansicht |
+| `buch b5004 1` | Die erste Seite aus Nives’ Bericht mit deutscher Lesefassung |
+| `buch b5004 1 schrift` | Die Schrift Sssira Sssali mit dem eigenen Zeichen für den Anlaut Sss |
+| `buch b5004 2 woerter` | Wortpaare der zweiten Seite |
+| `buch b5004 2 meine` | Übertragung in die Sprache deiner Figur |
+| `buch b5004 2 elf` | Übertragung ins Aelir |
+| `buch b5004 1 quelle` | Eintrag über die Haut der Zeugin in Sssarath |
+| `buch b0469 4 deutsch` | Lesbare Ritualseite mit unveränderter lateinischer Formel |
+
+Die literarischen Fassungen benutzen einen festen Wortschatz für die vorhandenen Geschichten. Die deutsche Fassung gibt die Bedeutung des gesamten Satzes wieder. Die einzelnen Wortpaare helfen beim Entziffern. Herkunft, Suche und Wortliste geben kein Ritual frei. Das Öffnen der Ritualseite mit deiner Figur lehrt den Ruf einmal. Du kannst dieselbe Seite danach beliebig oft umschalten. Eine Abschrift im Skriptorium behält ihre Ursprungssprache.
+
+Mit `buch kopieren b5004` bindest du im Skriptorium eine Abschrift aus Papier oder Pergament, Tinte und Einband. Schreibfeder und Tintenfass bleiben bei dir. Stelle im Schuppen ein Bücherregal auf. Mit `regal einlagern b5004` wandert der Band aus dem Gepäck ins Regal. `regal liste` nennt Titel und Sprache, `regal entnehmen b5004` holt das Buch zurück. Hänge für ein weiteres Regal seine Nummer an. Pro Regal passen 160 Bücher hinein. Ist im Gepäck kein Platz, bleibt der Band im Regal.
 
 ## Kampf und Jagdorden
 

@@ -3,6 +3,8 @@
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
+[Bücher der 28 Sprachgemeinschaften](buecher.md)
+
 »ort« versteht Ortsnamen, »gehe zu« beginnt die Reise. Die Reichsnamen führen zum Sitz der Regierung. Vardûr tagt bis heute außerhalb von Khervad.
 
 ## Menschen · Avarisch

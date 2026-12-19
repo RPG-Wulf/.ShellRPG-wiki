@@ -3,9 +3,9 @@
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
-**12.986 Waren · 4.490 Herstellungsrezepte** · v0.35.0
+**12.986 Waren · 4.490 Herstellungsrezepte** · v0.36.0
 
-[Sprachen und Ortsnamen](sprachen.md) · [Küchen und Kampftechniken](aktionen.md)
+[Bücher und Handschriften](buecher.md) · [Sprachen und Ortsnamen](sprachen.md) · [Küchen und Kampftechniken](aktionen.md)
 
 Wähle den Anfangsbuchstaben des Warennamens. Umlaute stehen bei A, O und U. Für eine ganze Kette gib im Spiel `kette <ID>` ein. `kette fehlt <ID>` zieht deinen Vorrat ab. Die Tabellen nennen die Grundausbeute vor Boni.
 

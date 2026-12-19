@@ -388,8 +388,8 @@ Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
 - `platz`
 - `chronik`
 - `brauerei`
-- `buch`
-- `buecher`
+- `buch b5004 1 [schrift&#124;woerter&#124;meine&#124;deutsch&#124;quelle]`
+- `buecher [Volk] [Titel]`
 - `tinte`
 - `antiker`
 - `kataklysmus`
