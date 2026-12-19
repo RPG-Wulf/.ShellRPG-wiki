@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Nebeladeralge · Auensaum bis Schiefergrüne Nebeltropfmoos · Wiesenrain
+# Schiefergrüne Lehmtropfhalm · Harzwald bis Schiefergrüne Nebeltropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Lehmtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-lehm | pflücken plant-harzwald-grass-tropf-schiefergruen-lehm · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-lehm |
+| Schiefergrüne Lehmtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-lehm | pflücken plant-wiesenrain-moss-tropf-schiefergruen-lehm · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-lehm |
 | Schiefergrüne Nebeladeralge · Auensaum | plant-auensaum-algae-adern-schiefergruen-nebel | pflücken plant-auensaum-algae-adern-schiefergruen-nebel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-nebel |
 | Schiefergrüne Nebeladeralge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-nebel | pflücken plant-tiefquell-algae-adern-schiefergruen-nebel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-nebel |
 | Schiefergrüne Nebeladerblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-nebel | pflücken plant-wiesenrain-flower-adern-schiefergruen-nebel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-nebel |
@@ -103,5 +105,3 @@
 | Schiefergrüne Nebeltropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-nebel | pflücken plant-schattendach-flower-tropf-schiefergruen-nebel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-nebel |
 | Schiefergrüne Nebeltropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-nebel | pflücken plant-windrain-flower-tropf-schiefergruen-nebel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-nebel |
 | Schiefergrüne Nebeltropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-nebel | pflücken plant-tiefquell-fern-tropf-schiefergruen-nebel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-nebel |
-| Schiefergrüne Nebeltropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-nebel | pflücken plant-harzwald-grass-tropf-schiefergruen-nebel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-nebel |
-| Schiefergrüne Nebeltropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-nebel | pflücken plant-wiesenrain-moss-tropf-schiefergruen-nebel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-nebel |

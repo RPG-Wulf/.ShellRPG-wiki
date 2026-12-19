@@ -47,10 +47,10 @@
 | Laubkleid | elf-laubkleid | Auftrag · Stimmen aus Elfen | – | ausruesten elf-laubkleid |
 | Lebertran | lebertran | 2 × Dorschleber, 1 × Lagena · Tonflasche, 1 × Feuerholz → 1 × Lebertran · auch Markt · kaufe lebertran | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen lebertran |
 | Leder | leather-strip | 1 × Rohhaut, 1 × Salz → 2 × Leder | Textil und Leder | Stufenstiefel der tiefen Treppe, Ufergeflecht der Schleusen, Wallpanzer der Ersten Wacht · +654 weitere · verwendung leather-strip |
-| Ledergurt | ledergurt | 2 × Leder, 1 × Gurtschnalle, 2 × Kupferniete → 1 × Ledergurt | Textil und Leder · Gerberei | Uferlamellen, Aschenwams der Ruinenleser, Ufergeflecht der Schleusen · +574 weitere · verwendung ledergurt |
+| Ledergurt | ledergurt | 2 × Leder, 1 × Gurtschnalle, 2 × Kupferniete → 1 × Ledergurt | Textil und Leder · Gerberei | Uferlamellen, Aschenwams der Ruinenleser, Ufergeflecht der Schleusen · +575 weitere · verwendung ledergurt |
 | Lederwams | leather-vest | 4 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Lederwams | Textil und Leder | ausruesten leather-vest |
 | Lehmfachwerk | lehmwand | 2 × Brett, 3 × Grubenlehm, 1 × Flachsfaser → 1 × Lehmfachwerk · auch Markt · kaufe lehmwand | Tischlerei | verkaufe lehmwand |
-| Leinen | linen-bolt | 2 × Leinengarn → 1 × Leinen | Textil und Leder · Weberei · Werkzeug bleibt · Webstuhl | Ballonhülle, Bergläufermantel, Laubflügel · +332 weitere · verwendung linen-bolt |
+| Leinen | linen-bolt | 2 × Leinengarn → 1 × Leinen | Textil und Leder · Weberei · Werkzeug bleibt · Webstuhl | Ballonhülle, Bergläufermantel, Grubentuch · +334 weitere · verwendung linen-bolt |
 | Leinengarn | flax-yarn | acker spinnen mit Handspindel · alternativ kaufe flax-yarn | – | acker weben · Ahnenband, Furtbogen, Basaltlanze · +60 weitere · verwendung flax-yarn |
 | Leinenhemd | leinenhemd | 2 × Leinen, 1 × Leinengarn → 1 × Leinenhemd | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
 | Leinenhose | leinenhose | 2 × Leinen, 1 × Leinengarn → 1 × Leinenhose | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Berufskleidung der Bewohner |
@@ -64,6 +64,7 @@
 | Limettenwein | wein-limette | 4 × Limette, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Limettenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-limette |
 | Limonadenfrucht | limonadenfrucht | ernte limonadenfrucht · Bauernhof | – | verbrauchen limonadenfrucht · Marmelade mit Limonadenfrucht, Limonadenfrucht-Wein |
 | Limonadenfrucht-Wein | wein-limonadenfrucht | 4 × Limonadenfrucht, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Limonadenfrucht-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-limonadenfrucht |
+| Lindertrank der wandernden Schwestern | lindertrank | 2 × Kräuter, 1 × Nahrung → 1 × Lindertrank der wandernden Schwestern | Alchemie | Halbiert 12 Takte lang die Beschwerden. Keine Heilung. |
 | Linienballon | linienballon | 1 × Ballonhülle, 1 × Tragkorb, 1 × Heizkorb, 2 × Ledergurt, 2 × Riemenband → 1 × Linienballon | Mechanik · Maschinenhalle · Volk human | ballon reise &lt;Ziel&gt; · Linienflug ohne Fahrpreis |
 | Linsenpaar | schliffpaar | 2 × Glas, 1 × Sand → 1 × Linsenpaar | Steinmetz und Schliff · Glaser | Fernrohr |
 | Litschi | litschi | ernte litschi · Bauernhof | – | verbrauchen litschi · Fruchtkaltschale mit Litschi, Litschi-Wein |

@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Aschefokus aus Ebenerz · Tiefenkrone bis Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück
+# Aschefokus aus Ebenerz · Silberfurt bis Aschenschild · Rüstung von Sanna am Kupferseil · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Aschefokus aus Ebenerz · Silberfurt | weapon-aschefokus-ebon-ore-ingot-silberfurt | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Silberfurt | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-silberfurt |
 | Aschefokus aus Ebenerz · Tiefenkrone | weapon-aschefokus-ebon-ore-ingot-tiefenkrone | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Tiefenkrone | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-tiefenkrone |
 | Aschefokus aus Eisen · Glimmforst | weapon-aschefokus-iron-ore-glimmforst | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Glimmforst | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-glimmforst |
 | Aschefokus aus Eisen · Harzwacht | weapon-aschefokus-iron-ore-harzwacht | 4 × Eisen, 1 × Quarz → 1 × Aschefokus aus Eisen · Harzwacht | Schmiede · Stufe 5 | ausruesten weapon-aschefokus-iron-ore-harzwacht |
@@ -104,4 +105,3 @@
 | Aschenschild · Rüstung von Rulgar aus dem Schattenzug · Schild | legend-armor-aschenschild-rulgar-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-aschenschild-rulgar-offhand |
 | Aschenschild · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-aschenschild-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-aschenschild-sanna-armor |
 | Aschenschild · Rüstung von Sanna am Kupferseil · Schild | legend-armor-aschenschild-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-aschenschild-sanna-offhand |
-| Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-aschenschild-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-aschenschild-skadi-armor |

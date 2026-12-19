@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Furtversprechen · Rüstung von Enda die Hallenwächterin · Bruststück bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild
+# Furtversprechen · Rüstung von Brannok unter den Glimmerbögen · Bruststück bis Furtversprechen · Rüstung von Yarro aus der Hallenwerft · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Furtversprechen · Rüstung von Brannok unter den Glimmerbögen · Bruststück | legend-armor-furtversprechen-brannok-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-furtversprechen-brannok-armor |
+| Furtversprechen · Rüstung von Brannok unter den Glimmerbögen · Schild | legend-armor-furtversprechen-brannok-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-furtversprechen-brannok-offhand |
+| Furtversprechen · Rüstung von Cendra der Glockenstube · Bruststück | legend-armor-furtversprechen-cendra-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-furtversprechen-cendra-armor |
+| Furtversprechen · Rüstung von Cendra der Glockenstube · Schild | legend-armor-furtversprechen-cendra-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-furtversprechen-cendra-offhand |
 | Furtversprechen · Rüstung von Enda die Hallenwächterin · Bruststück | legend-armor-furtversprechen-enda-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-furtversprechen-enda-armor |
 | Furtversprechen · Rüstung von Enda die Hallenwächterin · Schild | legend-armor-furtversprechen-enda-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-furtversprechen-enda-offhand |
 | Furtversprechen · Rüstung von Enva die Funkenhüterin · Bruststück | legend-armor-furtversprechen-enva-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-furtversprechen-enva-armor |

@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Abdrucksiegel bis Aschefokus aus Ebenerz · Silberfurt
+# Abdrucksiegel bis Aschefokus aus Ebenerz · Raukamm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -64,7 +64,7 @@
 | Antiker-Gedächtnisfaden | antiker-gewebefaden | antiker · einmaliger Fund | – | Drehbogen der stillen Jagd, Grauhammer des Gewölbes, Namensmantel der Überlebenden · +1 weitere · verwendung antiker-gewebefaden |
 | Antiker-Lichtglas | antiker-lichtglas | antiker · einmaliger Fund | – | Aschenwams der Ruinenleser, Glastartsche der Ruinenleser, Nachtglasdolch der Kartografin · +1 weitere · verwendung antiker-lichtglas |
 | Antiker-Sternmetall | antiker-sternmetall | antiker · einmaliger Fund | – | Eidklinge vom ersten Wall, Sternenlanze der Schleusenwacht, Uferblende der Schleusen · +3 weitere · verwendung antiker-sternmetall |
-| Apfel | apfel | ernte apfel · Bauernhof | – | verbrauchen apfel · Apfel-Himbeer-Wein, Apfel-Mango-Wein, Fruchtaufstrich mit Açaí Beere · +63 weitere · verwendung apfel |
+| Apfel | apfel | ernte apfel · Bauernhof | – | verbrauchen apfel · Apfel-Himbeer-Wein, Apfel-Mango-Wein, Fruchtaufstrich mit Açaí Beere · +66 weitere · verwendung apfel |
 | Apfel-Himbeer-Wein | apfel-himbeer-wein | 3 × Apfel, 1 × Himbeere, 1 × Brauhefe, 1 × Glasflasche → 1 × Apfel-Himbeer-Wein | Brauerei · Werkzeug bleibt · Gärfass | verbrauchen apfel-himbeer-wein |
 | Apfel-Mango-Wein | apfel-mango-wein | 2 × Apfel, 2 × Mango, 1 × Brauhefe, 1 × Glasflasche → 1 × Apfel-Mango-Wein | Brauerei · Werkzeug bleibt · Gärfass | verbrauchen apfel-mango-wein |
 | Apfelbaum · Setzling | apfel-setzling | Markt · kaufe apfel-setzling | – | verkaufe apfel-setzling |
@@ -74,20 +74,21 @@
 | Apfelwein | wein-apfel | 4 × Apfel, 1 × Brauhefe, 1 × Glasflasche → 1 × Apfelwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-apfel · Apfelbrand, Cidre |
 | Aprikose | aprikose | ernte aprikose · Bauernhof | – | verbrauchen aprikose · Mus mit Aprikose, Aprikosenwein |
 | Aprikosenwein | wein-aprikose | 4 × Aprikose, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Aprikosenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-aprikose |
-| Arbaleste · Bronzearbeiten | zeug-bronze-arbaleste | 3 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Arbaleste · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-arbaleste |
-| Arbaleste · Eisenarbeiten | zeug-eisen-arbaleste | 3 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Arbaleste · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-arbaleste |
-| Arbaleste · Kupferarbeiten | zeug-kupfer-arbaleste | 3 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Arbaleste · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-arbaleste |
-| Arbaleste · Silberarbeiten | zeug-silber-arbaleste | 3 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Arbaleste · Silberarbeiten | Schmiede | ausruesten zeug-silber-arbaleste |
-| Arbaleste · Stahlarbeiten | zeug-stahl-arbaleste | 3 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Arbaleste · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-arbaleste |
-| Arbaleste · Titanarbeiten | zeug-titan-arbaleste | 3 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Arbaleste · Titanarbeiten | Schmiede | ausruesten zeug-titan-arbaleste |
+| Aras Lammfladen | gericht-ork | 1 × Schaffleisch, 1 × Knoblauch, 1 × Weizenmehl, 1 × Brunnenwasser, 1 × Feuerholz → 1 × Aras Lammfladen | Küche · Tradition oder 3 Ruf bei ork | verbrauchen gericht-ork |
+| Arbaleste · Bronzearbeiten | zeug-bronze-arbaleste | 3 × Bronze, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Arbaleste · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-arbaleste |
+| Arbaleste · Eisenarbeiten | zeug-eisen-arbaleste | 3 × Eisenbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Arbaleste · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-arbaleste |
+| Arbaleste · Kupferarbeiten | zeug-kupfer-arbaleste | 3 × Kupfer, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Arbaleste · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-arbaleste |
+| Arbaleste · Silberarbeiten | zeug-silber-arbaleste | 3 × Silberbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Arbaleste · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-arbaleste |
+| Arbaleste · Stahlarbeiten | zeug-stahl-arbaleste | 3 × Stahl, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Arbaleste · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-arbaleste |
+| Arbaleste · Titanarbeiten | zeug-titan-arbaleste | 3 × Titanbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Arbaleste · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-arbaleste |
 | Archivkittel | knochenarchiv-archivkittel | Auftrag · Stimmen aus Knochenarchiv | – | ausruesten knochenarchiv-archivkittel |
-| Armbrust · Bronzearbeiten | zeug-bronze-armbrust | 2 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-armbrust |
-| Armbrust · Eisenarbeiten | zeug-eisen-armbrust | 2 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-armbrust |
-| Armbrust · Kupferarbeiten | zeug-kupfer-armbrust | 2 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-armbrust |
-| Armbrust · Silberarbeiten | zeug-silber-armbrust | 2 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Silberarbeiten | Schmiede | ausruesten zeug-silber-armbrust |
-| Armbrust · Stahlarbeiten | zeug-stahl-armbrust | 2 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-armbrust |
-| Armbrust · Titanarbeiten | zeug-titan-armbrust | 2 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Armbrust · Titanarbeiten | Schmiede | ausruesten zeug-titan-armbrust |
-| Armbrustschaft | armbrustschaft | 2 × Brett, 1 × Holzkeil → 1 × Armbrustschaft | Tischlerei · Schreinerei | Fensterarmbrust aus Bronze · Glimmforst, Fensterarmbrust aus Bronze · Harzwacht, Fensterarmbrust aus Bronze · Raukamm · +47 weitere · verwendung armbrustschaft |
+| Armbrust · Bronzearbeiten | zeug-bronze-armbrust | 2 × Bronze, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Armbrust · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-armbrust |
+| Armbrust · Eisenarbeiten | zeug-eisen-armbrust | 2 × Eisenbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Armbrust · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-armbrust |
+| Armbrust · Kupferarbeiten | zeug-kupfer-armbrust | 2 × Kupfer, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Armbrust · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-armbrust |
+| Armbrust · Silberarbeiten | zeug-silber-armbrust | 2 × Silberbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Armbrust · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-armbrust |
+| Armbrust · Stahlarbeiten | zeug-stahl-armbrust | 2 × Stahl, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Armbrust · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-armbrust |
+| Armbrust · Titanarbeiten | zeug-titan-armbrust | 2 × Titanbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Armbrust · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-armbrust |
+| Armbrustschaft | armbrustschaft | 2 × Brett, 1 × Holzkeil → 1 × Armbrustschaft | Tischlerei · Schreinerei | Fensterarmbrust aus Bronze · Glimmforst, Fensterarmbrust aus Bronze · Harzwacht, Fensterarmbrust aus Bronze · Raukamm · +77 weitere · verwendung armbrustschaft |
 | Armschienen | armschienen | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Armschienen | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |
 | Aroniawein | wein-apfelbeere | 4 × Apfelbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Aroniawein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-apfelbeere |
 | Aschebank | ash-bench | 3 × Granit, 1 × Obsidian → 1 × Aschebank · auch Markt · kaufe ash-bench | Steinmetz und Schliff | gebiet moeblieren ash-bench |
@@ -104,4 +105,3 @@
 | Aschefokus aus Ebenerz · Glimmforst | weapon-aschefokus-ebon-ore-ingot-glimmforst | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Glimmforst | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-glimmforst |
 | Aschefokus aus Ebenerz · Harzwacht | weapon-aschefokus-ebon-ore-ingot-harzwacht | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Harzwacht | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-harzwacht |
 | Aschefokus aus Ebenerz · Raukamm | weapon-aschefokus-ebon-ore-ingot-raukamm | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Raukamm | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-raukamm |
-| Aschefokus aus Ebenerz · Silberfurt | weapon-aschefokus-ebon-ore-ingot-silberfurt | 5 × Ebenerz, 1 × Quarz → 1 × Aschefokus aus Ebenerz · Silberfurt | Schmiede · Stufe 8 | ausruesten weapon-aschefokus-ebon-ore-ingot-silberfurt |

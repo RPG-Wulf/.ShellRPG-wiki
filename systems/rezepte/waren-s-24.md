@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schriftrolle · Knotensegen bis Schultermantel aus Feuerstein · Glimmforst
+# Schriftrolle · Keimstoß bis Schultermantel aus Eisen · Windkessel
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schriftrolle · Keimstoß | scroll-goblin-keimstoss | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Keimstoß · auch Markt · kaufe scroll-goblin-keimstoss | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-goblin-keimstoss |
+| Schriftrolle · Keimverband | scroll-hoglin-keimverband | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Keimverband · auch Markt · kaufe scroll-hoglin-keimverband | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-hoglin-keimverband |
+| Schriftrolle · Kiemensegen | scroll-fischwesen-kiemensegen | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Kiemensegen · auch Markt · kaufe scroll-fischwesen-kiemensegen | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-fischwesen-kiemensegen |
 | Schriftrolle · Knotensegen | scroll-brueckenbund-knotensegen | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Knotensegen · auch Markt · kaufe scroll-brueckenbund-knotensegen | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-brueckenbund-knotensegen |
 | Schriftrolle · Kreideblitz | scroll-dunkelelf-kreideblitz | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Kreideblitz · auch Markt · kaufe scroll-dunkelelf-kreideblitz | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-dunkelelf-kreideblitz |
 | Schriftrolle · Kronenklang | scroll-dryade-kronenklang | 1 × Pergamentblatt, 1 × Eisengallustinte, 1 × Quarz → 1 × Schriftrolle · Kronenklang · auch Markt · kaufe scroll-dryade-kronenklang | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass | rolle scroll-dryade-kronenklang |
@@ -102,6 +105,3 @@
 | Schultermantel aus Eisen · Silberfurt | armor-schultermantel-iron-ore-silberfurt | 4 × Eisen, 1 × Wolle → 1 × Schultermantel aus Eisen · Silberfurt | Textil und Leder · Stufe 5 | ausruesten armor-schultermantel-iron-ore-silberfurt |
 | Schultermantel aus Eisen · Tiefenkrone | armor-schultermantel-iron-ore-tiefenkrone | 4 × Eisen, 1 × Wolle → 1 × Schultermantel aus Eisen · Tiefenkrone | Textil und Leder · Stufe 5 | ausruesten armor-schultermantel-iron-ore-tiefenkrone |
 | Schultermantel aus Eisen · Windkessel | armor-schultermantel-iron-ore-windkessel | 4 × Eisen, 1 × Wolle → 1 × Schultermantel aus Eisen · Windkessel | Textil und Leder · Stufe 5 | ausruesten armor-schultermantel-iron-ore-windkessel |
-| Schultermantel aus Feuerstein · Aschensund | armor-schultermantel-flint-nodule-aschensund | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Aschensund | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-aschensund |
-| Schultermantel aus Feuerstein · Frostgrat | armor-schultermantel-flint-nodule-frostgrat | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Frostgrat | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-frostgrat |
-| Schultermantel aus Feuerstein · Glimmforst | armor-schultermantel-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Glimmforst | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-glimmforst |

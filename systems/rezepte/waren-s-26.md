@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schuppenwams aus Feuerstein · Aschensund bis Sense
+# Schuppenwams aus Eisen · Silberfurt bis Seillitze
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schuppenwams aus Eisen · Silberfurt | armor-schuppenwams-iron-ore-silberfurt | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Silberfurt | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-silberfurt |
+| Schuppenwams aus Eisen · Tiefenkrone | armor-schuppenwams-iron-ore-tiefenkrone | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Tiefenkrone | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-tiefenkrone |
+| Schuppenwams aus Eisen · Windkessel | armor-schuppenwams-iron-ore-windkessel | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Windkessel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-windkessel |
 | Schuppenwams aus Feuerstein · Aschensund | armor-schuppenwams-flint-nodule-aschensund | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Aschensund | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-aschensund |
 | Schuppenwams aus Feuerstein · Frostgrat | armor-schuppenwams-flint-nodule-frostgrat | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Frostgrat | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-frostgrat |
 | Schuppenwams aus Feuerstein · Glimmforst | armor-schuppenwams-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Schuppenwams aus Feuerstein · Glimmforst | Schmiede · Stufe 1 | ausruesten armor-schuppenwams-flint-nodule-glimmforst |
@@ -75,7 +78,7 @@
 | Schwarze Sapote-Wein | wein-schwarze-sapote | 4 × Schwarze Sapote, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Schwarze Sapote-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-schwarze-sapote |
 | Schwarznuss | schwarznuss | ernte schwarznuss · Bauernhof | – | verbrauchen schwarznuss · Röstbrot mit Schwarznuss |
 | Schweinebraten | schweinebraten | 1 × Schweinefleisch, 1 × Salz, 1 × Feuerholz → 1 × Schweinebraten · auch Markt · kaufe schweinebraten | Küche · Werkzeug bleibt · Gemauerte Kochstelle, Eiserner Kochtopf | verbrauchen schweinebraten |
-| Schweinefleisch | pork | Markt · kaufe pork | – | verkaufe pork · Schweinebraten |
+| Schweinefleisch | pork | Markt · kaufe pork | – | verkaufe pork · Glutbraten von Arghava, Daras gedeckter Auflauf, Omas Festtagslaib · +2 weitere · verwendung pork |
 | Schweizerdegen · Bronzearbeiten | zeug-bronze-schweizerdegen | 1 × Bronze, 1 × Leder → 1 × Schweizerdegen · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-schweizerdegen |
 | Schweizerdegen · Eisenarbeiten | zeug-eisen-schweizerdegen | 1 × Eisenbarren, 1 × Leder → 1 × Schweizerdegen · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-schweizerdegen |
 | Schweizerdegen · Kupferarbeiten | zeug-kupfer-schweizerdegen | 1 × Kupfer, 1 × Leder → 1 × Schweizerdegen · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-schweizerdegen |
@@ -102,6 +105,3 @@
 | Segelflugzeug | segelflugzeug | 2 × Laubflügel, 4 × Holzstab, 1 × Hanf- und Flachstau, 1 × Ledergurt → 1 × Segelflugzeug | Tischlerei · Schreinerei · Volk dryade | flugplatz liefern · den örtlichen Gleiterbestand ergänzen |
 | Seilerrad | seilrad | 2 × Brett, 2 × Holzstab, 2 × Kupferniete → 1 × Seilerrad | Tischlerei · Schreinerei | gebiet moeblieren seilrad · Hanfseil, Seillitze |
 | Seillitze | seillitze | 3 × Hanfgarn → 1 × Seillitze | Textil und Leder · Seilerei · Werkzeug bleibt · Seilerrad | Hanfseil |
-| Seilpanzer | brueckenbund-seilpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Seilpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei brueckenbund | ausruesten brueckenbund-seilpanzer |
-| Sengendolch | glimmhueter-sengendolch | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Sengendolch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei glimmhueter | ausruesten glimmhueter-sengendolch |
-| Sense | sense | 1 × Eisenbarren, 1 × Holzstab → 1 × Sense | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Korn auf dem Acker ernten · acker ernten |

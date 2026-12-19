@@ -7,7 +7,7 @@
 ║  /_/\\   U N R O L L E D   S C R O L L                            /\_\     ║
 ║  \_\/____________________________________________________________\/_/     ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
-# ShellRPG-wiki · v0.12.0
+# ShellRPG-wiki · v0.13.0
 
 [Goods and recipes](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md) · [Factions and service](systems/rezepte/buende.md)
 
@@ -28,7 +28,14 @@ Each change in the landscape has a counterpart. Use `land bilanz` to follow the 
 
 The actual content navigation starts in [`index.md`](index.md). That page provides the Wikipedia-like table of contents with logically grouped content pages.
 
-## Pangae · v0.34.0 development guide
+## Pangae · v0.35.0 development guide
+
+Use `sprache schlangenwesen` to see the Sssrathi script and `reiche` to read the map in your character’s language. Compare `ort Khervad` and `ort Vardûr`. The city and the seat of government are separate destinations. Read `sage vardur` to find out why.
+
+Human characters start at age 20–30. Use `techniken` for combat moves, `orden handel` for the hunters’ stock, `zustand` for symptoms and causes, and `gerichte alle` to explore 25 regional dishes.
+
+[Languages and names](systems/rezepte/sprachen.md)
+
 
 Read the [German player guide](systems/pangae-spielanleitung.md) for portraits, the optional 24-hour transformation, coastal trade, equipment, private storage, the settlement economy, expeditions and rituals. Check the version of your world before using new commands.
 

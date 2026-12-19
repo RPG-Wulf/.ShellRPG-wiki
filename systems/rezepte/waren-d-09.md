@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Die dritte Glocke am Eissaum · Yven bis Die fremde Wache auf der treibenden Scholle · Edda
+# Die dritte Glocke am Eissaum · Thora bis Die fremde Wache auf den sieben Hügeln · Yven
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Die dritte Glocke am Eissaum · Thora | b5023 | Markt · kaufe b5023 | – | buch b5023 |
 | Die dritte Glocke am Eissaum · Yven | b5029 | Markt · kaufe b5029 | – | buch b5029 |
 | Die dritte Glocke auf den sieben Hügeln · Arva | b5420 | Markt · kaufe b5420 | – | buch b5420 |
 | Die dritte Glocke auf den sieben Hügeln · Edda | b5428 | Markt · kaufe b5428 | – | buch b5428 |
@@ -104,4 +105,3 @@
 | Die fremde Wache auf den sieben Hügeln · Serin | b5402 | Markt · kaufe b5402 | – | buch b5402 |
 | Die fremde Wache auf den sieben Hügeln · Thora | b5403 | Markt · kaufe b5403 | – | buch b5403 |
 | Die fremde Wache auf den sieben Hügeln · Yven | b5409 | Markt · kaufe b5409 | – | buch b5409 |
-| Die fremde Wache auf der treibenden Scholle · Edda | b5108 | Markt · kaufe b5108 | – | buch b5108 |

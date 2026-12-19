@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Küstenfrachter · Moosnacht · Schutzplanken bis Kusarigama · Titanarbeiten
+# Küstenfrachter · Linsenkapitel · Breitsegel bis Kusarigama · Titanarbeiten
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Küstenfrachter · Linsenkapitel · Breitsegel | ship-faction-linsenkapitel-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Linsenkapitel · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-linsenkapitel-segler |
+| Küstenfrachter · Menschen · Eisspant | ship-race-human-segler | 18 × Brett, 6 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Menschen · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-human-segler |
 | Küstenfrachter · Moosnacht · Schutzplanken | ship-faction-moosnacht-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Moosnacht · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-moosnacht-segler |
 | Küstenfrachter · Nachtsamt · Breitsegel | ship-faction-nachtsamt-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Nachtsamt · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-nachtsamt-segler |
 | Küstenfrachter · Namenlose Halle · Breitsegel | ship-faction-namenlose-halle-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Namenlose Halle · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-namenlose-halle-segler |
@@ -46,12 +48,12 @@
 | Kupferrundschild | copper-guard | 4 × Kupfer → 1 × Kupferrundschild | Schmiede | ausruesten copper-guard |
 | Kupferschuppenpanzer | copper-scale | 2 × Lamellensatz aus Kupfer, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Kupferschuppenpanzer | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten copper-scale |
 | Kupferspule | kupferspule | 1 × Kupfer → 1 × Kupferspule | Mechanik · Schmiede · Forschung · veyr | Lotkäfer, Zwergen-Wächtermechanismus |
-| Kurzbogen · Bronzearbeiten | zeug-bronze-kurzbogen | 1 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Kurzbogen · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-kurzbogen |
-| Kurzbogen · Eisenarbeiten | zeug-eisen-kurzbogen | 1 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Kurzbogen · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-kurzbogen |
-| Kurzbogen · Kupferarbeiten | zeug-kupfer-kurzbogen | 1 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Kurzbogen · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-kurzbogen |
-| Kurzbogen · Silberarbeiten | zeug-silber-kurzbogen | 1 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Kurzbogen · Silberarbeiten | Schmiede | ausruesten zeug-silber-kurzbogen |
-| Kurzbogen · Stahlarbeiten | zeug-stahl-kurzbogen | 1 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Kurzbogen · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-kurzbogen |
-| Kurzbogen · Titanarbeiten | zeug-titan-kurzbogen | 1 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Kurzbogen · Titanarbeiten | Schmiede | ausruesten zeug-titan-kurzbogen |
+| Kurzbogen · Bronzearbeiten | zeug-bronze-kurzbogen | 1 × Bronze, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kurzbogen · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-kurzbogen |
+| Kurzbogen · Eisenarbeiten | zeug-eisen-kurzbogen | 1 × Eisenbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kurzbogen · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-kurzbogen |
+| Kurzbogen · Kupferarbeiten | zeug-kupfer-kurzbogen | 1 × Kupfer, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kurzbogen · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-kurzbogen |
+| Kurzbogen · Silberarbeiten | zeug-silber-kurzbogen | 1 × Silberbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kurzbogen · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-kurzbogen |
+| Kurzbogen · Stahlarbeiten | zeug-stahl-kurzbogen | 1 × Stahl, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kurzbogen · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-kurzbogen |
+| Kurzbogen · Titanarbeiten | zeug-titan-kurzbogen | 1 × Titanbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kurzbogen · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-kurzbogen |
 | Kurzschwert · Bronzearbeiten | zeug-bronze-kurzschwert | 1 × Bronze, 1 × Leder → 1 × Kurzschwert · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-kurzschwert |
 | Kurzschwert · Eisenarbeiten | zeug-eisen-kurzschwert | 1 × Eisenbarren, 1 × Leder → 1 × Kurzschwert · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-kurzschwert |
 | Kurzschwert · Kupferarbeiten | zeug-kupfer-kurzschwert | 1 × Kupfer, 1 × Leder → 1 × Kurzschwert · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-kurzschwert |

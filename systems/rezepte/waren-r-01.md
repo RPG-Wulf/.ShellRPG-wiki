@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Rabenschnabel · Bronzearbeiten bis Reisekappe aus Mithril · Harzwacht
+# Rabenschnabel · Bronzearbeiten bis Reisekappe aus Mithril · Glimmforst
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -30,14 +30,15 @@
 | Ratifiziertes Rezept · Met | urkunde-met | 1 × Papierbogen, 1 × Bienenwachs, 1 × Lampenruß, 1 × Schreibgummi → 1 × Ratifiziertes Rezept · Met | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass, Siegelstempel, Mörser und Stößel | brauerei sockeln met |
 | Ratifiziertes Rezept · Zwergenmet | urkunde-zwergenmet | 1 × Papierbogen, 1 × Bienenwachs, 1 × Lampenruß, 1 × Schreibgummi → 1 × Ratifiziertes Rezept · Zwergenmet | Skriptorium · Werkzeug bleibt · Schreibfeder, Tintenfass, Siegelstempel, Mörser und Stößel | brauerei sockeln zwergenmet |
 | Raubballon | raubballon | 1 × Ballonhülle, 1 × Tragkorb, 1 × Heizkorb, 1 × Riemenband → 1 × Raubballon | Mechanik · Maschinenhalle · Volk goblin | ballon einbruch &lt;Ziel&gt; oder ballon ueberfall &lt;Ziel&gt; · Verlust möglich |
+| Rauchpfanne von Haurn | gericht-riesenblut | 1 × Schaffleisch, 1 × Gerste, 1 × Rüben, 1 × Brunnenwasser, 1 × Feuerholz → 1 × Rauchpfanne von Haurn | Küche · Tradition oder 3 Ruf bei riesenblut | verbrauchen gericht-riesenblut |
 | Rauchwerfer | glutpakt-rauchwerfer | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Rauchwerfer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei glutpakt | ausruesten glutpakt-rauchwerfer |
 | Raukammer Feldwerkzeug | raukamm-feldwerkzeug | 1 × Grubenwinde, 1 × Brückenholz, 1 × Quarzschliff → 1 × Raukammer Feldwerkzeug | Mechanik | abbau iron |
-| Reflexbogen · Bronzearbeiten | zeug-bronze-reflexbogen | 2 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Reflexbogen · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-reflexbogen |
-| Reflexbogen · Eisenarbeiten | zeug-eisen-reflexbogen | 2 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Reflexbogen · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-reflexbogen |
-| Reflexbogen · Kupferarbeiten | zeug-kupfer-reflexbogen | 2 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Reflexbogen · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-reflexbogen |
-| Reflexbogen · Silberarbeiten | zeug-silber-reflexbogen | 2 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Reflexbogen · Silberarbeiten | Schmiede | ausruesten zeug-silber-reflexbogen |
-| Reflexbogen · Stahlarbeiten | zeug-stahl-reflexbogen | 2 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Reflexbogen · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-reflexbogen |
-| Reflexbogen · Titanarbeiten | zeug-titan-reflexbogen | 2 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Reflexbogen · Titanarbeiten | Schmiede | ausruesten zeug-titan-reflexbogen |
+| Reflexbogen · Bronzearbeiten | zeug-bronze-reflexbogen | 1 × Bronze, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reflexbogen · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-reflexbogen |
+| Reflexbogen · Eisenarbeiten | zeug-eisen-reflexbogen | 1 × Eisenbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reflexbogen · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-reflexbogen |
+| Reflexbogen · Kupferarbeiten | zeug-kupfer-reflexbogen | 1 × Kupfer, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reflexbogen · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-reflexbogen |
+| Reflexbogen · Silberarbeiten | zeug-silber-reflexbogen | 1 × Silberbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reflexbogen · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-reflexbogen |
+| Reflexbogen · Stahlarbeiten | zeug-stahl-reflexbogen | 1 × Stahl, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reflexbogen · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-reflexbogen |
+| Reflexbogen · Titanarbeiten | zeug-titan-reflexbogen | 1 × Titanbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reflexbogen · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-reflexbogen |
 | Reh-Leder | leder-reh | 1 × Rehfell, 1 × Salz → 1 × Reh-Leder | Textil und Leder · Gerberei | leder schneiden reh |
 | Rehfell | rehfell | werk jaeger reh | – | Rehfellrüstung, Reh-Leder |
 | Rehfellrüstung | fellruestung-reh | 2 × Rehfell, 2 × Fasern, 1 × Ledergurt, 2 × Riemenband → 1 × Rehfellrüstung | Textil und Leder · Gerberei | ausruesten fellruestung-reh |
@@ -104,4 +105,3 @@
 | Reisekappe aus Mithril · Aschensund | armor-reisekappe-mithril-aschensund | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Aschensund | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-aschensund |
 | Reisekappe aus Mithril · Frostgrat | armor-reisekappe-mithril-frostgrat | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Frostgrat | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-frostgrat |
 | Reisekappe aus Mithril · Glimmforst | armor-reisekappe-mithril-glimmforst | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Glimmforst | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-glimmforst |
-| Reisekappe aus Mithril · Harzwacht | armor-reisekappe-mithril-harzwacht | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Harzwacht | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-harzwacht |

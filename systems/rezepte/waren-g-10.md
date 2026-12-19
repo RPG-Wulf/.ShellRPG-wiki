@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Sichelbandhalm · Gratkante bis Glimmgoldene Taubandhalm · Aschensenke
+# Glimmgoldene Sicheladermoos · Gratkante bis Glimmgoldene Tauadermoos · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Sicheladermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-sichel | pflücken plant-gratkante-moss-adern-glimmgold-sichel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-sichel |
+| Glimmgoldene Sicheladermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-sichel | pflücken plant-sporenmulde-moss-adern-glimmgold-sichel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-sichel |
+| Glimmgoldene Sicheladerstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-sichel | pflücken plant-aschensenke-shrub-adern-glimmgold-sichel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-sichel |
+| Glimmgoldene Sichelbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-sichel | pflücken plant-harzwald-flower-band-glimmgold-sichel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-sichel |
+| Glimmgoldene Sichelbandblüte · Windrain | plant-windrain-flower-band-glimmgold-sichel | pflücken plant-windrain-flower-band-glimmgold-sichel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-sichel |
+| Glimmgoldene Sichelbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-sichel | pflücken plant-glimmhain-fern-band-glimmgold-sichel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-sichel |
+| Glimmgoldene Sichelbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-sichel | pflücken plant-sporenmulde-fern-band-glimmgold-sichel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-sichel |
+| Glimmgoldene Sichelbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-sichel | pflücken plant-aschensenke-grass-band-glimmgold-sichel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-sichel |
 | Glimmgoldene Sichelbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-sichel | pflücken plant-gratkante-grass-band-glimmgold-sichel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-sichel |
 | Glimmgoldene Sichelbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-sichel | pflücken plant-wiesenrain-grass-band-glimmgold-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-sichel |
 | Glimmgoldene Sichelbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-sichel | pflücken plant-auensaum-moss-band-glimmgold-sichel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-sichel |
@@ -97,11 +105,3 @@
 | Glimmgoldene Tauaderfarn · Schattendach | plant-schattendach-fern-adern-glimmgold-tau | pflücken plant-schattendach-fern-adern-glimmgold-tau · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-glimmgold-tau |
 | Glimmgoldene Tauaderhalm · Windrain | plant-windrain-grass-adern-glimmgold-tau | pflücken plant-windrain-grass-adern-glimmgold-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-glimmgold-tau |
 | Glimmgoldene Tauadermoos · Glimmhain | plant-glimmhain-moss-adern-glimmgold-tau | pflücken plant-glimmhain-moss-adern-glimmgold-tau · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-moss-adern-glimmgold-tau |
-| Glimmgoldene Tauadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-tau | pflücken plant-gratkante-moss-adern-glimmgold-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-tau |
-| Glimmgoldene Tauadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-tau | pflücken plant-sporenmulde-moss-adern-glimmgold-tau · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-tau |
-| Glimmgoldene Tauaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-tau | pflücken plant-aschensenke-shrub-adern-glimmgold-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-tau |
-| Glimmgoldene Taubandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-tau | pflücken plant-harzwald-flower-band-glimmgold-tau · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-tau |
-| Glimmgoldene Taubandblüte · Windrain | plant-windrain-flower-band-glimmgold-tau | pflücken plant-windrain-flower-band-glimmgold-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-tau |
-| Glimmgoldene Taubandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-tau | pflücken plant-glimmhain-fern-band-glimmgold-tau · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-tau |
-| Glimmgoldene Taubandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-tau | pflücken plant-sporenmulde-fern-band-glimmgold-tau · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-tau |
-| Glimmgoldene Taubandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-tau | pflücken plant-aschensenke-grass-band-glimmgold-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-tau |

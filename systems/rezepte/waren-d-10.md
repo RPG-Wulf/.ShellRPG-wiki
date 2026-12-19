@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Die fremde Wache auf der treibenden Scholle · Kelm bis Die Karte ohne Osten auf der treibenden Scholle · Maira
+# Die fremde Wache auf der treibenden Scholle · Edda bis Die Karte ohne Osten auf der treibenden Scholle · Kelm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Die fremde Wache auf der treibenden Scholle · Edda | b5108 | Markt · kaufe b5108 | – | buch b5108 |
 | Die fremde Wache auf der treibenden Scholle · Kelm | b5101 | Markt · kaufe b5101 | – | buch b5101 |
 | Die fremde Wache auf der treibenden Scholle · Maira | b5106 | Markt · kaufe b5106 | – | buch b5106 |
 | Die fremde Wache auf der treibenden Scholle · Nives | b5104 | Markt · kaufe b5104 | – | buch b5104 |
@@ -104,4 +105,3 @@
 | Die Karte ohne Osten auf der treibenden Scholle · Arva | b5140 | Markt · kaufe b5140 | – | buch b5140 |
 | Die Karte ohne Osten auf der treibenden Scholle · Edda | b5148 | Markt · kaufe b5148 | – | buch b5148 |
 | Die Karte ohne Osten auf der treibenden Scholle · Kelm | b5141 | Markt · kaufe b5141 | – | buch b5141 |
-| Die Karte ohne Osten auf der treibenden Scholle · Maira | b5146 | Markt · kaufe b5146 | – | buch b5146 |

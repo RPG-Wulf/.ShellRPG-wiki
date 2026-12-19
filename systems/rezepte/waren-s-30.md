@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Sternschleuder aus Eisen · Tiefenkrone bis Stollenwacht · Rüstung von Sanna am Kupferseil · Schild
+# Sternschleuder aus Eisen · Glimmforst bis Stollenwacht · Rüstung von Pelka der Farnschreiberin · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Sternschleuder aus Eisen · Glimmforst | weapon-sternschleuder-iron-ore-glimmforst | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Glimmforst | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-glimmforst |
+| Sternschleuder aus Eisen · Harzwacht | weapon-sternschleuder-iron-ore-harzwacht | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Harzwacht | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-harzwacht |
+| Sternschleuder aus Eisen · Raukamm | weapon-sternschleuder-iron-ore-raukamm | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Raukamm | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-raukamm |
+| Sternschleuder aus Eisen · Silberfurt | weapon-sternschleuder-iron-ore-silberfurt | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Silberfurt | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-silberfurt |
 | Sternschleuder aus Eisen · Tiefenkrone | weapon-sternschleuder-iron-ore-tiefenkrone | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Tiefenkrone | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-tiefenkrone |
 | Sternschleuder aus Feuerstein · Glimmforst | weapon-sternschleuder-flint-nodule-glimmforst | 1 × Riemenband, 1 × Faserstrang, 1 × Feuerstein → 1 × Sternschleuder aus Feuerstein · Glimmforst | Textil und Leder · Seilerei · Stufe 1 | ausruesten weapon-sternschleuder-flint-nodule-glimmforst |
 | Sternschleuder aus Feuerstein · Harzwacht | weapon-sternschleuder-flint-nodule-harzwacht | 1 × Riemenband, 1 × Faserstrang, 1 × Feuerstein → 1 × Sternschleuder aus Feuerstein · Harzwacht | Textil und Leder · Seilerei · Stufe 1 | ausruesten weapon-sternschleuder-flint-nodule-harzwacht |
@@ -101,7 +105,3 @@
 | Stollenwacht · Rüstung von Orev der Kartenweber · Schild | legend-armor-stollenwacht-orev-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-stollenwacht-orev-offhand |
 | Stollenwacht · Rüstung von Pelka der Farnschreiberin · Bruststück | legend-armor-stollenwacht-pelka-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-stollenwacht-pelka-armor |
 | Stollenwacht · Rüstung von Pelka der Farnschreiberin · Schild | legend-armor-stollenwacht-pelka-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-stollenwacht-pelka-offhand |
-| Stollenwacht · Rüstung von Rulgar aus dem Schattenzug · Bruststück | legend-armor-stollenwacht-rulgar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-stollenwacht-rulgar-armor |
-| Stollenwacht · Rüstung von Rulgar aus dem Schattenzug · Schild | legend-armor-stollenwacht-rulgar-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-stollenwacht-rulgar-offhand |
-| Stollenwacht · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-stollenwacht-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-stollenwacht-sanna-armor |
-| Stollenwacht · Rüstung von Sanna am Kupferseil · Schild | legend-armor-stollenwacht-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-stollenwacht-sanna-offhand |

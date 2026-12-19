@@ -1,20 +1,20 @@
-# Pangae spielen · v0.34.0
+# Pangae spielen · v0.35.0
 
-**Entwicklungsstand.** Diese Anleitung beschreibt v0.34.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
+**Entwicklungsstand.** Diese Anleitung beschreibt v0.35.0. Prüfe die Versionsangabe deiner Spielwelt. Auf älteren Servern fehlen einige der folgenden Befehle. Die Befehle gelten auch in der englischen Oberfläche.
 
 [Figur](#deine-figur) · [Infektion](#die-ersten-24-stunden) · [Gerüchte](#gerüchte-häuser-und-aufträge) · [Schutz](#körper-und-schutz) · [Terminal](#die-kurzen-wege-im-terminal) · [Landschaft](#gaias-gleichgewicht) · [Küsten](#vier-kontinente-und-acht-häfen) · [Luftwege und Inseln](#luftwege-und-inseln) · [Weiler](#vom-lager-zum-königreich) · [Werkstatt](#vom-erz-zur-ausrüstung) · [Siedlungslager](#wenn-das-gepäck-voll-ist) · [Schafzucht](#werkzeuge-und-tierzucht) · [Identitäten](#häute-und-identitäten) · [Wein](#ernte-und-brauerei) · [Forschung](#verschollene-reiche) · [Rituale](#die-anderwelt)
 
 ## Deine Figur
 
-Wähle Volk, Herkunft und Gesicht. Probiere danach die für dieses Gesicht gezeichneten Frisuren. Der Irokese ist für alle 120 menschlichen Gesichter und die ersten vier Orkgesichter je Geschlecht vorhanden. Andere Gesichter haben eigene Varianten oder ihre natürliche Kontur. Eine Glatze steht nicht zur Wahl. Bei färbbarem Haar gibt es Schwarz, Dunkelbraun, Blond, Kupferrot und Grau. Bart und Haupthaar bekommen denselben Farbton. Später geht zum Beispiel `haarfarbe copper`. Fell, Hörner und Schuppen behalten ihre Form.
+Wähle Volk, Herkunft und Gesicht. Probiere danach die für dieses Gesicht gezeichneten Frisuren. Alle 120 menschlichen Gesichter sind 20 bis 30 Jahre alt. Jedes besitzt sechs vollständige Ansichten. Orks, Blutorks und Katzenwesen haben ebenfalls je einen eigenen Irokesen. Ältere Menschen triffst du im Handel. Mit `herkunft` liest du die Geschichte deiner Heimat nach. Andere Gesichter haben eigene Varianten oder ihre natürliche Kontur. Eine Glatze steht nicht zur Wahl. Bei färbbarem Haar gibt es Schwarz, Dunkelbraun, Blond, Kupferrot und Grau. Bart und Haupthaar bekommen denselben Farbton. Später geht zum Beispiel `haarfarbe copper`. Fell, Hörner und Schuppen behalten ihre Form.
 
 Wähle Kampfklasse, Startberuf und bei Bedarf einen Bund. 25 Völker stehen zur Wahl. Antiker und Hautwechsler bleiben Figuren der Spielwelt. `fraktionen alle` listet die Bünde auf. Mit `fraktionen wolfsmeisterei` liest du die Geschichte eines Bundes. `fraktion dienst` kostet je nach Auftrag zwei Nahrung, Holz oder Stein. Frühestens 144 Welttakte später kannst du wieder dienen. Dein Ruf beim Bund steigt, ein benannter Gegenbund reagiert ablehnend. Ein Saatdienst verbessert den Boden um sechs Punkte, ein Kahlschlag schwächt ihn ebenso stark. Im Umland wird darüber gesprochen.
 
 | Heimat | Porträtreihe | An der Küste |
 | --- | --- | --- |
-| Isenmark | Eidfjorde | Die Lotsen vom Frostkai hören Wasser unter der alten Passstraße. |
-| Dornwold | Thalven | Die Seiler versetzen ihre Pfähle jedes Jahr landeinwärts. |
-| Sonnenried | Sahrava | Kähne bringen das Zuckerrohr durch die neuen Kanäle. |
+| Isenmark | Eidfjorde | Drei Schläge unter dem Eis verhindern eine Erbteilung am Frostkai. |
+| Dornwold | Thalven | Bei Ebbe führt der alte Gerichtsweg zur versunkenen Stadt Unterweid. |
+| Sonnenried | Sahrava | Die Gärten von Sahrava wandern mit den Familien vor dem Salz ins Inland. |
 | Ardenor | Lianshu, Karschan oder Qasira | Zwischen Flussgärten, Gebirgspass und Karawanenwegen liegen zwei große Umschlagplätze. |
 
 Die sechs menschlichen Reihen haben eigene Gesichter und Farbpaletten. Für Orks gibt es Grün- und Blautöne, für Blutorks Rottöne, für Dunkelelfen und dämonische Wirte Mitternachtsblau. Ein spielbarer Dämon erwacht an einem freien Beschwörungsort unter Tage. Ein im Ritual gerufener Dämon hat als eigenständige Figur einen Wirt. Für die spätere Vampyrgestalt wählst du einen fahlblauen Ton.
@@ -32,6 +32,60 @@ Jedes **+** gibt genau einen der 18 Startpunkte an den gewählten Wert. Vor dem 
 | Alchemist | `sammeln herb` | 2 Kräuter |
 
 `berufe` zeigt die Auswahl. Mit `beruf bauer` wechselst du den Beruf. Die Kampfklasse bleibt erhalten. Bildhauer, Wachszieher und andere Spezialisten kannst du später im Weiler beschäftigen. Für ein Rezept zählen seine Zutaten, Werkzeuge, der Betriebsort und gegebenenfalls das erlernte Wissen.
+
+## Sprachen und Reiche
+
+Eine Händlerin zeigt dir auf der Karte Kerven. Ihr Großvater nennt die Stadt **Die Hallen der Heimkehr**. An ihrem Tor steht **Khervad**. Mit `ort Khervad` siehst du die drei Namen, die Schrift der Urvân und die Lage im Berg **Gorath**. `gehe zu Kerven` und `gehe zu Die Hallen der Heimkehr` führen an dasselbe Tor. Auch die Angabe der Ebene ist bei Doppelorten möglich.
+
+**Vardûr** ist das Reich, das sieben Familien während der Verbannung gründeten. Der Rat tagt bis heute am Ort der ersten Wahl. `ort Vardûr` und `gehe zu Tiefenkrone` zeigen dir den anderen Sitz. `sage vardur` erzählt, was nach der Heimkehr geschah. `sage silber` führt zu Savas Entdeckung. `sage veyr` erzählt, weshalb ein Turm schwieg.
+
+- Unter `y` im Terminal oder **Aktionen** im Browser findest du Sprache und Schrift. `sprachen` listet die 27 Völker und die gemeinsame Sprache von Fünfklang auf. `reiche` zeigt die 28 Reiche aus deiner Sicht. Mit `reiche elf` wechselst du für die Abfrage die Sprache. Alle 784 Reichsnamen bezeichnen Reiseziele auf dem großen Atlas. 838 NPC-Orte tragen jeweils Eigenname, Reisename und Chroniknamen.
+- `sprache schlangenwesen`, `alphabet zwerg` und `lexikon elf` zeigen Satzbau, Schriftzeichen und Wörter. `schrift zwerg Khervad` schreibt einen Namen. Die Umschrift steht darüber. Die Handschriften werden im Terminal mit Punktzeichen dargestellt.
+- `sprich zwerg heute ich suche Wasser` bildet einen Satz. Probiere auch `sprich elf wir bringen nicht Brot`. Ein Verb und ein Hauptwort genügen. `wir`, `heute`, `nicht` und `mehrere` ändern Person, Satzfolge, Verneinung oder Zahl. Das Wörterbuch ist auf diese Reisesätze beschränkt.
+- Die **Sssrathi** haben sich selbst so genannt. Das Zischen setzt jedes Wort ein, auch einen fremden Reichsnamen. Für `Sss` gibt es ein eigenes Zeichen. `stimme Sssrathi Ich suche Wasser` gibt die Gemeinsprache als „Sssich Sssuche Ssswasser“ wieder. Die Antwortoptionen bleiben in der gewohnten Schreibweise.
+
+## Kampf und Jagdorden
+
+`techniken` nennt den Befehl, die Kosten und die Wirkung. Im Terminal öffnet `c` den Kampf. Ein misslungener Versuch kostet seinen Einsatz. Warte die angezeigten Zwischenzüge ab. Mit `abwehr` kannst du dich auch ohne Munition schützen.
+
+| Klasse | Besonderheit |
+| --- | --- |
+| Ritter | Nur Menschen. Bollwerk profitiert vom Schild, Lanzenstoß von gegnerischer Deckung. |
+| Paladin | Nur Menschen. Lichturteil trifft Unheilige härter. Handauflegen gibt bis zu zwölf LP zurück. |
+| Illusionist | Nur Menschen. `zaubern spiegelbild` kann die nächste Antwort abfangen. Lockruf schwächt zwei Angriffe. Scheinlücke erleichtert den nächsten Angriff und Nebelpfad die Flucht. Ein W20 prüft die Täuschung mit 15–75 % Chance. Misstrauen, Erfahrung und die Art des Gegners beeinflussen sie. |
+| Beschwörer | Nur Menschen. Ein Glutfalke versucht zwei Angriffe mit je 60 % Chance. Ein Felsgeist schützt zwei Züge. Nur ein Geist zur Zeit. |
+| Bogenschütze | Alle spielbaren Völker. Sehnenzug erhöht Kraft und Genauigkeit. Streifschuss schwächt bei einem Treffer den Gegenschlag. Elfen und Dryaden erhalten mit Pfeilen +2 Schaden. |
+| Armbrustschütze | Nur Menschen spezialisieren sich. Panzerfuge umgeht bis zu fünf Rüstungspunkte. Nach einem Schuss brauchst du einen Zwischenzug. Nutze Abwehr oder Spannhebel. |
+| Berserker | Nur Orks. Blutsturm erhöht auch die Kraft der gegnerischen Antwort. |
+
+`ausruesten silber-pfeil` lädt einen Bogen, `ausruesten silber-bolzen` eine Armbrust. Jeder Schuss verbraucht ein passendes Geschoss, auch bei einem Fehlschuss. Silber stärkt den jeweiligen Waffenteil gegen Werwölfe um 50 % und gegen Untote einschließlich Vampyren um 25 %. `kette silberwacht` zeigt die zwergische Mechanik. Die Sperrklinke am Schmuckplatz mindert unheilige Angriffe. Diese Technik bleibt bei den Urvân.
+
+| Variante für Pfeile und Bolzen | Wirkung |
+| --- | --- |
+| `breit-pfeil` | +3 bei Rüstung 0–2 |
+| `dorn-bolzen` | Ab Rüstung 3 sinkt die Schwierigkeit um 3 |
+| `gift-pfeil` | Schattenharz kostet Lebende zwei Runden je 2 LP. Gleiche Wirkung stapelt sich nicht. |
+| `magischer-bolzen` | +4 gegen Vampyre und Werwölfe |
+| `geweihter-pfeil` | +5 gegen Vampyre und Dämonen |
+
+Die Vampyrjäger und die Wolfsmeisterei stellen die geweihten Stücke her. `werk kirche priester` versorgt ein menschliches Hauptquartier mit Weihwasser. In einer errichteten Abtei, einem Kloster oder einer Kathedrale funktionieren `werk abtei`, `werk kloster` und `werk kathedrale`. `kette geweihter-harnisch` zeigt Futter, Gurte, Riemen und Platten. Die beiden Orden verkaufen auch das geweihte Schwert und Geschosse. Besuche den Markt in einer bewohnten Siedlung oder in Tiefenkrone. `orden handel` zeigt die Preise. `orden kaufen geweihter-bolzen wolfsmeisterei` kauft drei Stück. Je Orden, Markt und Ware sind drei Lose in 24 Welttakten erhältlich.
+
+## Landesküchen und Krankheiten
+
+`gerichte alle` zeigt 25 Küchen, `gerichte zwerg` den Gerstenkessel. Prüfe `kette fehlt gericht-zwerg`. Mit einer Küche und der eigenen Tradition oder drei Ruf kochst du mit `kochen gericht-zwerg`. `essen gericht-zwerg` stillt Hunger und gibt bei Bedarf LP und Ausdauer. `pflanzenwissen` erklärt die Ausschlüsse. Die erfundene Nachtglut vertragen nur Dämonen. Für andere Figuren hält eine Warnung den Verzehr an. `essen gericht-daemon trotzdem` vergiftet die Figur. `schutz gift` benötigt die Gegentinktur.
+
+`zustand` zeigt Ursache, Restdauer und betroffene Probe. Beschwerden beginnen drei persönliche Takte nach einer Ansteckung. Der Abzug beträgt zwei Punkte bei der passenden Probe. `medizin` verbraucht einen Lindertrank und halbiert den Abzug für zwölf Takte. Mehrere Dosen addieren sich nicht. Akute Beschwerden klingen ab. `rasten` verkürzt ihre Dauer. Ein unpassendes Heilmittel bleibt im Gepäck.
+
+| Erkrankung | Auslöser | Betroffene Probe und Hilfe |
+| --- | --- | --- |
+| Halsinfekt | Husten am gemeinsamen Tisch einer Dorftaverne | Redegewandheit, 15 Takte |
+| Wundinfekt | Mit offener Wunde beim Abbau gearbeitet | Stärke, 18 Takte |
+| Glashusten | Wiederholter Abbau unter Tage ohne Grubentuch | Ausdauer, chronisch bis `heilen glasbalsam` |
+| Schilffieber | Wiederholt Reusen ohne Mückenschleier geleert | Geschicklichkeit, chronisch bis `heilen schilfsud` |
+
+Vor Glashusten und Schilffieber warnen zwei Begegnungen. Trage den Schutz im Gepäck oder raste vor dem nächsten Versuch. Beide Heilmittel sowie Lindertrank und Tau der Namenlosen findest du auch bei den Jagdorden.
+
+**Veyrs letzter Eid** ist die Klinge des Risswirts. Dringt ihr Gift beim Treffer durch, bindet die **Bleischuld von Nhal** 30 Ausdauer. Auch nach dem Rasten bleibt die Grenze bei 70. Weitere Treffer erhöhen die Schuld nicht. `kette namenstau` führt zu Mondfarn, Quarz, Honig und Wasser. `heilen namenstau` löst den chronischen Fluch. Danach kannst du dich wieder bis 100 erholen.
 
 ## Die ersten 24 Stunden
 
@@ -244,7 +298,7 @@ Ohne eigenen Sitz kannst du Lieferungen unterwegs abholen. Nach der Gründung ka
 
 1. Errichte `gebiet bau brauerei`. Jede Stadtbrauerei trägt den Namen ihres Sitzes. `rezepte brauerei` zeigt die eigene Rezeptgruppe. Ein Küchenauftrag verarbeitet kein Braurezept.
 2. Plane `kette fehlt urkunde-zwergenmet`. Im Skriptorium werden Papier, Ruß, Schreibgummi und Bienenwachs mit Feder, Tintenfass, Mörser und Stempel zur gesiegelten Urkunde. `brauerei sockeln zwergenmet` setzt sie ein. Ein Wechsel gibt die bisherige Urkunde zurück. `brauerei entsockeln` leert den Sockel.
-3. `brauen zwergenmet` braucht drei Honig, zwei Wasser, ein Gerstenmalz, eine Hefe und eine Glasflasche. Brau- und Gärfass bleiben erhalten. Nur wenn dein Sitz Eisenberg heißt und du dort dieses Rezept verwendest, entsteht **Eisenbergs Zwergenmet**. So ergeben sich in Raukamm **Raukammer Malzbier** und in Bruchtal **Bruchtals Hopfenbier**, jeweils erst nach dem entsprechenden Sud. Die Beispielsorte ist keine Vorgabe für den Ort.
+3. `brauen zwergenmet` braucht drei Honig, zwei Wasser, ein Gerstenmalz, eine Hefe und eine Glasflasche. Brau- und Gärfass bleiben erhalten. Nur wenn dein Sitz Khervad heißt und du dort dieses Rezept verwendest, entsteht **Khervads Zwergenmet**. So ergeben sich in Raukamm **Raukammer Malzbier** und in Bruchtal **Bruchtals Hopfenbier**, jeweils erst nach dem entsprechenden Sud. Die Beispielsorte ist keine Vorgabe für den Ort.
 4. `hof saeen gerste` und `brauerei maelzen` liefern Malz. Stelle mit Mühlstein, Maischbottich und Läuterbottich Schrot, Maische und Würze her. Treber wird Schaffutter oder Brot. `hof saeen hopfen` liefert Dolden. `brauerei brauen` beauftragt den Hof mit der gesockelten Sorte. Für Auenbier gilt `brauerei sockeln field-beer`.
 5. `gebiet bau abtei` errichtet ein Ordenshaus mit eigener Klosterbrauerei. Es trägt den Namen eines Schutzpatrons und einen Ortsbeinamen. `abtei sockeln abteibier` verlangt die eigene Urkunde im Gepäck. `abtei herstellen abteibier` benötigt Gerstenmalz, Wasser, Hopfen, Klosterhefe, Flasche und beide Fässer. Der städtische Sockel bleibt frei für eine andere Sorte.
 

@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Paktkohle bis Panzertunika aus Schiefer · Silberfurt
+# Paktkohle bis Panzertunika aus Schiefer · Raukamm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -9,11 +9,13 @@
 | Paktspieß | glutpakt-paktspiess | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Paktspieß | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei glutpakt | ausruesten glutpakt-paktspiess |
 | Pampelmuse | pampelmuse | ernte pampelmuse · Bauernhof | – | verbrauchen pampelmuse · Marmelade mit Pampelmuse, Pampelmuse-Wein |
 | Pampelmuse-Wein | wein-pampelmuse | 4 × Pampelmuse, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Pampelmuse-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-pampelmuse |
-| Panzerfutter | panzerfutter | 1 × Leinen, 1 × Wolle → 1 × Panzerfutter | Textil und Leder · Gerberei | Brustplatte aus Bronze · Aschensund, Brustplatte aus Bronze · Frostgrat, Brustplatte aus Bronze · Glimmforst · +356 weitere · verwendung panzerfutter |
+| Panzerbrecherbolzen | dorn-bolzen | 3 × Bolzen mit Eisenspitze, 1 × Eisenbarren → 3 × Panzerbrecherbolzen | Tischlerei · Pfeilmacherei | ausruesten dorn-bolzen |
+| Panzerbrecherpfeil | dorn-pfeil | 3 × Pfeil mit Eisenspitze, 1 × Eisenbarren → 3 × Panzerbrecherpfeil | Tischlerei · Pfeilmacherei | ausruesten dorn-pfeil |
+| Panzerfutter | panzerfutter | 1 × Leinen, 1 × Wolle → 1 × Panzerfutter | Textil und Leder · Gerberei | Brustplatte aus Bronze · Aschensund, Brustplatte aus Bronze · Frostgrat, Brustplatte aus Bronze · Glimmforst · +357 weitere · verwendung panzerfutter |
 | Panzerplatte aus Bronze | bronze-panzerplatte | 2 × Bronze → 1 × Panzerplatte aus Bronze | Schmiede · Plattnerei | Brustplatte aus Bronze · Aschensund, Brustplatte aus Bronze · Frostgrat, Brustplatte aus Bronze · Glimmforst · +8 weitere · verwendung bronze-panzerplatte |
 | Panzerplatte aus Dämonit | daemonit-panzerplatte | 2 × Dämonitbarren → 1 × Panzerplatte aus Dämonit | Schmiede · Plattnerei | Brustplatte aus Dämonit · Aschensund, Brustplatte aus Dämonit · Frostgrat, Brustplatte aus Dämonit · Glimmforst · +8 weitere · verwendung daemonit-panzerplatte |
 | Panzerplatte aus Ebenerz | ebenerz-panzerplatte | 2 × Ebenerz → 1 × Panzerplatte aus Ebenerz | Schmiede · Plattnerei | Brustplatte aus Ebenerz · Aschensund, Brustplatte aus Ebenerz · Frostgrat, Brustplatte aus Ebenerz · Glimmforst · +8 weitere · verwendung ebenerz-panzerplatte |
-| Panzerplatte aus Eisen | eisen-panzerplatte | 2 × Eisenbarren → 1 × Panzerplatte aus Eisen | Schmiede · Plattnerei | Brustplatte aus Eisen · Aschensund, Brustplatte aus Eisen · Frostgrat, Brustplatte aus Eisen · Glimmforst · +8 weitere · verwendung eisen-panzerplatte |
+| Panzerplatte aus Eisen | eisen-panzerplatte | 2 × Eisenbarren → 1 × Panzerplatte aus Eisen | Schmiede · Plattnerei | Brustplatte aus Eisen · Aschensund, Brustplatte aus Eisen · Frostgrat, Brustplatte aus Eisen · Glimmforst · +9 weitere · verwendung eisen-panzerplatte |
 | Panzerplatte aus Kupfer | kupfer-panzerplatte | 2 × Kupfer → 1 × Panzerplatte aus Kupfer | Schmiede · Plattnerei | Brustplatte aus Kupfer · Aschensund, Brustplatte aus Kupfer · Frostgrat, Brustplatte aus Kupfer · Glimmforst · +7 weitere · verwendung kupfer-panzerplatte |
 | Panzerplatte aus Mithril | mithril-panzerplatte | 2 × Mithrilbarren → 1 × Panzerplatte aus Mithril | Schmiede · Plattnerei | Brustplatte aus Mithril · Aschensund, Brustplatte aus Mithril · Frostgrat, Brustplatte aus Mithril · Glimmforst · +7 weitere · verwendung mithril-panzerplatte |
 | Panzerplatte aus Stahl | stahl-panzerplatte | 2 × Stahl → 1 × Panzerplatte aus Stahl | Schmiede · Plattnerei | Brustplatte aus Stahl · Aschensund, Brustplatte aus Stahl · Frostgrat, Brustplatte aus Stahl · Glimmforst · +8 weitere · verwendung stahl-panzerplatte |
@@ -103,5 +105,3 @@
 | Panzertunika aus Schiefer · Harzwacht | armor-panzertunika-slate-flake-harzwacht | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Harzwacht | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-harzwacht |
 | Panzertunika aus Schiefer · Quarzsteg | armor-panzertunika-slate-flake-quarzsteg | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Quarzsteg | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-quarzsteg |
 | Panzertunika aus Schiefer · Raukamm | armor-panzertunika-slate-flake-raukamm | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Raukamm | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-raukamm |
-| Panzertunika aus Schiefer · Schattentau | armor-panzertunika-slate-flake-schattentau | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Schattentau | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-schattentau |
-| Panzertunika aus Schiefer · Silberfurt | armor-panzertunika-slate-flake-silberfurt | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Silberfurt | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-silberfurt |

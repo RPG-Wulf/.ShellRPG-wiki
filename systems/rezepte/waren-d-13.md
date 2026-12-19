@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Die Salzstimme · Der Strom der Vergessenen bis Die verlorene Stunde auf den sieben Hügeln · Maira
+# Die Salzstimme · Der schlafende Wal bis Die verlorene Stunde auf den sieben Hügeln · Kelm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Die Salzstimme · Der schlafende Wal | b6206 | Markt · kaufe b6206 | – | buch b6206 |
 | Die Salzstimme · Der Strom der Vergessenen | b5706 | Markt · kaufe b5706 | – | buch b5706 |
 | Die Salzstimme · Der Takt der Flossen | b6006 | Markt · kaufe b6006 | – | buch b6006 |
 | Die Salzstimme · Die falsche Richtung | b5806 | Markt · kaufe b5806 | – | buch b5806 |
@@ -104,4 +105,3 @@
 | Die verlorene Stunde auf den sieben Hügeln · Arva | b5490 | Markt · kaufe b5490 | – | buch b5490 |
 | Die verlorene Stunde auf den sieben Hügeln · Edda | b5498 | Markt · kaufe b5498 | – | buch b5498 |
 | Die verlorene Stunde auf den sieben Hügeln · Kelm | b5491 | Markt · kaufe b5491 | – | buch b5491 |
-| Die verlorene Stunde auf den sieben Hügeln · Maira | b5496 | Markt · kaufe b5496 | – | buch b5496 |

@@ -91,7 +91,7 @@
 | Farnknotenwams | waldelf-farnknotenwams | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Farnknotenwams | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei waldelf | ausruesten waldelf-farnknotenwams |
 | Faserbrei | papierbrei | 1 × Sortierte Hadern, 2 × Brunnenwasser → 1 × Faserbrei | Skriptorium · Papiermühle · Werkzeug bleibt · Hadernstampfe | Feuchter Papierbogen |
 | Faserhanfstängel | hanfstaengel | hof saeen hanf · Bauernhof oder Hanfbauer | – | Gerösteter Faserhanf |
-| Faserstrang | faserstrang | 2 × Fasern → 2 × Faserstrang | Textil und Leder · Seilerei | Befiederung, Bogensehne, Sternschleuder aus Bronze · Glimmforst · +115 weitere · verwendung faserstrang |
+| Faserstrang | faserstrang | 2 × Fasern → 2 × Faserstrang | Textil und Leder · Seilerei | Befiederung, Bogensehne, Sternschleuder aus Bronze · Glimmforst · +49 weitere · verwendung faserstrang |
 | Fauchard · Bronzearbeiten | zeug-bronze-fauchard | 2 × Bronze, 1 × Holzstab → 1 × Fauchard · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-fauchard |
 | Fauchard · Eisenarbeiten | zeug-eisen-fauchard | 2 × Eisenbarren, 1 × Holzstab → 1 × Fauchard · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-fauchard |
 | Fauchard · Kupferarbeiten | zeug-kupfer-fauchard | 2 × Kupfer, 1 × Holzstab → 1 × Fauchard · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-fauchard |

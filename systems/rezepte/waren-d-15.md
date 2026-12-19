@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dreizack · Kupferarbeiten bis Dunstblaue Bruchtropfblüte · Gratkante
+# Dreizack · Eisenarbeiten bis Dunstblaue Bruchtropfblüte · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Dreizack · Eisenarbeiten | zeug-eisen-dreizack | 2 × Eisenbarren, 1 × Holzstab → 1 × Dreizack · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-dreizack |
 | Dreizack · Kupferarbeiten | zeug-kupfer-dreizack | 2 × Kupfer, 1 × Holzstab → 1 × Dreizack · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-dreizack |
 | Dreizack · Silberarbeiten | zeug-silber-dreizack | 2 × Silberbarren, 1 × Holzstab → 1 × Dreizack · Silberarbeiten | Schmiede | ausruesten zeug-silber-dreizack |
 | Dreizack · Stahlarbeiten | zeug-stahl-dreizack | 2 × Stahl, 1 × Holzstab → 1 × Dreizack · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-dreizack |
@@ -104,4 +105,3 @@
 | Dunstblaue Bruchtropfblüte · Aschensenke | plant-aschensenke-flower-tropf-dunstblau-bruch | pflücken plant-aschensenke-flower-tropf-dunstblau-bruch · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-dunstblau-bruch |
 | Dunstblaue Bruchtropfblüte · Auensaum | plant-auensaum-flower-tropf-dunstblau-bruch | pflücken plant-auensaum-flower-tropf-dunstblau-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-dunstblau-bruch |
 | Dunstblaue Bruchtropfblüte · Glimmhain | plant-glimmhain-flower-tropf-dunstblau-bruch | pflücken plant-glimmhain-flower-tropf-dunstblau-bruch · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-dunstblau-bruch |
-| Dunstblaue Bruchtropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-bruch | pflücken plant-gratkante-flower-tropf-dunstblau-bruch · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-bruch |

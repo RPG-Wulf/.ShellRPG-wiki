@@ -9,7 +9,7 @@
 | Hähnchenfleisch | huehnchen | Markt · kaufe huehnchen | – | verkaufe huehnchen · Hühnerbraten |
 | Häutungsperle | schlangenwesen-haeutungsperle | Auftrag · Pfand für Sssrathi | – | ausruesten schlangenwesen-haeutungsperle |
 | Hafergarbe | oat-sheaf | acker · Anbau, Verarbeitung oder Stall | – | acker hafer |
-| Haferkorn | oat-grain | acker · Anbau, Verarbeitung oder Stall | – | acker futter |
+| Haferkorn | oat-grain | acker · Anbau, Verarbeitung oder Stall | – | acker futter · Winterbrei aus Hovar |
 | Hagebutte | hagebutte | ernte hagebutte · Bauernhof | – | Gelee mit Hagebutte, Hagebuttenwein |
 | Hagebuttenwein | wein-hagebutte | 4 × Hagebutte, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Hagebuttenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-hagebutte |
 | Halfter | halfter | 2 × Riemenband, 1 × Leinengarn → 1 × Halfter | Textil und Leder | ausruesten halfter |

@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dach aus Flachsstroh bis Das fremde Ei · Der Takt der Flossen
+# Dach aus Flachsstroh bis Das fremde Ei · Der Strom der Vergessenen
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -79,6 +79,7 @@
 | Dao · Silberarbeiten | zeug-silber-dao | 2 × Silberbarren, 1 × Leder → 1 × Dao · Silberarbeiten | Schmiede | ausruesten zeug-silber-dao |
 | Dao · Stahlarbeiten | zeug-stahl-dao | 2 × Stahl, 1 × Leder → 1 × Dao · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-dao |
 | Dao · Titanarbeiten | zeug-titan-dao | 2 × Titanbarren, 1 × Leder → 1 × Dao · Titanarbeiten | Schmiede | ausruesten zeug-titan-dao |
+| Daras gedeckter Auflauf | gericht-hoger | 1 × Schweinefleisch, 1 × Hofkäse, 1 × Ofenbrot, 1 × Rüben, 1 × Feuerholz → 1 × Daras gedeckter Auflauf | Küche · Tradition oder 3 Ruf bei hoger | verbrauchen gericht-hoger |
 | Das älteste Buch · Das Fenster nach morgen | b6199 | Markt · kaufe b6199 | – | buch b6199 |
 | Das älteste Buch · Der Prozess der Berge | b5799 | Markt · kaufe b5799 | – | buch b5799 |
 | Das älteste Buch · Der Schlaf des Riesen | b6499 | Markt · kaufe b6499 | – | buch b6499 |
@@ -104,4 +105,3 @@
 | Das fremde Ei · Der Knoten im Strom | b6166 | Markt · kaufe b6166 | – | buch b6166 |
 | Das fremde Ei · Der schlafende Wal | b6466 | Markt · kaufe b6466 | – | buch b6466 |
 | Das fremde Ei · Der Strom der Vergessenen | b5966 | Markt · kaufe b5966 | – | buch b5966 |
-| Das fremde Ei · Der Takt der Flossen | b6266 | Markt · kaufe b6266 | – | buch b6266 |

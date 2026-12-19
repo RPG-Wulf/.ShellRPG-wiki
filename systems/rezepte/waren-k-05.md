@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Küstenbogen aus Bronze · Tiefenkrone bis Küstenfrachter · Menschen · Eisspant
+# Küstenbogen aus Bronze · Raukamm bis Küstenfrachter · Leersaum · Schutzplanken
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Küstenbogen aus Bronze · Raukamm | weapon-kuestenbogen-bronze-ingot-raukamm | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Raukamm | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-raukamm |
+| Küstenbogen aus Bronze · Silberfurt | weapon-kuestenbogen-bronze-ingot-silberfurt | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Silberfurt | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-silberfurt |
 | Küstenbogen aus Bronze · Tiefenkrone | weapon-kuestenbogen-bronze-ingot-tiefenkrone | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Tiefenkrone | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-tiefenkrone |
 | Küstenbogen aus Dämonit · Glimmforst | weapon-kuestenbogen-demonite-ingot-glimmforst | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Glimmforst | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-glimmforst |
 | Küstenbogen aus Dämonit · Harzwacht | weapon-kuestenbogen-demonite-ingot-harzwacht | 1 × Bogenrohling, 1 × Bogensehne, 1 × Dämonitbarren → 1 × Küstenbogen aus Dämonit · Harzwacht | Tischlerei · Bognerei · Stufe 8 | ausruesten weapon-kuestenbogen-demonite-ingot-harzwacht |
@@ -103,5 +105,3 @@
 | Küstenfrachter · Kristallsieche · Starktakelung | ship-faction-kristallsieche-segler | 18 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Kristallsieche · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-kristallsieche-segler |
 | Küstenfrachter · Kronenweihe · Eisspant | ship-faction-kronenweihe-segler | 18 × Brett, 6 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Kronenweihe · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-kronenweihe-segler |
 | Küstenfrachter · Leersaum · Schutzplanken | ship-faction-leersaum-segler | 19 × Brett, 5 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Leersaum · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leersaum-segler |
-| Küstenfrachter · Linsenkapitel · Breitsegel | ship-faction-linsenkapitel-segler | 18 × Brett, 5 × Balken, 7 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Linsenkapitel · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-linsenkapitel-segler |
-| Küstenfrachter · Menschen · Eisspant | ship-race-human-segler | 18 × Brett, 6 × Balken, 6 × Leinen, 3 × Schiffsnieten, 3 × Hanf- und Flachstau, 2 × Holzteer → 1 × Küstenfrachter · Menschen · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-human-segler |

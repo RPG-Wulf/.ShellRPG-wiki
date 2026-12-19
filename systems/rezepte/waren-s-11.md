@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Salzweiße Tauringfarn · Auensaum bis Schieferfarbener Umhang
+# Salzweiße Tauringfarn · Auensaum bis Schiefer
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -71,6 +71,7 @@
 | Saumschuppenhemd | blutork-saumschuppenhemd | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Saumschuppenhemd | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei blutork | ausruesten blutork-saumschuppenhemd |
 | Savannen Guave | savannen-guave | ernte savannen-guave · Bauernhof | – | verbrauchen savannen-guave · Fruchtkaltschale mit Savannen Guave, Savannen Guave-Wein |
 | Savannen Guave-Wein | wein-savannen-guave | 4 × Savannen Guave, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Savannen Guave-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-savannen-guave |
+| Savas Silberwacht | silberwacht | 2 × Zahnrad, 1 × Silberbarren, 1 × Quarz → 1 × Savas Silberwacht | Mechanik · Schmiede · Volk zwerg | ausruesten silberwacht |
 | Sax · Bronzearbeiten | zeug-bronze-sax | 1 × Bronze, 1 × Leder → 1 × Sax · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-sax |
 | Sax · Eisenarbeiten | zeug-eisen-sax | 1 × Eisenbarren, 1 × Leder → 1 × Sax · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-sax |
 | Sax · Kupferarbeiten | zeug-kupfer-sax | 1 × Kupfer, 1 × Leder → 1 × Sax · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-sax |
@@ -83,7 +84,7 @@
 | Schädel | schaedel | Knochenwälzer | – | Schädelbecher, Schädelkrug |
 | Schädelbecher | schaedelbecher | 1 × Schädel → 1 × Schädelbecher | Tischlerei | Auenbier im Schädelbecher |
 | Schädelkrug | schaedelkrug | 2 × Schädel → 1 × Schädelkrug | Tischlerei | Auenbier im Schädelbecher |
-| Schaffleisch | mutton | hof · Tierhaltung, Felder oder Betrieb | – | Hammelbraten |
+| Schaffleisch | mutton | hof · Tierhaltung, Felder oder Betrieb | – | Ishas rote Schale, Aras Lammfladen, Rauchpfanne von Haurn · +2 weitere · verwendung mutton |
 | Schafgarbe | schafgarbe | pflücken schafgarbe · grassland, steppe · fruehling, sommer | Stufe 1 | verbrauchen schafgarbe · Heiltrank, Wiesenbalsam |
 | Schafmischfutter | zuchtfutter | 1 × Biertreber, 2 × Gerste → 3 × Schafmischfutter | Küche · Bauernhof | hof wildschaf zucht · eine Portion pro Generation |
 | Schafschere | schafschere | 1 × Stahl → 1 × Schafschere · auch Markt · kaufe schafschere | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | hof scheren |
@@ -95,6 +96,7 @@
 | Schaftbeschlag aus Mithril | mithril-schaftbeschlag | 1 × Mithrilbarren → 2 × Schaftbeschlag aus Mithril | Schmiede | Bogenkeule aus Mithril · Glimmforst, Bogenkeule aus Mithril · Harzwacht, Bogenkeule aus Mithril · Raukamm · +7 weitere · verwendung mithril-schaftbeschlag |
 | Schaftbeschlag aus Stahl | stahl-schaftbeschlag | 1 × Stahl → 2 × Schaftbeschlag aus Stahl | Schmiede | Bogenkeule aus Stahl · Glimmforst, Bogenkeule aus Stahl · Harzwacht, Bogenkeule aus Stahl · Raukamm · +7 weitere · verwendung stahl-schaftbeschlag |
 | Schafwolle | sheep-wool | Schäferei · Schäfer, Heu und Wasser → hof scheren mit Schafschere · alternativ kaufe sheep-wool | – | verkaufe sheep-wool · Aschenwams der Ruinenleser, Namensmantel der Überlebenden, Mithrilringhemd der Tiefenkrone · +3 weitere · verwendung sheep-wool |
+| Schattenharz aus dem Riss | schattenharz | 1 × Ascherisssplitter, 1 × Baumharz → 1 × Schattenharz aus dem Riss | Alchemie | Giftbolzen, Giftpfeil |
 | Schattenkoje | shade-bunk | 4 × Brett, 2 × Wolle → 1 × Schattenkoje · auch Markt · kaufe shade-bunk | Tischlerei | gebiet moeblieren shade-bunk |
 | Schattenmorelle | schattenmorelle | ernte schattenmorelle · Bauernhof | – | verbrauchen schattenmorelle · Mus mit Schattenmorelle, Schattenmorelle-Wein |
 | Schattenmorelle-Wein | wein-schattenmorelle | 4 × Schattenmorelle, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Schattenmorelle-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-schattenmorelle |
@@ -103,5 +105,3 @@
 | Schichtmaß | schichtmasse | 1 × Weiße Tafel, 1 × Holzstab, 1 × Kupferniete → 1 × Schichtmaß | Mechanik | Grubenwinde |
 | Schichtschal | tiefenschmiede-schichtschal | Auftrag · Stimmen aus Tiefenschmiede | – | ausruesten tiefenschmiede-schichtschal |
 | Schiefer | slate-flake | 2 × Stein, 1 × Felsbrocken → 2 × Schiefer | Steinmetz und Schliff | Brustplatte aus Schiefer · Aschensund, Brustplatte aus Schiefer · Frostgrat, Brustplatte aus Schiefer · Glimmforst · +200 weitere · verwendung slate-flake |
-| Schieferbeil | slate-hatchet | 2 × Schiefer, 1 × Holzbündel → 1 × Schieferbeil | Steinmetz und Schliff | ausruesten slate-hatchet |
-| Schieferfarbener Umhang | dunkelelf-schieferfarbener-umhang | Auftrag · Stimmen aus Dunkelelfen | – | ausruesten dunkelelf-schieferfarbener-umhang |

@@ -3,115 +3,117 @@
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
+[Sprachen, Schriften und Ortsnamen](sprachen.md)
+
 ## 27 Völker
 
 ### Menschen · spielbar
 
-Am Pegel leiht jede Familie der Fähre ein Brett. In der großen Flut hielt das Boot, der Steg riss ab. Heute streiten Schiffer und Rat, wem die Häuser auf dem abgetrennten Ufer gehören.
+Avarren · Die Rückkehr der Vielen Die sechs Länder zählen ihre Jahre seit der Nacht, in der Adela vor ihren beiden Töchtern die Krone zerbrach. Beide Königinnen zogen mit einer Hälfte ins Exil. In Orvelis verbarg ein Bäcker den jüngsten Sohn. Noch heute darf ein Findelkind den Rat einmal im Jahr um die Herkunft seiner Eltern bitten. Der Rat muss öffentlich antworten. Hauptstadt · Orvelis · Orwell · Hof der geteilten Krone
 
 ### Zwerge · spielbar
 
-Unter der Tiefenkrone zählt jeder Hammerschlag als Gebet. Gesellen dürfen die eigene Hand verleihen. Wer das Maß einer Mithrilfuge über die Schwelle trägt, verliert seinen Sitz am Ahnenfeuer.
+Urvân · Die Lehre von Irdas zweitem Werk Sieben Familien verließen den Berg Gorath schon vor dem Fall von Veyr. Im Exil gründeten sie das Reich Vardûr. Als ihre Enkel zurückkehrten, lebten in den alten Hallen die Kinder jener, die am verschütteten Tor zurückgeblieben waren. Sie hatten sich längst eine Königin gewählt. In Khervad stehen bis heute zwei Sitze auf gleicher Höhe. Die Urvân glauben, Irda habe die Welt unfertig hinterlassen. Wer eine Entdeckung so genau festhält, dass ein Fremder den Fehler darin finden kann, setzt ihr Werk fort. Hauptstadt · Khervad · Kerven · Die Hallen der Heimkehr
 
 ### Orks · spielbar
 
-Einst erhielten selbst Besiegte einen Platz am Ratstisch. Die Herren der Tiefe nannten die Orks missraten und boten ihnen Rang durch Unterwerfung. Heute beschämt der leere Stuhl der Verschleppten jeden Rat.
+Urshai · Die Zeugen von Ara Aras ältester Sohn nahm die Hilfe eines Fremden an, der vor dem ganzen Rat sein Gesicht verhöhnt hatte. Er wollte seine Schönheit durch Siege beweisen. Nun bestellen Gefangene aus den Menschenlanden seine Felder. Seine Schwester Shur hat die Namen der Gefangenen in die Ahnentafel geschnitten. Wer sie auslöscht, tilgt auch den Anspruch des Königs. Hauptstadt · Ushvar · Uschwar · Der unbesetzte Hochsitz
 
 ### Blutorks · spielbar
 
-Im Rotgras wird das Gastrecht mit der ersten Schale Wasser besiegelt. Seit die Tränken wandern, führen zwei Geschwister die Karawanen auf getrennten Routen. Nur eines kehrt mit vollen Krügen heim.
+Eshkar · Die Klage der ersten Mutter Isha erkaufte den Frieden mit ihrem einzigen Kind. In den Liedern der Sieger starb es als Geisel. Vor drei Sommern kam eine alte Frau mit Ishas Stimme ins Lager und bat um Asyl. Der Fürst schickte seine Wache, die Sängerinnen öffneten ihre Zelte. Seitdem endet jede Totenklage mit einer Frage. Hauptstadt · Rhazuun · Rasun · Der rote Hof von Isha
 
 ### Amazonen · spielbar
 
-Die erste Fährfrau zog ihr Boot durch den Fluss, als die Brücke barst. Ihre Töchter bewahren die Namen der Geretteten in Glocken. Jede neue Furt darf eine davon beanspruchen.
+Oryaden · Selias dritte Geburt Die Richterin Selia gebar zwei Kinder und nahm die Tochter ihrer Feindin als Dritte an. In den Streit um ihr Erbe zogen alle drei mit eigenen Heeren. Auf dem Schlachtfeld erkannten ihre Söhne einander an demselben Wiegenlied. In Orythé kann seither auch gewählte Verwandtschaft ein Heer zum Stillstand zwingen. Hauptstadt · Orythé · Orith · Die Stadt der Schwestern
 
 ### Balrogs · spielbar
 
-Die alten Schmelzer trugen Glut von Herd zu Herd. Mit der ersten kalten Nacht wurde Atemluft kostbar. Noch heute ist ein leerer Kessel am Tor ein Angebot für Schutzsuchende.
+Vorrûn · Das Gedächtnis von Eruun Eruun ließ seinen Leib im erstarrenden Strom zurück, damit die Flüchtlinge ihn überqueren konnten. Noch heute zuckt der Weg unter ihren Schritten. Seine Kinder bitten um Erlaubnis, ihn zu wecken. Auf der anderen Seite der Schlucht hat sich ein ganzes Volk angesiedelt, das dann abgeschnitten wäre. Hauptstadt · Arghava · Argau · Die gläserne Umkehr
 
 ### Gnome · spielbar
 
-Als zwei Warnuhren zugleich die falsche Stunde schlugen, verdunkelte sich der Pilzmarkt. Die Lehrlinge vergleichen seither jede Messung mit dem Aufblühen eines lebenden Mooses.
+Ilviken · Die vier Leben der Evi Evi erkannte als Kind den Klang eines Hauses, das seit hundert Jahren begraben lag. Drei Familien begrüßten sie als heimgekehrte Großmutter. Sie nahm alle drei Erbschaften an und stiftete davon die erste Schule, in der Kinder vor Gericht gegen ihre Eltern aussagen lernen. Hauptstadt · Yllivik · Illwig · Sitz des jüngsten Rates
 
 ### Trolle · spielbar
 
-Unter jeder Brücke liegt der Name ihres Erbauers. Beim großen Bruch schwammen zwei Hälften in verschiedene Länder. Die Enkel begegnen sich einmal im Jahr und rechnen ihre Wegzölle gegeneinander auf.
+Gorren · Ulv und seine Gäste Als der Boden brach, schob Ulv seiner Schwester die letzte Schüssel über den Spalt. Heute liegt ein Meerarm zwischen ihren Nachkommen. Alle neun Jahre bewirten sie einander. Im letzten Herbst blieb die Fähre der Westfamilie aus, und auf dem leeren Ufer brannte ein fremdes Feuer. Hauptstadt · Torgul · Torgel · Die Stätte des langen Mahls
 
 ### Oger · spielbar
 
-In der Hungerszeit teilten fünf Höfe einen einzigen Kessel. Die Schöpferin maß mit der Hand des kleinsten Kindes. Heute gilt das Maß auch für reisende Fremde und bringt die Vorratsmeister in Bedrängnis.
+Omari · Die Einkehr der Alten Drei Winter lang fütterte Oma ein verwaistes Heer. Als dessen Feldherr sie zur Königin ausrufen ließ, teilte sie die Ländereien unter den Köchinnen auf. Auf dem ältesten Besitzbrief steht das Zeichen eines Jungen aus dem besiegten Heer. Seine Familie wartet noch auf ihren Anteil. Hauptstadt · Ommoro · Ommer · Die fünf Höfe des Sommers
 
 ### Goblins · spielbar
 
-Unter den Dielen des Marktes verläuft eine zweite Stadt aus Fluchtgängen. Der erste Ballon hob aus ihrem Schornstein ab. Seit dem Überfall am Damm verbergen Familien ihre Ankerseile vor der Wache.
+Vezzi · Das Gelächter der Zian Zian erwarb auf einer Versteigerung ihre eigene Geburtsurkunde und war damit laut Gesetz ihre Mutter. Ihr Prozess beendete die Erbschuld. Als ihr Enkel den ersten Ballonüberfall plante, kaufte er auch die Urkunden der Besatzung. Niemand weiß, in wessen Namen er sie heute verwahrt. Hauptstadt · Kezivet · Kesswet · Die Stadt der zweiten Geburt
 
 ### Hoglins · spielbar
 
-Die Kinder lernen zuerst den Zug der Luft an einer Borste zu lesen. Der zweite Atemzug gehört der nächsten Kammer. Wer einen Schacht verriegelt, muss vor allen Nachbarn aussagen.
+Orvai · Die Wanderschaft des Uru Uru brach den Winterzug ab, als das erste blinde Kind geboren wurde. Das Kind lernte die Stimmen von hundert Verwandten und diktierte ihre Geschichten. Eine davon beginnt jenseits der Berge, die in den heiligen Liedern als Anfang der Welt gelten. Hauptstadt · Hovar · Hower · Der erste Winterhof
 
 ### Hoger · spielbar
 
-Zwei Höfe teilen sich Wand und Last. Als die Erzpreise fielen, setzte ein Schuldner Blei in das Gegengewicht. Der schiefe Marktbogen blieb als Ort des jährlichen Waagengerichts stehen.
+Thruni · Das Haus beider Sonnen Im Dunkel unter Tage schworen die Verschütteten zwei Sonnen Treue, damit wenigstens eine sie hörte. Überlebt haben beide Gemeinden. Jetzt fordert jede den Tempelplatz. Die Steinmetzin Dara hat ihn so angelegt, dass dort nur zur Mittagsstunde ein einziger Schatten fällt. Hauptstadt · Thruvol · Truwel · Die Hauptstadt im Exil
 
 ### Katzenwesen · spielbar
 
-Die Flut trennte die Unterstadt vom Dachmarkt. Nima spannte das erste Seil zwischen zwei Schornsteinen. Auf den Dachwegen gilt ein Fellmantel als Grabraub. Die Frage nach freiem Geleit spaltet bis heute sechs Bünde.
+Sairi · Der Traum von Amaš Sairi, die einander im Traum begegnen, gelten vor dem Tempel als Zeugen. Als Nima von der offenen Tür zum ertrunkenen Viertel träumte, meldeten sich acht Fremde mit derselben Erinnerung. Einer beschrieb den Mann, der die Schleuse verriegelt hatte. Sein Gesicht schmückt die Münzen aller drei Häuser. Hauptstadt · Shaïrel · Scharel · Die neun Terrassen
 
 ### Fischwesen · spielbar
 
-Die Flut trug die Kinder zweier Mündungen in denselben Mangrovenhain. Sie erkannten einander an der Bindung ihrer Tanggewänder. Ein Chor entscheidet seither über die Öffnung der Dämme.
+Ailuun · Eala und die zweite Flut Als Eala den Menschen die Bucht überließ, lag der Ratssaal viele Speerlängen unter Wasser. Bei der letzten Ebbe spielten Kinder dort im Trockenen. Der Menschenfürst beansprucht den Boden. Seine älteste Tochter hat in der Halle den Eid der Ailuun gesprochen. Hauptstadt · Nauléi · Naul · Das versunkene Forum
 
 ### Sssrathi · spielbar
 
-Frühere Häute hängen versiegelt über dem Brunnen. Sie bezeugen das Wasserrecht einer Generation. Nach dem Salzeinbruch tauchte eine dritte Haut auf, deren Träger niemand kennt.
+Sssrathi · Die Erneuerungen Sssissehs Sssisseh ließ ihre erste Haut als Zeugin bei den Richtern zurück. Nun ist in einer versiegelten Kammer eine zweite mit demselben Muster aufgetaucht. Fünf Familien müssten ihr Land zurückgeben, wenn zwei Leben desselben Wesens gegeneinander aussagen dürfen. Hauptstadt · Sssarath · Sarath · Das Archiv der Lebenden
 
 ### Elfen · spielbar
 
-Einen Stamm zu fällen hieß früher, einen Gerichtstag einzuberufen. Im fehlenden Winter wuchs ein Ring über zwei Landgrenzen. Die Familien lesen denselben Baum heute in entgegengesetzter Richtung.
+Aelari · Die Wiederkehr Ialens Ialen versprach seinem sterblichen Bruder, am ersten Schnee zu ihm zurückzukehren. Die Ältesten ließen es ein Leben lang Sommer sein. Seitdem bringen Aelari ihren Toten eine Schale Schnee. In Ilarien steht vor dem Palast eine, die auch im Hochsommer gefroren bleibt. Hauptstadt · Ilarien · Ilar · Der Hof des fehlenden Winters
 
 ### Dunkelelfen · spielbar
 
-Die erste Laterne brannte sieben Nächte ohne Öl. Ihr Licht zeigte die Namen der Verschütteten im Quarz. Heute teilen sich die Nachfahren die Pflege der feuchten Lichtgärten.
+Nerathi · Neyas leere Seite Neya las die Namen der Verschütteten vor, bis die Lampen erloschen. Ihr jüngerer Bruder stand auf keiner Liste. Sie riss die letzte Seite heraus und grub weiter. Aus dem Gang, den sie öffnete, kommen jedes Jahr Besucher, die sie als Verräterin ehren. Hauptstadt · Nerathil · Nerath · Die Nacht der tausend Fenster
 
 ### Hochelfen · spielbar
 
-Ein Vertrag ist erst gültig, wenn der Schatten des Siegels auf die zweite Stufe fällt. Seit der Sternwanderung erreicht er sie zu früh. Ganze Erbschaften warten auf ein neues Maß der Zeit.
+Selyren · Die Gnade der Ilaya Ilaya erließ den besiegten Städten ihren Tribut. Als die Gläubiger kamen, verkaufte sie die Türen ihres Palastes. Seither steht jedem Bittsteller der Weg bis zum Thron offen. Inzwischen liegen drei Generationen von Anträgen in den Räumen davor. Hauptstadt · Aurelith · Aurel · Der Palast ohne Schwelle
 
 ### Waldelfen · spielbar
 
-Zwischen zwei Lichtungen leitet ein grüner Saum die Wanderer. Der Saum wuchs über eine versunkene Heerstraße. Wer dort einen Ast bricht, hört noch manchmal das Rollen der Wagen.
+Veyali · Der Abschied des Iven Iven ließ das Haus seiner Kindheit überwachsen, als seine Mutter die Kinder seines Feindes dort versteckte. Noch heute darf niemand dort jagen. Jetzt wachsen jenseits der alten Grenze Bäume mit den eingeritzten Namen der Flüchtlinge, jedes Jahr ein Stück näher am Palast. Hauptstadt · Evarai · Ewer · Der grüne Gerichtshof
 
 ### Dryaden · spielbar
 
-Als der Boden zwischen den Hainen aufriss, spannte Evi die Haut eines Samens über Weidenholz. Ihr erster Gleitflug brachte eine Handvoll Kerne hinüber. Die Flugplätze bewahren ihr Geheimnis.
+Naiara · Die Töchter Veas Die ersten Töchter Veas blieben auf den beiden Seiten des Bruchs zurück. Evi flog mit einem Segler hinüber und fand den Hain ihrer Schwester verbrannt. Die Überlebenden hatten das Feuer selbst gelegt, um ein Heer aufzuhalten. Seither verhandeln in Ovelia auch die Heimatlosen über jede Rodung. Hauptstadt · Ovelia · Owel · Der wandernde Hain
 
 ### Riesenblütige · spielbar
 
-Ein Pfad gehört der Stimme, die ihn bei Nebel offen hält. Seit dem Bergsturz tragen Boten das Lied der verlorenen Passhöhe zu den neuen Küsten hinab.
+Vardai · Der Schlaf der Auna Auna trug die Kinder beider Heere vom Pass. Vor ihrem Tod bat sie, jedes Kind selbst wählen zu lassen, wohin es gehörte. Die meisten blieben bei ihr. Zwei feindliche Könige führen ihre Abstammung heute auf dieselbe kleine Gemeinschaft zurück. Hauptstadt · Haurn · Hauren · Die sieben Stufen der Auna
 
 ### Urzeitblütige · spielbar
 
-Die ersten Ackerfurchen folgen den Spuren eines versteinerten Tiers. Beim Aufbrechen der Scholle kam Saat in den hohlen Rippen zum Vorschein. Die Ältesten hüten die letzte ungeöffnete Rippe.
+Aruun · Die Stimmen vor der Zeit Im Abdruck eines längst ausgestorbenen Tieres fand Anu die Fußspur eines Kindes. Er trug den Stein vor den Rat, der seit Menschengedenken ein Verbot der Rückkehr hütet. Am nächsten Tag war der Stein fort. Das Verbot wurde zum ersten Mal laut verlesen. Hauptstadt · Oruaka · Orwak · Die erste Spur
 
 ### Dämonen · spielbar
 
-Der Name im Riss leiht sich eine Stimme aus Fleisch. Bei jedem Ascheruf sitzt ein Zeuge am Ausgang und schreibt auf, wer antwortet. Ein Bann trennt den Namen vom besessenen Wirt.
+Nhalim · Die Schuld der Ungeborenen In Nhal zählt ein gesprochenes Versprechen als Leben. Als Veyr versank, blieben Tausende unerfüllt. Aus ihnen wurden die Nhalim geboren. Einige suchen die Erben ihrer Gläubiger, andere wollen die letzte Erinnerung an Veyr vernichten. Bei jedem Ruf an einen Ritualplatz entscheidet jemand, welche Stimme einen Körper erhält. Hauptstadt · Nhal · Nall · Der Hof hinter dem stummen Turm
 
 ### Lycaner · spielbar
 
-Ildras Nachkommen binden für jeden Toten eine Strähne ins Haar. Nach dem Übergriff am Frostpfad schworen die Silbermähnen, jeden Gebissenen durch die erste Nacht zu führen. Die Meisterei verlangt die Namen der Überlebenden.
+Ilvaren · Ildras stille Nacht Nach dem ersten Übergriff brachte Ildra den Verletzten ihren eigenen Sohn als Geisel. Er blieb auch nach seiner Freilassung. Seine Briefe an die Mutter enden immer vor einem Vollmond. Die letzten drei tragen das Siegel der Wolfsmeisterei. Hauptstadt · Ilvarn · Ilfern · Die Zuflucht der Verstoßenen
 
 ### Gestaltwandler · Weltvolk
 
-Das Spiegelhaus verwahrt fünfzig mögliche Leben. Die Hüter erkennen jede geliehene Haut am fehlenden Schatten im Wasser. Wer sie gerbt, löscht die Erinnerung. Die Zuflucht nimmt keine neuen Reisenden auf.
+Aseï · Die ungeteilte Erinnerung Ein Kind kehrte in fünfzig Gesichtern heim. Seine Mutter erkannte es jedes Mal, bis es eines Tages mit dem eigenen Gesicht vor ihr stand. Seitdem fragt man im Haus der Aseï die Heimkehrenden nach einer einzigen Erinnerung, die im Dorf niemand kennen kann. Hauptstadt · Eshai · Eschai · Das Haus der fünfzig Leben
 
 ### Antiker · Weltvolk
 
-In der letzten Halle werden die Stühle nach jedem Winter gezählt. Für jeden Verstorbenen verschwindet einer im Feuer. Die wenigen Überlebenden lehren noch ihre alten Muster, während ihr Volk ausstirbt.
+Ennath · Die letzte Zeugenschaft Die Ennath ließen eine leere Zeile für den Namen des letzten Kindes in ihrer Chronik. Es wurde nie geboren. Heute schreiben die Hüter die Namen der Menschen hinein, die jeden Winter aus eigenem Entschluss wiederkommen, um bei den Sterbenden zu sitzen. Hauptstadt · Auneth · Aunet · Der Sitz der letzten Zeugen
 
 ### Halblinge · spielbar
 
-Beim Siebenreiserfest tauschen Gärtner einen Korb Obst gegen eine Erinnerung an den alten Damm. Drei seltene Sorten stärken Kopf, Hand und Herz. Die besten Früchte gehen an die Erntehelfer.
+Belver · Die lange Herberge Sieben Gäste brachten in einem Hungerwinter sieben verschiedene Kerne mit. Ihre Nachkommen dürfen in jedem Hof einkehren. Als die ersten Früchte Erinnerungen der Toten weckten, verlangte der Herzog die Stammbäume der Gäste. Seit jener Nacht heißt das jüngste Kind in jeder Familie Gast. Hauptstadt · Mellwick · Mellau · Die Freistatt der sieben Gäste
 
 ## 135 Fraktionen
 

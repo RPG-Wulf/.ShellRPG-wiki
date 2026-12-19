@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Dornaderalge · Auensaum bis Schiefergrüne Dorntropfmoos · Wiesenrain
+# Schiefergrüne Bruchtropfhalm · Harzwald bis Schiefergrüne Dorntropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Bruchtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-bruch | pflücken plant-harzwald-grass-tropf-schiefergruen-bruch · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-bruch |
+| Schiefergrüne Bruchtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-bruch | pflücken plant-wiesenrain-moss-tropf-schiefergruen-bruch · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-bruch |
 | Schiefergrüne Dornaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-dorn | pflücken plant-auensaum-algae-adern-schiefergruen-dorn · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-dorn |
 | Schiefergrüne Dornaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-dorn | pflücken plant-tiefquell-algae-adern-schiefergruen-dorn · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-dorn |
 | Schiefergrüne Dornaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-dorn | pflücken plant-wiesenrain-flower-adern-schiefergruen-dorn · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-dorn |
@@ -103,5 +105,3 @@
 | Schiefergrüne Dorntropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-dorn | pflücken plant-schattendach-flower-tropf-schiefergruen-dorn · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-dorn |
 | Schiefergrüne Dorntropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-dorn | pflücken plant-windrain-flower-tropf-schiefergruen-dorn · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-dorn |
 | Schiefergrüne Dorntropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-dorn | pflücken plant-tiefquell-fern-tropf-schiefergruen-dorn · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-dorn |
-| Schiefergrüne Dorntropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-dorn | pflücken plant-harzwald-grass-tropf-schiefergruen-dorn · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-dorn |
-| Schiefergrüne Dorntropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-dorn | pflücken plant-wiesenrain-moss-tropf-schiefergruen-dorn · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-dorn |

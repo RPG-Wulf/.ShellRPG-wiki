@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Flachklinge aus Eisen · Tiefenkrone bis Fruchtaufstrich mit Brombeere
+# Flachklinge aus Eisen · Harzwacht bis Fruchtaufstrich mit Atherton Himbeere
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Flachklinge aus Eisen · Harzwacht | weapon-flachklinge-iron-ore-harzwacht | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-harzwacht |
+| Flachklinge aus Eisen · Raukamm | weapon-flachklinge-iron-ore-raukamm | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-raukamm |
+| Flachklinge aus Eisen · Silberfurt | weapon-flachklinge-iron-ore-silberfurt | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-silberfurt |
 | Flachklinge aus Eisen · Tiefenkrone | weapon-flachklinge-iron-ore-tiefenkrone | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-tiefenkrone |
 | Flachklinge aus Feuerstein · Glimmforst | weapon-flachklinge-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Leder → 1 × Flachklinge aus Feuerstein · Glimmforst | Schmiede · Stufe 1 | ausruesten weapon-flachklinge-flint-nodule-glimmforst |
 | Flachklinge aus Feuerstein · Harzwacht | weapon-flachklinge-flint-nodule-harzwacht | 2 × Feuerstein, 1 × Leder → 1 × Flachklinge aus Feuerstein · Harzwacht | Schmiede · Stufe 1 | ausruesten weapon-flachklinge-flint-nodule-harzwacht |
@@ -75,6 +78,7 @@
 | Flügelstreitkolben · Silberarbeiten | zeug-silber-fluegelstreitkolben | 2 × Silberbarren, 1 × Holzstab → 1 × Flügelstreitkolben · Silberarbeiten | Schmiede | ausruesten zeug-silber-fluegelstreitkolben |
 | Flügelstreitkolben · Stahlarbeiten | zeug-stahl-fluegelstreitkolben | 2 × Stahl, 1 × Holzstab → 1 × Flügelstreitkolben · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-fluegelstreitkolben |
 | Flügelstreitkolben · Titanarbeiten | zeug-titan-fluegelstreitkolben | 2 × Titanbarren, 1 × Holzstab → 1 × Flügelstreitkolben · Titanarbeiten | Schmiede | ausruesten zeug-titan-fluegelstreitkolben |
+| Flüsternder Glutkern von Nhal | glutkern | 1 × Ascherisssplitter, 1 × Quarz → 1 × Flüsternder Glutkern von Nhal | Alchemie | Nhalische Nachtglut |
 | Flussgabel | stromschuppen-flussgabel | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Flussgabel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei stromschuppen | ausruesten stromschuppen-flussgabel |
 | Flussmesser | fischwesen-flussmesser | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Flussmesser | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei fischwesen | ausruesten fischwesen-flussmesser |
 | Flussreitermantel | amazone-flussreitermantel | Auftrag · Stimmen aus Amazonen | – | ausruesten amazone-flussreitermantel |
@@ -90,7 +94,7 @@
 | Francisca · Titanarbeiten | zeug-titan-francisca | 2 × Titanbarren, 1 × Holzstab → 1 × Francisca · Titanarbeiten | Schmiede | ausruesten zeug-titan-francisca |
 | Freier Name | wirtsgedaechtnis-freier-name | Auftrag · Pfand für Wirtsgedächtnis | – | ausruesten wirtsgedaechtnis-freier-name |
 | Freistehendes Holzregal | holzregal | 4 × Brett, 2 × Eisenwinkel, 4 × Eisennägel → 1 × Freistehendes Holzregal · auch Markt · kaufe holzregal | Tischlerei | gebiet moeblieren holzregal |
-| Frischer Fang | flussfisch | falle fisch am Ufer oder werft fischen mit einem Kutter | – | Fischsuppe · Fischsuppe |
+| Frischer Fang | flussfisch | falle fisch am Ufer oder werft fischen mit einem Kutter | – | Fischsuppe · Fischsuppe, Fischtopf der Oryaden, Fischbällchen von Sair |
 | Frischkäse | frischkaese | 2 × Hofmilch, 1 × Salz → 2 × Frischkäse | Küche · Werkzeug bleibt · Leinenstoff | Kräuterkäse |
 | Frostmoos | frostmoos | pflücken frostmoos · mountain, alpine_frost · winter, fruehling | Stufe 1 | verbrauchen frostmoos · Küstenelixier |
 | Fruchtaufstrich mit Açaí Beere | gericht-acai-beere | 2 × Açaí Beere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Açaí Beere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-acai-beere |
@@ -101,7 +105,3 @@
 | Fruchtaufstrich mit Anden Heidelbeere | gericht-anden-heidelbeere | 2 × Anden Heidelbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Anden Heidelbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-anden-heidelbeere |
 | Fruchtaufstrich mit Apfelbeere | gericht-apfelbeere | 2 × Apfelbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Apfelbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-apfelbeere |
 | Fruchtaufstrich mit Atherton Himbeere | gericht-atherton-himbeere | 2 × Atherton Himbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Atherton Himbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-atherton-himbeere |
-| Fruchtaufstrich mit Blaue Heckenkirsche | gericht-blaue-heckenkirsche | 2 × Blaue Heckenkirsche, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Blaue Heckenkirsche | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-blaue-heckenkirsche |
-| Fruchtaufstrich mit Bodenkirsche | gericht-bodenkirsche | 2 × Bodenkirsche, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Bodenkirsche | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-bodenkirsche |
-| Fruchtaufstrich mit Boysenbeere | gericht-boysenbeere | 2 × Boysenbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Boysenbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-boysenbeere |
-| Fruchtaufstrich mit Brombeere | gericht-brombeere | 2 × Brombeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Brombeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-brombeere |

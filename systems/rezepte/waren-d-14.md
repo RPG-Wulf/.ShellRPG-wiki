@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Die verlorene Stunde auf den sieben Hügeln · Nives bis Dreizack · Eisenarbeiten
+# Die verlorene Stunde auf den sieben Hügeln · Maira bis Dreizack · Bronzearbeiten
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Die verlorene Stunde auf den sieben Hügeln · Maira | b5496 | Markt · kaufe b5496 | – | buch b5496 |
 | Die verlorene Stunde auf den sieben Hügeln · Nives | b5494 | Markt · kaufe b5494 | – | buch b5494 |
 | Die verlorene Stunde auf den sieben Hügeln · Orso | b5495 | Markt · kaufe b5495 | – | buch b5495 |
 | Die verlorene Stunde auf den sieben Hügeln · Ruun | b5497 | Markt · kaufe b5497 | – | buch b5497 |
@@ -94,7 +95,7 @@
 | Dolium · Gärgefäß | dolium | 6 × Geschlämmter Töpferton, 2 × Holzkohle → 1 × Dolium · Gärgefäß · auch Markt · kaufe dolium | Tischlerei | verkaufe dolium |
 | Doppelfang | schlangenwesen-doppelfang | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Doppelfang | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schlangenwesen | ausruesten schlangenwesen-doppelfang |
 | Dornhaken | schwarzdornrotte-dornhaken | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Dornhaken | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schwarzdornrotte | ausruesten schwarzdornrotte-dornhaken |
-| Dorsch | dorsch | ausfahrt · Fischfang oder Walfang | – | Gebratener Dorsch |
+| Dorsch | dorsch | ausfahrt · Fischfang oder Walfang | – | Gebratener Dorsch, Nauléier Tangpäckchen, Fischsuppe von Torgul |
 | Dorschleber | dorschleber | ausfahrt · Fischfang oder Walfang | – | Lebertran |
 | Dory · Bronzearbeiten | zeug-bronze-dory | 2 × Bronze, 1 × Holzstab → 1 × Dory · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-dory |
 | Dory · Eisenarbeiten | zeug-eisen-dory | 2 × Eisenbarren, 1 × Holzstab → 1 × Dory · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-dory |
@@ -104,4 +105,3 @@
 | Dory · Titanarbeiten | zeug-titan-dory | 2 × Titanbarren, 1 × Holzstab → 1 × Dory · Titanarbeiten | Schmiede | ausruesten zeug-titan-dory |
 | Drehbogen der stillen Jagd | antiker-drehbogen | 2 × Antiker-Gedächtnisfaden, 1 × Bogenrohling, 1 × Bogensehne → 1 × Drehbogen der stillen Jagd | Schmiede · Bognerei · Stufe 11 · Lehrmeister 2 | ausruesten antiker-drehbogen |
 | Dreizack · Bronzearbeiten | zeug-bronze-dreizack | 2 × Bronze, 1 × Holzstab → 1 × Dreizack · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-dreizack |
-| Dreizack · Eisenarbeiten | zeug-eisen-dreizack | 2 × Eisenbarren, 1 × Holzstab → 1 × Dreizack · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-dreizack |

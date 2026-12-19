@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Aschenschild · Rüstung von Skadi der Kreidechronik · Schild bis Avocado
+# Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück bis Avocado
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Aschenschild · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-aschenschild-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-aschenschild-skadi-armor |
 | Aschenschild · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-aschenschild-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-aschenschild-skadi-offhand |
 | Aschenschild · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-aschenschild-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-aschenschild-sorell-armor |
 | Aschenschild · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-aschenschild-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-aschenschild-sorell-offhand |
@@ -20,7 +21,7 @@
 | Aschenschild · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-aschenschild-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-aschenschild-yarro-offhand |
 | Aschenwams | ork-aschenwams | Auftrag · Stimmen aus Orks | – | ausruesten ork-aschenwams |
 | Aschenwams der Ruinenleser | antiker-aschenwams | 2 × Antiker-Lichtglas, 1 × Schafwolle, 1 × Ledergurt, 2 × Riemenband → 1 × Aschenwams der Ruinenleser | Schmiede · Weberei · Stufe 10 · Lehrmeister 4 | ausruesten antiker-aschenwams |
-| Ascherisssplitter | ash-rift-shard | ascheriss · Aschefelder oder Vulkan | – | Dämonit, Dämonitbarren |
+| Ascherisssplitter | ash-rift-shard | ascheriss · Aschefelder oder Vulkan | – | Dämonit, Dämonitbarren, Flüsternder Glutkern von Nhal · +1 weitere · verwendung ash-rift-shard |
 | Atemoya | atemoya | ernte atemoya · Bauernhof | – | verbrauchen atemoya · Fruchtbrei mit Atemoya, Atemoya-Wein |
 | Atemoya-Wein | wein-atemoya | 4 × Atemoya, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Atemoya-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-atemoya |
 | Atherton Himbeere | atherton-himbeere | ernte atherton-himbeere · Bauernhof | – | verbrauchen atherton-himbeere · Fruchtaufstrich mit Atherton Himbeere, Atherton Himbeere-Wein |

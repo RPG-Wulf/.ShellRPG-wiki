@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Taubandhalm · Gratkante bis Glockenwacht · Rüstung von Fara von den Schilfstegen · Schild
+# Glimmgoldene Tauadermoos · Gratkante bis Glockenwacht · Rüstung von Brannok unter den Glimmerbögen · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Tauadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-tau | pflücken plant-gratkante-moss-adern-glimmgold-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-tau |
+| Glimmgoldene Tauadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-tau | pflücken plant-sporenmulde-moss-adern-glimmgold-tau · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-tau |
+| Glimmgoldene Tauaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-tau | pflücken plant-aschensenke-shrub-adern-glimmgold-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-tau |
+| Glimmgoldene Taubandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-tau | pflücken plant-harzwald-flower-band-glimmgold-tau · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-tau |
+| Glimmgoldene Taubandblüte · Windrain | plant-windrain-flower-band-glimmgold-tau | pflücken plant-windrain-flower-band-glimmgold-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-tau |
+| Glimmgoldene Taubandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-tau | pflücken plant-glimmhain-fern-band-glimmgold-tau · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-tau |
+| Glimmgoldene Taubandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-tau | pflücken plant-sporenmulde-fern-band-glimmgold-tau · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-tau |
+| Glimmgoldene Taubandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-tau | pflücken plant-aschensenke-grass-band-glimmgold-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-tau |
 | Glimmgoldene Taubandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-tau | pflücken plant-gratkante-grass-band-glimmgold-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-tau |
 | Glimmgoldene Taubandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-tau | pflücken plant-wiesenrain-grass-band-glimmgold-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-tau |
 | Glimmgoldene Taubandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-tau | pflücken plant-auensaum-moss-band-glimmgold-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-tau |
@@ -97,11 +105,3 @@
 | Glockenwacht · Rüstung von Bera vom Moosbruch · Schild | legend-armor-glockenwacht-bera-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-glockenwacht-bera-offhand |
 | Glockenwacht · Rüstung von Brannok unter den Glimmerbögen · Bruststück | legend-armor-glockenwacht-brannok-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-glockenwacht-brannok-armor |
 | Glockenwacht · Rüstung von Brannok unter den Glimmerbögen · Schild | legend-armor-glockenwacht-brannok-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-glockenwacht-brannok-offhand |
-| Glockenwacht · Rüstung von Cendra der Glockenstube · Bruststück | legend-armor-glockenwacht-cendra-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-glockenwacht-cendra-armor |
-| Glockenwacht · Rüstung von Cendra der Glockenstube · Schild | legend-armor-glockenwacht-cendra-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-glockenwacht-cendra-offhand |
-| Glockenwacht · Rüstung von Enda die Hallenwächterin · Bruststück | legend-armor-glockenwacht-enda-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-glockenwacht-enda-armor |
-| Glockenwacht · Rüstung von Enda die Hallenwächterin · Schild | legend-armor-glockenwacht-enda-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-glockenwacht-enda-offhand |
-| Glockenwacht · Rüstung von Enva die Funkenhüterin · Bruststück | legend-armor-glockenwacht-enva-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-glockenwacht-enva-armor |
-| Glockenwacht · Rüstung von Enva die Funkenhüterin · Schild | legend-armor-glockenwacht-enva-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-glockenwacht-enva-offhand |
-| Glockenwacht · Rüstung von Fara von den Schilfstegen · Bruststück | legend-armor-glockenwacht-fara-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-glockenwacht-fara-armor |
-| Glockenwacht · Rüstung von Fara von den Schilfstegen · Schild | legend-armor-glockenwacht-fara-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-glockenwacht-fara-offhand |

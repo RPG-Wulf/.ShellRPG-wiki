@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Lehmaderalge · Auensaum bis Schiefergrüne Lehmtropfmoos · Wiesenrain
+# Schiefergrüne Hangtropfhalm · Harzwald bis Schiefergrüne Lehmtropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Hangtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-hang | pflücken plant-harzwald-grass-tropf-schiefergruen-hang · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-hang |
+| Schiefergrüne Hangtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-hang | pflücken plant-wiesenrain-moss-tropf-schiefergruen-hang · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-hang |
 | Schiefergrüne Lehmaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-lehm | pflücken plant-auensaum-algae-adern-schiefergruen-lehm · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-lehm |
 | Schiefergrüne Lehmaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-lehm | pflücken plant-tiefquell-algae-adern-schiefergruen-lehm · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-lehm |
 | Schiefergrüne Lehmaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-lehm | pflücken plant-wiesenrain-flower-adern-schiefergruen-lehm · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-lehm |
@@ -103,5 +105,3 @@
 | Schiefergrüne Lehmtropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-lehm | pflücken plant-schattendach-flower-tropf-schiefergruen-lehm · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-lehm |
 | Schiefergrüne Lehmtropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-lehm | pflücken plant-windrain-flower-tropf-schiefergruen-lehm · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-lehm |
 | Schiefergrüne Lehmtropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-lehm | pflücken plant-tiefquell-fern-tropf-schiefergruen-lehm · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-lehm |
-| Schiefergrüne Lehmtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-lehm | pflücken plant-harzwald-grass-tropf-schiefergruen-lehm · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-lehm |
-| Schiefergrüne Lehmtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-lehm | pflücken plant-wiesenrain-moss-tropf-schiefergruen-lehm · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-lehm |

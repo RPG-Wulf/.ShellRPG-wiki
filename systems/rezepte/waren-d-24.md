@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dunstblaue Sicheltropfblüte · Schattendach bis Dunstblaue Tautropfblüte · Gratkante
+# Dunstblaue Sicheltropfblüte · Gratkante bis Dunstblaue Tautropfblüte · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Dunstblaue Sicheltropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-sichel | pflücken plant-gratkante-flower-tropf-dunstblau-sichel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-sichel |
 | Dunstblaue Sicheltropfblüte · Schattendach | plant-schattendach-flower-tropf-dunstblau-sichel | pflücken plant-schattendach-flower-tropf-dunstblau-sichel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-dunstblau-sichel |
 | Dunstblaue Sicheltropfblüte · Windrain | plant-windrain-flower-tropf-dunstblau-sichel | pflücken plant-windrain-flower-tropf-dunstblau-sichel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-dunstblau-sichel |
 | Dunstblaue Sicheltropffarn · Tiefquell | plant-tiefquell-fern-tropf-dunstblau-sichel | pflücken plant-tiefquell-fern-tropf-dunstblau-sichel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-dunstblau-sichel |
@@ -104,4 +105,3 @@
 | Dunstblaue Tautropfblüte · Aschensenke | plant-aschensenke-flower-tropf-dunstblau-tau | pflücken plant-aschensenke-flower-tropf-dunstblau-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-dunstblau-tau |
 | Dunstblaue Tautropfblüte · Auensaum | plant-auensaum-flower-tropf-dunstblau-tau | pflücken plant-auensaum-flower-tropf-dunstblau-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-dunstblau-tau |
 | Dunstblaue Tautropfblüte · Glimmhain | plant-glimmhain-flower-tropf-dunstblau-tau | pflücken plant-glimmhain-flower-tropf-dunstblau-tau · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-dunstblau-tau |
-| Dunstblaue Tautropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-tau | pflücken plant-gratkante-flower-tropf-dunstblau-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-tau |

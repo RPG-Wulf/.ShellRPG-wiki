@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dunstblaue Regentropfblüte · Schattendach bis Dunstblaue Rinnentropfblüte · Gratkante
+# Dunstblaue Regentropfblüte · Gratkante bis Dunstblaue Rinnentropfblüte · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Dunstblaue Regentropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-regen | pflücken plant-gratkante-flower-tropf-dunstblau-regen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-regen |
 | Dunstblaue Regentropfblüte · Schattendach | plant-schattendach-flower-tropf-dunstblau-regen | pflücken plant-schattendach-flower-tropf-dunstblau-regen · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-dunstblau-regen |
 | Dunstblaue Regentropfblüte · Windrain | plant-windrain-flower-tropf-dunstblau-regen | pflücken plant-windrain-flower-tropf-dunstblau-regen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-dunstblau-regen |
 | Dunstblaue Regentropffarn · Tiefquell | plant-tiefquell-fern-tropf-dunstblau-regen | pflücken plant-tiefquell-fern-tropf-dunstblau-regen · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-dunstblau-regen |
@@ -104,4 +105,3 @@
 | Dunstblaue Rinnentropfblüte · Aschensenke | plant-aschensenke-flower-tropf-dunstblau-rinnen | pflücken plant-aschensenke-flower-tropf-dunstblau-rinnen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-dunstblau-rinnen |
 | Dunstblaue Rinnentropfblüte · Auensaum | plant-auensaum-flower-tropf-dunstblau-rinnen | pflücken plant-auensaum-flower-tropf-dunstblau-rinnen · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-dunstblau-rinnen |
 | Dunstblaue Rinnentropfblüte · Glimmhain | plant-glimmhain-flower-tropf-dunstblau-rinnen | pflücken plant-glimmhain-flower-tropf-dunstblau-rinnen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-dunstblau-rinnen |
-| Dunstblaue Rinnentropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-rinnen | pflücken plant-gratkante-flower-tropf-dunstblau-rinnen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-rinnen |

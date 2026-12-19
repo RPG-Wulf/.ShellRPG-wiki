@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Erzhammer aus Ebenerz · Harzwacht bis Erzwache · Rüstung von Sanna am Kupferseil · Bruststück
+# Erzhammer aus Ebenerz · Glimmforst bis Erzwache · Rüstung von Rulgar aus dem Schattenzug · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Erzhammer aus Ebenerz · Glimmforst | weapon-erzhammer-ebon-ore-ingot-glimmforst | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-glimmforst |
 | Erzhammer aus Ebenerz · Harzwacht | weapon-erzhammer-ebon-ore-ingot-harzwacht | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-harzwacht |
 | Erzhammer aus Ebenerz · Raukamm | weapon-erzhammer-ebon-ore-ingot-raukamm | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-raukamm |
 | Erzhammer aus Ebenerz · Silberfurt | weapon-erzhammer-ebon-ore-ingot-silberfurt | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-silberfurt |
@@ -104,4 +105,3 @@
 | Erzwache · Rüstung von Pelka der Farnschreiberin · Schild | legend-armor-erzwache-pelka-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-erzwache-pelka-offhand |
 | Erzwache · Rüstung von Rulgar aus dem Schattenzug · Bruststück | legend-armor-erzwache-rulgar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-erzwache-rulgar-armor |
 | Erzwache · Rüstung von Rulgar aus dem Schattenzug · Schild | legend-armor-erzwache-rulgar-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-erzwache-rulgar-offhand |
-| Erzwache · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-erzwache-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-erzwache-sanna-armor |

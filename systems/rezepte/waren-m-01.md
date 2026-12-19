@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Mabolo bis Met
+# Mabolo bis Messingweste
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -14,6 +14,8 @@
 | Machaira · Silberarbeiten | zeug-silber-machaira | 2 × Silberbarren, 1 × Leder → 1 × Machaira · Silberarbeiten | Schmiede | ausruesten zeug-silber-machaira |
 | Machaira · Stahlarbeiten | zeug-stahl-machaira | 2 × Stahl, 1 × Leder → 1 × Machaira · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-machaira |
 | Machaira · Titanarbeiten | zeug-titan-machaira | 2 × Titanbarren, 1 × Leder → 1 × Machaira · Titanarbeiten | Schmiede | ausruesten zeug-titan-machaira |
+| Magischer Bolzen | magischer-bolzen | 3 × Bolzen mit Eisenspitze, 1 × Glimmaufguss → 3 × Magischer Bolzen | Tischlerei · Pfeilmacherei | ausruesten magischer-bolzen |
+| Magischer Pfeil | magischer-pfeil | 3 × Pfeil mit Eisenspitze, 1 × Glimmaufguss → 3 × Magischer Pfeil | Tischlerei · Pfeilmacherei | ausruesten magischer-pfeil |
 | Mais | mais | ernte mais · Bauernhof | – | Gemüsepfanne mit Mais |
 | Maischbottich | maischbottich | 4 × Brett, 1 × Eisenbarren, 1 × Harzleim → 1 × Maischbottich | Tischlerei · Schreinerei | gebiet moeblieren maischbottich · Biermaische |
 | Makrut Limette | makrut-limette | ernte makrut-limette · Bauernhof | – | verbrauchen makrut-limette · Marmelade mit Makrut Limette, Makrut Limette-Wein |
@@ -27,7 +29,7 @@
 | Mandarinenwein | wein-mandarine | 4 × Mandarine, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Mandarinenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-mandarine |
 | Mandarinquat | mandarinquat | ernte mandarinquat · Bauernhof | – | verbrauchen mandarinquat · Marmelade mit Mandarinquat, Mandarinquat-Wein |
 | Mandarinquat-Wein | wein-mandarinquat | 4 × Mandarinquat, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Mandarinquat-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-mandarinquat |
-| Mandel | mandel | ernte mandel · Bauernhof | – | verbrauchen mandel · Röstbrot mit Mandel |
+| Mandel | mandel | ernte mandel · Bauernhof | – | verbrauchen mandel · Ilarische Mandelsuppe, Birnen des offenen Hofes, Röstbrot mit Mandel · +1 weitere · verwendung mandel |
 | Mandora | mandora | ernte mandora · Bauernhof | – | verbrauchen mandora · Marmelade mit Mandora, Mandora-Wein |
 | Mandora-Wein | wein-mandora | 4 × Mandora, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Mandora-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-mandora |
 | Mango | mango | ernte mango · Bauernhof | – | verbrauchen mango · Apfel-Mango-Wein, Fruchtbrei mit Mango, Mangowein |
@@ -103,5 +105,3 @@
 | Messerklinge aus Stahl | stahl-klinge | 1 × Stahl → 2 × Messerklinge aus Stahl · auch Markt · kaufe stahl-klinge | Schmiede | verkaufe stahl-klinge · Tischmesser mit Holzgriff · Stahl |
 | Messingmesser | messingzirkel-messingmesser | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Messingmesser | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei messingzirkel | ausruesten messingzirkel-messingmesser |
 | Messingweste | gnom-messingweste | Auftrag · Stimmen aus Gnome | – | ausruesten gnom-messingweste |
-| Messkeil | tiefenschmiede-messkeil | Auftrag · Pfand für Tiefenschmiede | – | ausruesten tiefenschmiede-messkeil |
-| Met | met | 2 × Hofhonig, 1 × Brauhefe, 2 × Brunnenwasser, 1 × Glasflasche → 1 × Met | Brauerei · Werkzeug bleibt · Gärfass · brauerei sockeln met · urkunde-met | verbrauchen met |

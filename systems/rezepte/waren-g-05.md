@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Lehmbandhalm · Gratkante bis Glimmgoldene Nebelbandhalm · Aschensenke
+# Glimmgoldene Lehmadermoos · Gratkante bis Glimmgoldene Nebeladermoos · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Lehmadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-lehm | pflücken plant-gratkante-moss-adern-glimmgold-lehm · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-lehm |
+| Glimmgoldene Lehmadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-lehm | pflücken plant-sporenmulde-moss-adern-glimmgold-lehm · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-lehm |
+| Glimmgoldene Lehmaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-lehm | pflücken plant-aschensenke-shrub-adern-glimmgold-lehm · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-lehm |
+| Glimmgoldene Lehmbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-lehm | pflücken plant-harzwald-flower-band-glimmgold-lehm · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-lehm |
+| Glimmgoldene Lehmbandblüte · Windrain | plant-windrain-flower-band-glimmgold-lehm | pflücken plant-windrain-flower-band-glimmgold-lehm · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-lehm |
+| Glimmgoldene Lehmbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-lehm | pflücken plant-glimmhain-fern-band-glimmgold-lehm · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-lehm |
+| Glimmgoldene Lehmbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-lehm | pflücken plant-sporenmulde-fern-band-glimmgold-lehm · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-lehm |
+| Glimmgoldene Lehmbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-lehm | pflücken plant-aschensenke-grass-band-glimmgold-lehm · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-lehm |
 | Glimmgoldene Lehmbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-lehm | pflücken plant-gratkante-grass-band-glimmgold-lehm · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-lehm |
 | Glimmgoldene Lehmbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-lehm | pflücken plant-wiesenrain-grass-band-glimmgold-lehm · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-lehm |
 | Glimmgoldene Lehmbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-lehm | pflücken plant-auensaum-moss-band-glimmgold-lehm · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-lehm |
@@ -97,11 +105,3 @@
 | Glimmgoldene Nebeladerfarn · Schattendach | plant-schattendach-fern-adern-glimmgold-nebel | pflücken plant-schattendach-fern-adern-glimmgold-nebel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-glimmgold-nebel |
 | Glimmgoldene Nebeladerhalm · Windrain | plant-windrain-grass-adern-glimmgold-nebel | pflücken plant-windrain-grass-adern-glimmgold-nebel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-glimmgold-nebel |
 | Glimmgoldene Nebeladermoos · Glimmhain | plant-glimmhain-moss-adern-glimmgold-nebel | pflücken plant-glimmhain-moss-adern-glimmgold-nebel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-moss-adern-glimmgold-nebel |
-| Glimmgoldene Nebeladermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-nebel | pflücken plant-gratkante-moss-adern-glimmgold-nebel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-nebel |
-| Glimmgoldene Nebeladermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-nebel | pflücken plant-sporenmulde-moss-adern-glimmgold-nebel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-nebel |
-| Glimmgoldene Nebeladerstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-nebel | pflücken plant-aschensenke-shrub-adern-glimmgold-nebel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-nebel |
-| Glimmgoldene Nebelbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-nebel | pflücken plant-harzwald-flower-band-glimmgold-nebel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-nebel |
-| Glimmgoldene Nebelbandblüte · Windrain | plant-windrain-flower-band-glimmgold-nebel | pflücken plant-windrain-flower-band-glimmgold-nebel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-nebel |
-| Glimmgoldene Nebelbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-nebel | pflücken plant-glimmhain-fern-band-glimmgold-nebel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-nebel |
-| Glimmgoldene Nebelbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-nebel | pflücken plant-sporenmulde-fern-band-glimmgold-nebel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-nebel |
-| Glimmgoldene Nebelbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-nebel | pflücken plant-aschensenke-grass-band-glimmgold-nebel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-nebel |

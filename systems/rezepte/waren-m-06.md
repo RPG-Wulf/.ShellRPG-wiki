@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Moosbraune Hangtropfblüte · Gratkante bis Moosbraune Lehmtropfblüte · Glimmhain
+# Moosbraune Hangtropfblüte · Auensaum bis Moosbraune Lehmtropfblüte · Aschensenke
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Moosbraune Hangtropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-hang | pflücken plant-auensaum-flower-tropf-moosbraun-hang · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-hang |
+| Moosbraune Hangtropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-hang | pflücken plant-glimmhain-flower-tropf-moosbraun-hang · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-hang |
 | Moosbraune Hangtropfblüte · Gratkante | plant-gratkante-flower-tropf-moosbraun-hang | pflücken plant-gratkante-flower-tropf-moosbraun-hang · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-moosbraun-hang |
 | Moosbraune Hangtropfblüte · Schattendach | plant-schattendach-flower-tropf-moosbraun-hang | pflücken plant-schattendach-flower-tropf-moosbraun-hang · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-moosbraun-hang |
 | Moosbraune Hangtropfblüte · Windrain | plant-windrain-flower-tropf-moosbraun-hang | pflücken plant-windrain-flower-tropf-moosbraun-hang · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-moosbraun-hang |
@@ -103,5 +105,3 @@
 | Moosbraune Lehmschleierstrauch · Windrain | plant-windrain-shrub-schleier-moosbraun-lehm | pflücken plant-windrain-shrub-schleier-moosbraun-lehm · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-shrub-schleier-moosbraun-lehm |
 | Moosbraune Lehmtropfalge · Sporenmulde | plant-sporenmulde-algae-tropf-moosbraun-lehm | pflücken plant-sporenmulde-algae-tropf-moosbraun-lehm · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-algae-tropf-moosbraun-lehm |
 | Moosbraune Lehmtropfblüte · Aschensenke | plant-aschensenke-flower-tropf-moosbraun-lehm | pflücken plant-aschensenke-flower-tropf-moosbraun-lehm · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-moosbraun-lehm |
-| Moosbraune Lehmtropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-lehm | pflücken plant-auensaum-flower-tropf-moosbraun-lehm · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-lehm |
-| Moosbraune Lehmtropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-lehm | pflücken plant-glimmhain-flower-tropf-moosbraun-lehm · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-lehm |

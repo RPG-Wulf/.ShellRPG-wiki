@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Windschwert aus Eisen · Raukamm bis Winterwacht · Rüstung von Tavin vor dem Morgentor · Schild
+# Windschwert aus Eisen · Harzwacht bis Winterwacht · Rüstung von Sorell vom Stummen Fluss · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Windschwert aus Eisen · Harzwacht | weapon-windschwert-iron-ore-harzwacht | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-harzwacht |
 | Windschwert aus Eisen · Raukamm | weapon-windschwert-iron-ore-raukamm | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-raukamm |
 | Windschwert aus Eisen · Silberfurt | weapon-windschwert-iron-ore-silberfurt | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-silberfurt |
 | Windschwert aus Eisen · Tiefenkrone | weapon-windschwert-iron-ore-tiefenkrone | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-tiefenkrone |
@@ -63,6 +64,7 @@
 | Windschwert · Erbstück von Tovik am Roten Stein | legend-weapon-windschwert-tovik | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-windschwert-tovik |
 | Windschwert · Erbstück von Vevin dem Grashüter | legend-weapon-windschwert-vevin | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-windschwert-vevin |
 | Windschwert · Erbstück von Yarro aus der Hallenwerft | legend-weapon-windschwert-yarro | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-windschwert-yarro |
+| Winterbrei aus Hovar | gericht-hoglin | 1 × Haferkorn, 1 × Hofmilch, 1 × Apfel, 1 × Feuerholz → 1 × Winterbrei aus Hovar | Küche · Tradition oder 3 Ruf bei hoglin | verbrauchen gericht-hoglin |
 | Winterwacht · Rüstung von Anrik dem Nebelläufer · Bruststück | legend-armor-winterwacht-anrik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-winterwacht-anrik-armor |
 | Winterwacht · Rüstung von Anrik dem Nebelläufer · Schild | legend-armor-winterwacht-anrik-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-winterwacht-anrik-offhand |
 | Winterwacht · Rüstung von Bera vom Moosbruch · Bruststück | legend-armor-winterwacht-bera-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-winterwacht-bera-armor |
@@ -103,5 +105,3 @@
 | Winterwacht · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-winterwacht-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-winterwacht-skadi-offhand |
 | Winterwacht · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-winterwacht-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-winterwacht-sorell-armor |
 | Winterwacht · Rüstung von Sorell vom Stummen Fluss · Schild | legend-armor-winterwacht-sorell-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-winterwacht-sorell-offhand |
-| Winterwacht · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-winterwacht-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-winterwacht-tavin-armor |
-| Winterwacht · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-winterwacht-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-winterwacht-tavin-offhand |

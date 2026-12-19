@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Taupendel · Erbstück von Orev der Kartenweber bis Tiefenbeil aus Mithril · Glimmforst
+# Taupendel · Erbstück von Norvek der Salzsucher bis Tiefenbeil aus Kupfer · Tiefenkrone
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Taupendel · Erbstück von Norvek der Salzsucher | legend-weapon-taupendel-norvek | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-taupendel-norvek |
 | Taupendel · Erbstück von Orev der Kartenweber | legend-weapon-taupendel-orev | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-taupendel-orev |
 | Taupendel · Erbstück von Pelka der Farnschreiberin | legend-weapon-taupendel-pelka | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-taupendel-pelka |
 | Taupendel · Erbstück von Rulgar aus dem Schattenzug | legend-weapon-taupendel-rulgar | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-taupendel-rulgar |
@@ -104,4 +105,3 @@
 | Tiefenbeil aus Kupfer · Raukamm | weapon-tiefenbeil-copper-ingot-raukamm | 1 × Beilkopf aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Kupfer · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-tiefenbeil-copper-ingot-raukamm |
 | Tiefenbeil aus Kupfer · Silberfurt | weapon-tiefenbeil-copper-ingot-silberfurt | 1 × Beilkopf aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Kupfer · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-tiefenbeil-copper-ingot-silberfurt |
 | Tiefenbeil aus Kupfer · Tiefenkrone | weapon-tiefenbeil-copper-ingot-tiefenkrone | 1 × Beilkopf aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Kupfer · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-tiefenbeil-copper-ingot-tiefenkrone |
-| Tiefenbeil aus Mithril · Glimmforst | weapon-tiefenbeil-mithril-glimmforst | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-glimmforst |

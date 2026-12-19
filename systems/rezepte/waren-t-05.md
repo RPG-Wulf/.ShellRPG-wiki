@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Torgleve aus Mithril · Raukamm bis Traubentrester
+# Torgleve aus Mithril · Harzwacht bis Tranlampe
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Torgleve aus Mithril · Harzwacht | weapon-torgleve-mithril-harzwacht | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-harzwacht |
 | Torgleve aus Mithril · Raukamm | weapon-torgleve-mithril-raukamm | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-raukamm |
 | Torgleve aus Mithril · Silberfurt | weapon-torgleve-mithril-silberfurt | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-silberfurt |
 | Torgleve aus Mithril · Tiefenkrone | weapon-torgleve-mithril-tiefenkrone | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-tiefenkrone |
@@ -104,4 +105,3 @@
 | Tranchiergabel | tranchiergabel | 1 × Gabelkopf aus Eisen, 1 × Holzgriff → 1 × Tranchiergabel · auch Markt · kaufe tranchiergabel | Schmiede | verkaufe tranchiergabel |
 | Tranchiergabel mit Holzgriff · Stahl | stahlgabel | 1 × Gabelkopf aus Stahl, 1 × Holzgriff → 1 × Tranchiergabel mit Holzgriff · Stahl · auch Markt · kaufe stahlgabel | Tischlerei | verkaufe stahlgabel |
 | Tranlampe | tranlampe | 1 × Waltran, 1 × Geschlämmter Töpferton, 1 × Flachsdocht → 1 × Tranlampe · auch Markt · kaufe tranlampe | Tischlerei | verkaufe tranlampe |
-| Traubentrester | traubentrester | 1 × als Nebenprodukt von Weinfass · kette weinfass | – | Vergorener Trester |

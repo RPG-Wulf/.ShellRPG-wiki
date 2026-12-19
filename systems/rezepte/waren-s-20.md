@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Sicheladeralge · Auensaum bis Schiefergrüne Sicheltropfmoos · Wiesenrain
+# Schiefergrüne Saumtropfhalm · Harzwald bis Schiefergrüne Sicheltropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Saumtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-saum | pflücken plant-harzwald-grass-tropf-schiefergruen-saum · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-saum |
+| Schiefergrüne Saumtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-saum | pflücken plant-wiesenrain-moss-tropf-schiefergruen-saum · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-saum |
 | Schiefergrüne Sicheladeralge · Auensaum | plant-auensaum-algae-adern-schiefergruen-sichel | pflücken plant-auensaum-algae-adern-schiefergruen-sichel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-sichel |
 | Schiefergrüne Sicheladeralge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-sichel | pflücken plant-tiefquell-algae-adern-schiefergruen-sichel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-sichel |
 | Schiefergrüne Sicheladerblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-sichel | pflücken plant-wiesenrain-flower-adern-schiefergruen-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-sichel |
@@ -103,5 +105,3 @@
 | Schiefergrüne Sicheltropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-sichel | pflücken plant-schattendach-flower-tropf-schiefergruen-sichel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-sichel |
 | Schiefergrüne Sicheltropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-sichel | pflücken plant-windrain-flower-tropf-schiefergruen-sichel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-sichel |
 | Schiefergrüne Sicheltropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-sichel | pflücken plant-tiefquell-fern-tropf-schiefergruen-sichel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-sichel |
-| Schiefergrüne Sicheltropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-sichel | pflücken plant-harzwald-grass-tropf-schiefergruen-sichel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-sichel |
-| Schiefergrüne Sicheltropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-sichel | pflücken plant-wiesenrain-moss-tropf-schiefergruen-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-sichel |

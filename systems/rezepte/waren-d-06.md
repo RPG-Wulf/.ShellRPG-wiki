@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Der einzige Knopf · Das Verbot des Schluckaufs bis Der längste Zopf · Das Echo der Braut
+# Der einzige Knopf · Das Gesetz gegen Löcher bis Der kurze Tag · Ein Hirsch aus Nebel
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Der einzige Knopf · Das Gesetz gegen Löcher | b5903 | Markt · kaufe b5903 | – | buch b5903 |
 | Der einzige Knopf · Das Verbot des Schluckaufs | b6403 | Markt · kaufe b6403 | – | buch b6403 |
 | Der einzige Knopf · Der gestohlene Duft | b5703 | Markt · kaufe b5703 | – | buch b5703 |
 | Der einzige Knopf · Der Preis der Wahrheit | b6003 | Markt · kaufe b6003 | – | buch b6003 |
@@ -104,4 +105,3 @@
 | Der kurze Tag · Die Krähe im Stiefel | b6257 | Markt · kaufe b6257 | – | buch b6257 |
 | Der kurze Tag · Die Spinne im Eis | b6457 | Markt · kaufe b6457 | – | buch b6457 |
 | Der kurze Tag · Ein Hirsch aus Nebel | b5957 | Markt · kaufe b5957 | – | buch b5957 |
-| Der längste Zopf · Das Echo der Braut | b5561 | Markt · kaufe b5561 | – | buch b5561 |

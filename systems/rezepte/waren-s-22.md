@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schieferharnisch bis Schleifsäbel aus Mithril · Glimmforst
+# Schiefergrüne Tautropfhalm · Harzwald bis Schleifsäbel aus Kupfer · Raukamm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Tautropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-tau | pflücken plant-harzwald-grass-tropf-schiefergruen-tau · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-tau |
+| Schiefergrüne Tautropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-tau | pflücken plant-wiesenrain-moss-tropf-schiefergruen-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-tau |
 | Schieferharnisch | zwerg-schieferharnisch | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Schieferharnisch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei zwerg | ausruesten zwerg-schieferharnisch |
 | Schiefermesser | slate-knife | 2 × Schiefer, 1 × Holzbündel → 1 × Schiefermesser | Steinmetz und Schliff | ausruesten slate-knife |
 | Schiffsnieten | ship-nails | 2 × Eisen aus aktivem Abbau → 1 × Schiffsnieten | Schmiede | Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken, Fischerboot · Aschenbecken · Starktakelung · +321 weitere · verwendung ship-nails |
@@ -17,6 +19,7 @@
 | Schildbeschlag aus Stahl | stahl-schildbeschlag | 1 × Stahl → 1 × Schildbeschlag aus Stahl | Schmiede | Langschild aus Stahl · Aschensund, Langschild aus Stahl · Frostgrat, Langschild aus Stahl · Glimmforst · +27 weitere · verwendung stahl-schildbeschlag |
 | Schilfbogen | gestaltwandler-schilfbogen | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Schilfbogen | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei gestaltwandler | ausruesten gestaltwandler-schilfbogen |
 | Schilfmantel | gestaltwandler-schilfmantel | Auftrag · Stimmen aus Gestaltwandler | – | ausruesten gestaltwandler-schilfmantel |
+| Schilfsud der Sieben Furten | schilfsud | 4 × Kräuter, 1 × Gluttang, 1 × Hofhonig → 1 × Schilfsud der Sieben Furten | Alchemie | Heilmittel nur gegen chronisches Schilffieber. |
 | Schilftinte | reed-ink | 1 × Kräuter, 1 × Quarz, 1 × Schreibgummi, 1 × Brunnenwasser → 1 × Schilftinte · auch Markt · kaufe reed-ink | Alchemie · Tintenwerkstatt · Werkzeug bleibt · Mörser und Stößel · Schreiber · schlangenwesen | verkaufe reed-ink |
 | Schilfwerfer | schilfgericht-schilfwerfer | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Schilfwerfer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schilfgericht | ausruesten schilfgericht-schilfwerfer |
 | Schirmblasrohr | goblin-schirmblasrohr | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Schirmblasrohr | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei goblin | ausruesten goblin-schirmblasrohr |
@@ -102,6 +105,3 @@
 | Schleifsäbel aus Kupfer · Glimmforst | weapon-schleifsaebel-copper-ingot-glimmforst | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-glimmforst |
 | Schleifsäbel aus Kupfer · Harzwacht | weapon-schleifsaebel-copper-ingot-harzwacht | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-harzwacht |
 | Schleifsäbel aus Kupfer · Raukamm | weapon-schleifsaebel-copper-ingot-raukamm | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-raukamm |
-| Schleifsäbel aus Kupfer · Silberfurt | weapon-schleifsaebel-copper-ingot-silberfurt | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-silberfurt |
-| Schleifsäbel aus Kupfer · Tiefenkrone | weapon-schleifsaebel-copper-ingot-tiefenkrone | 1 × Schwertklinge aus Kupfer, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Kupfer · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-schleifsaebel-copper-ingot-tiefenkrone |
-| Schleifsäbel aus Mithril · Glimmforst | weapon-schleifsaebel-mithril-glimmforst | 1 × Schwertklinge aus Mithril, 1 × Klingengriff, 1 × Parierbügel → 1 × Schleifsäbel aus Mithril · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-schleifsaebel-mithril-glimmforst |

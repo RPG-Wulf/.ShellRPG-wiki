@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Brustplatte aus Quarz · Harzwacht bis Butternuss
+# Brustplatte aus Mithril · Windkessel bis Butternuss
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Brustplatte aus Mithril · Windkessel | armor-brustplatte-mithril-windkessel | 2 × Panzerplatte aus Mithril, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Mithril · Windkessel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten armor-brustplatte-mithril-windkessel |
+| Brustplatte aus Quarz · Aschensund | armor-brustplatte-quartz-aschensund | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Aschensund | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-aschensund |
+| Brustplatte aus Quarz · Frostgrat | armor-brustplatte-quartz-frostgrat | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Frostgrat | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-frostgrat |
+| Brustplatte aus Quarz · Glimmforst | armor-brustplatte-quartz-glimmforst | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Glimmforst | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-glimmforst |
 | Brustplatte aus Quarz · Harzwacht | armor-brustplatte-quartz-harzwacht | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Harzwacht | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-harzwacht |
 | Brustplatte aus Quarz · Quarzsteg | armor-brustplatte-quartz-quarzsteg | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Quarzsteg | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-quarzsteg |
 | Brustplatte aus Quarz · Raukamm | armor-brustplatte-quartz-raukamm | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Raukamm | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-raukamm |

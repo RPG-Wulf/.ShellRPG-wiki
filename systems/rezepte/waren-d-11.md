@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Die Karte ohne Osten auf der treibenden Scholle · Nives bis Die leere Schale im Federgras · Maira
+# Die Karte ohne Osten auf der treibenden Scholle · Maira bis Die leere Schale im Federgras · Kelm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Die Karte ohne Osten auf der treibenden Scholle · Maira | b5146 | Markt · kaufe b5146 | – | buch b5146 |
 | Die Karte ohne Osten auf der treibenden Scholle · Nives | b5144 | Markt · kaufe b5144 | – | buch b5144 |
 | Die Karte ohne Osten auf der treibenden Scholle · Orso | b5145 | Markt · kaufe b5145 | – | buch b5145 |
 | Die Karte ohne Osten auf der treibenden Scholle · Ruun | b5147 | Markt · kaufe b5147 | – | buch b5147 |
@@ -104,4 +105,3 @@
 | Die leere Schale im Federgras · Arva | b5330 | Markt · kaufe b5330 | – | buch b5330 |
 | Die leere Schale im Federgras · Edda | b5338 | Markt · kaufe b5338 | – | buch b5338 |
 | Die leere Schale im Federgras · Kelm | b5331 | Markt · kaufe b5331 | – | buch b5331 |
-| Die leere Schale im Federgras · Maira | b5336 | Markt · kaufe b5336 | – | buch b5336 |

@@ -1,4 +1,4 @@
-# ShellRPG-wiki · v0.12.0
+# ShellRPG-wiki · v0.13.0
 
 [Waren und Rezepte](systems/rezepte/README.md) · [Betriebe und Bedarf](systems/rezepte/betriebe.md) · [Rituale und Befehle](systems/rezepte/aktionen.md) · [Bünde und Dienste](systems/rezepte/buende.md)
 
@@ -6,7 +6,14 @@ Regen bringt Gras in die Wüste. Aus der Wiese kann Wald werden. `land bilanz` z
 
 Deutsch · [English](README.en.md) · [Inhaltsverzeichnis](index.md)
 
-## Pangae · Spielanleitung für v0.34.0
+## Pangae · Spielanleitung für v0.35.0
+
+Mit `sprache schlangenwesen` hörst du den Namen der Sssrathi in der eigenen Sprache. `reiche` zeigt die Karte deines Volkes. In `ort Khervad` und `ort Vardûr` findest du zwei getrennte Reiseziele. `sage vardur` erzählt, warum die Krone im Exil blieb.
+
+Menschen starten mit 20 bis 30 Jahren. `techniken` erklärt die eigene Kampfklasse, `orden handel` führt zum Angebot der Jagdorden. `zustand` nennt Beschwerden und Ursachen. `gerichte alle` zeigt 25 Küchen.
+
+[Sprachen und Ortsnamen](systems/rezepte/sprachen.md)
+
 
 **Entwicklungsstand.** Die Versionsnummer des Wikis ist unabhängig von der Spielversion. Prüfe beim Einstieg, welchen Stand deine Spielwelt anbietet.
 

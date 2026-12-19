@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Sesam bis Slivovitz
+# Seilpanzer bis Silberner Rundschild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Seilpanzer | brueckenbund-seilpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Seilpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei brueckenbund | ausruesten brueckenbund-seilpanzer |
+| Sengendolch | glimmhueter-sengendolch | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Sengendolch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei glimmhueter | ausruesten glimmhueter-sengendolch |
+| Sense | sense | 1 × Eisenbarren, 1 × Holzstab → 1 × Sense | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Korn auf dem Acker ernten · acker ernten |
 | Sesam | sesam | ernte sesam · Bauernhof | – | verbrauchen sesam · Röstbrot mit Sesam |
 | Shamshir · Bronzearbeiten | zeug-bronze-shamshir | 2 × Bronze, 1 × Leder → 1 × Shamshir · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-shamshir |
 | Shamshir · Eisenarbeiten | zeug-eisen-shamshir | 2 × Eisenbarren, 1 × Leder → 1 × Shamshir · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-shamshir |
@@ -93,7 +96,7 @@
 | Siegeltracht · Rüstung von Vevin dem Grashüter · Schild | legend-armor-siegeltracht-vevin-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-siegeltracht-vevin-offhand |
 | Siegeltracht · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-siegeltracht-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-siegeltracht-yarro-armor |
 | Siegeltracht · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-siegeltracht-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-siegeltracht-yarro-offhand |
-| Silberbarren | silver-ingot | 2 × Silbererz, 1 × Holzkohle → 1 × Silberbarren · auch Markt · kaufe silver-ingot | Schmiede | verkaufe silver-ingot · Bannfalle, Glücksbringer, Heilsbringer · +136 weitere · verwendung silver-ingot |
+| Silberbarren | silver-ingot | 2 × Silbererz, 1 × Holzkohle → 1 × Silberbarren · auch Markt · kaufe silver-ingot | Schmiede | verkaufe silver-ingot · Bannfalle, Glücksbringer, Heilsbringer · +137 weitere · verwendung silver-ingot |
 | Silbererz | silver-ore | Markt · kaufe silver-ore | – | verkaufe silver-ore · Silberbarren |
 | Silbergabel | silbergabel | 1 × Silberbarren → 1 × Silbergabel | Schmiede · Adel ab Burg | Höfisches Silberbesteck |
 | Silberlöffel | silberloeffel | 1 × Silberbarren → 1 × Silberlöffel | Schmiede · Adel ab Burg | Höfisches Silberbesteck |
@@ -102,6 +105,3 @@
 | Silberne Taupfanne | hochelf-silberne-taupfanne | Auftrag · Pfand für Hochelfen | – | ausruesten hochelf-silberne-taupfanne |
 | Silberner Plattenharnisch | silber-harnisch | 4 × Silberbarren, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Silberner Plattenharnisch | Schmiede | ausruesten silber-harnisch |
 | Silberner Rundschild | silber-schild | 2 × Silberbarren, 1 × Leder → 1 × Silberner Rundschild | Schmiede | ausruesten silber-schild |
-| Silbernes Wolfssiegel | silber-siegel | 1 × Silberbarren, 1 × Leder → 1 × Silbernes Wolfssiegel | Schmiede | ausruesten silber-siegel |
-| Silberrindenstab | dryade-silberrindenstab | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Silberrindenstab | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei dryade | ausruesten dryade-silberrindenstab |
-| Slivovitz | slivovitz | 1 × Pflaumenwein, 1 × Feuerholz → 1 × Slivovitz | Brauerei · Werkzeug bleibt · Braufass | verbrauchen slivovitz |

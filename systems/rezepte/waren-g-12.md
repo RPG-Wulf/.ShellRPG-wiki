@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glockenwacht · Rüstung von Fendan vom Geisterlicht · Bruststück bis Großes Langschiff · Leerforstkreis · Starktakelung
+# Glockenwacht · Rüstung von Cendra der Glockenstube · Bruststück bis Großes Langschiff · Glimmhüter · Breitsegel
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glockenwacht · Rüstung von Cendra der Glockenstube · Bruststück | legend-armor-glockenwacht-cendra-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-glockenwacht-cendra-armor |
+| Glockenwacht · Rüstung von Cendra der Glockenstube · Schild | legend-armor-glockenwacht-cendra-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-glockenwacht-cendra-offhand |
+| Glockenwacht · Rüstung von Enda die Hallenwächterin · Bruststück | legend-armor-glockenwacht-enda-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 15 | ausruesten legend-armor-glockenwacht-enda-armor |
+| Glockenwacht · Rüstung von Enda die Hallenwächterin · Schild | legend-armor-glockenwacht-enda-offhand | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-armor-glockenwacht-enda-offhand |
+| Glockenwacht · Rüstung von Enva die Funkenhüterin · Bruststück | legend-armor-glockenwacht-enva-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-glockenwacht-enva-armor |
+| Glockenwacht · Rüstung von Enva die Funkenhüterin · Schild | legend-armor-glockenwacht-enva-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-glockenwacht-enva-offhand |
+| Glockenwacht · Rüstung von Fara von den Schilfstegen · Bruststück | legend-armor-glockenwacht-fara-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 17 | ausruesten legend-armor-glockenwacht-fara-armor |
+| Glockenwacht · Rüstung von Fara von den Schilfstegen · Schild | legend-armor-glockenwacht-fara-offhand | Kampfbeute · stufenabhängig | Stufe 17 | ausruesten legend-armor-glockenwacht-fara-offhand |
 | Glockenwacht · Rüstung von Fendan vom Geisterlicht · Bruststück | legend-armor-glockenwacht-fendan-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-glockenwacht-fendan-armor |
 | Glockenwacht · Rüstung von Fendan vom Geisterlicht · Schild | legend-armor-glockenwacht-fendan-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-glockenwacht-fendan-offhand |
 | Glockenwacht · Rüstung von Isto dem Rundgänger · Bruststück | legend-armor-glockenwacht-isto-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-glockenwacht-isto-armor |
@@ -45,8 +53,9 @@
 | Glücksbringer | gluecksbringer | 1 × Quarz, 1 × Riemenband, 1 × Silberbarren → 1 × Glücksbringer | Schmiede | Anlegen · +1 auf die Angriffsprobe. |
 | Glutarchiv | ember-archive | 2 × Granit, 2 × Obsidian, 1 × Glasscheibe → 1 × Glutarchiv · auch Markt · kaufe ember-archive | Steinmetz und Schliff | gebiet moeblieren ember-archive |
 | Glutbeere | glutbeere | Weiler · Bauernhof · stadt anwerben halblingsgaertner | – | verbrauchen glutbeere |
+| Glutbraten von Arghava | gericht-balrog | 1 × Schweinefleisch, 1 × Apfel, 1 × Hofhonig, 1 × Salz, 1 × Feuerholz → 1 × Glutbraten von Arghava | Küche · Tradition oder 3 Ruf bei balrog | verbrauchen gericht-balrog |
 | Glutklaue | balrog-glutklaue | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Glutklaue | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei balrog | ausruesten balrog-glutklaue |
-| Gluttang | gluttang | pflücken gluttang · riverland, sunken_forest · fruehling, winter | Stufe 1 | verbrauchen gluttang · Küstenelixier, Tanghemd, Tangrock |
+| Gluttang | gluttang | pflücken gluttang · riverland, sunken_forest · fruehling, winter | Stufe 1 | verbrauchen gluttang · Nauléier Tangpäckchen, Küstenelixier, Schilfsud der Sieben Furten · +2 weitere · verwendung gluttang |
 | Goedendag · Bronzearbeiten | zeug-bronze-goedendag | 2 × Bronze, 1 × Holzstab → 1 × Goedendag · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-goedendag |
 | Goedendag · Eisenarbeiten | zeug-eisen-goedendag | 2 × Eisenbarren, 1 × Holzstab → 1 × Goedendag · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-goedendag |
 | Goedendag · Kupferarbeiten | zeug-kupfer-goedendag | 2 × Kupfer, 1 × Holzstab → 1 × Goedendag · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-goedendag |
@@ -96,12 +105,3 @@
 | Großes Langschiff · Gegenstimmen · Breitsegel | ship-faction-gegenstimmen-langschiff | 50 × Brett, 15 × Balken, 15 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Gegenstimmen · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-gegenstimmen-langschiff |
 | Großes Langschiff · Gezeitenrat des Meervolks · Schutzplanken | ship-faction-meervolk-langschiff | 51 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Gezeitenrat des Meervolks · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-meervolk-langschiff |
 | Großes Langschiff · Glimmhüter · Breitsegel | ship-faction-glimmhueter-langschiff | 50 × Brett, 15 × Balken, 15 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Glimmhüter · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-glimmhueter-langschiff |
-| Großes Langschiff · Gratwacht · Schutzplanken | ship-faction-gratwacht-langschiff | 51 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Gratwacht · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-gratwacht-langschiff |
-| Großes Langschiff · Hangwurzeln · Eisspant | ship-faction-hangwurzeln-langschiff | 50 × Brett, 16 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Hangwurzeln · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-hangwurzeln-langschiff |
-| Großes Langschiff · Hochelfen · Eisspant | ship-race-hochelf-langschiff | 50 × Brett, 16 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Hochelfen · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-hochelf-langschiff |
-| Großes Langschiff · Hoger · Starktakelung | ship-race-hoger-langschiff | 50 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 11 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Hoger · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-race-hoger-langschiff |
-| Großes Langschiff · Hoglins · Schutzplanken | ship-race-hoglin-langschiff | 51 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Hoglins · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-race-hoglin-langschiff |
-| Großes Langschiff · Khazars · Schutzplanken | ship-faction-schlangenbund-langschiff | 51 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Khazars · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-schlangenbund-langschiff |
-| Großes Langschiff · Krugzwinger · Starktakelung | ship-faction-krugzwinger-langschiff | 50 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 11 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Krugzwinger · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-krugzwinger-langschiff |
-| Großes Langschiff · Laternenschild · Breitsegel | ship-faction-laternenschild-langschiff | 50 × Brett, 15 × Balken, 15 × Leinen, 8 × Schiffsnieten, 10 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Laternenschild · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-laternenschild-langschiff |
-| Großes Langschiff · Leerforstkreis · Starktakelung | ship-faction-leerforstkreis-langschiff | 50 × Brett, 15 × Balken, 14 × Leinen, 8 × Schiffsnieten, 11 × Hanf- und Flachstau, 6 × Holzteer → 1 × Großes Langschiff · Leerforstkreis · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leerforstkreis-langschiff |

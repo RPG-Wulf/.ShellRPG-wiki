@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Rundschild aus Ebenerz · Silberfurt bis Rundstab aus Kupfer · Harzwacht
+# Rundschild aus Ebenerz · Schattentau bis Rundstab aus Kupfer · Glimmforst
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Rundschild aus Ebenerz · Schattentau | armor-rundschild-ebon-ore-ingot-schattentau | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Schattentau | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-schattentau |
 | Rundschild aus Ebenerz · Silberfurt | armor-rundschild-ebon-ore-ingot-silberfurt | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Silberfurt | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-silberfurt |
 | Rundschild aus Ebenerz · Tiefenkrone | armor-rundschild-ebon-ore-ingot-tiefenkrone | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Tiefenkrone | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-tiefenkrone |
 | Rundschild aus Ebenerz · Windkessel | armor-rundschild-ebon-ore-ingot-windkessel | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Windkessel | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-windkessel |
@@ -104,4 +105,3 @@
 | Rundstab aus Feuerstein · Silberfurt | weapon-rundstab-flint-nodule-silberfurt | 2 × Feuerstein, 1 × Holzstab → 1 × Rundstab aus Feuerstein · Silberfurt | Schmiede · Stufe 1 | ausruesten weapon-rundstab-flint-nodule-silberfurt |
 | Rundstab aus Feuerstein · Tiefenkrone | weapon-rundstab-flint-nodule-tiefenkrone | 2 × Feuerstein, 1 × Holzstab → 1 × Rundstab aus Feuerstein · Tiefenkrone | Schmiede · Stufe 1 | ausruesten weapon-rundstab-flint-nodule-tiefenkrone |
 | Rundstab aus Kupfer · Glimmforst | weapon-rundstab-copper-ingot-glimmforst | 1 × Schaftbeschlag aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Rundstab aus Kupfer · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-rundstab-copper-ingot-glimmforst |
-| Rundstab aus Kupfer · Harzwacht | weapon-rundstab-copper-ingot-harzwacht | 1 × Schaftbeschlag aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Rundstab aus Kupfer · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-rundstab-copper-ingot-harzwacht |

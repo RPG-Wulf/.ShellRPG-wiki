@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dunstblaue Hangtropfblüte · Schattendach bis Dunstblaue Lehmtropfblüte · Gratkante
+# Dunstblaue Hangtropfblüte · Gratkante bis Dunstblaue Lehmtropfblüte · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Dunstblaue Hangtropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-hang | pflücken plant-gratkante-flower-tropf-dunstblau-hang · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-hang |
 | Dunstblaue Hangtropfblüte · Schattendach | plant-schattendach-flower-tropf-dunstblau-hang | pflücken plant-schattendach-flower-tropf-dunstblau-hang · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-dunstblau-hang |
 | Dunstblaue Hangtropfblüte · Windrain | plant-windrain-flower-tropf-dunstblau-hang | pflücken plant-windrain-flower-tropf-dunstblau-hang · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-dunstblau-hang |
 | Dunstblaue Hangtropffarn · Tiefquell | plant-tiefquell-fern-tropf-dunstblau-hang | pflücken plant-tiefquell-fern-tropf-dunstblau-hang · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-dunstblau-hang |
@@ -104,4 +105,3 @@
 | Dunstblaue Lehmtropfblüte · Aschensenke | plant-aschensenke-flower-tropf-dunstblau-lehm | pflücken plant-aschensenke-flower-tropf-dunstblau-lehm · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-dunstblau-lehm |
 | Dunstblaue Lehmtropfblüte · Auensaum | plant-auensaum-flower-tropf-dunstblau-lehm | pflücken plant-auensaum-flower-tropf-dunstblau-lehm · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-dunstblau-lehm |
 | Dunstblaue Lehmtropfblüte · Glimmhain | plant-glimmhain-flower-tropf-dunstblau-lehm | pflücken plant-glimmhain-flower-tropf-dunstblau-lehm · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-dunstblau-lehm |
-| Dunstblaue Lehmtropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-lehm | pflücken plant-gratkante-flower-tropf-dunstblau-lehm · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-lehm |

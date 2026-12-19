@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Gabelkopf aus Eisen bis Glimmgoldene Bruchbandhalm · Aschensenke
+# Gabelkopf aus Eisen bis Glimmgoldene Bruchadermoos · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -14,6 +14,7 @@
 | Gada · Stahlarbeiten | zeug-stahl-gada | 2 × Stahl, 1 × Holzstab → 1 × Gada · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-gada |
 | Gada · Titanarbeiten | zeug-titan-gada | 2 × Titanbarren, 1 × Holzstab → 1 × Gada · Titanarbeiten | Schmiede | ausruesten zeug-titan-gada |
 | Gärfass | gaerfass | 4 × Brett, 1 × Eisenbarren, 1 × Harzleim → 1 × Gärfass | Tischlerei | gebiet moeblieren gaerfass · Abteibier, Apfel-Himbeer-Wein, Apfel-Mango-Wein · +250 weitere · verwendung gaerfass |
+| Gästekuchen von Mellwick | gericht-halbling | 1 × Zwetschge, 1 × Feines Brotmehl, 1 × Hühnerei, 1 × Hofmilch, 1 × Feuerholz → 1 × Gästekuchen von Mellwick | Küche · Tradition oder 3 Ruf bei halbling | verbrauchen gericht-halbling |
 | Galiamelone | galiamelone | ernte galiamelone · Bauernhof | – | verbrauchen galiamelone · Fruchtkaltschale mit Galiamelone, Galiamelone-Wein |
 | Galiamelone-Wein | wein-galiamelone | 4 × Galiamelone, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Galiamelone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-galiamelone |
 | Gallapfel | oak-gall | Markt · kaufe oak-gall | – | verkaufe oak-gall · Eisengallustinte |
@@ -54,7 +55,8 @@
 | Gerichtsschuppenmantel | schilfgericht-gerichtsschuppenmantel | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Gerichtsschuppenmantel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schilfgericht | ausruesten schilfgericht-gerichtsschuppenmantel |
 | Geröllspeer | troll-geroellspeer | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Geröllspeer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei troll | ausruesten troll-geroellspeer |
 | Gerösteter Faserhanf | roesthanf | 3 × Faserhanfstängel, 2 × Brunnenwasser → 1 × Gerösteter Faserhanf | Textil und Leder · Seilerei | Gehechelter Langhanf |
-| Gerste | barley | hof · Tierhaltung, Felder oder Betrieb | – | brauerei maelzen · Schafmischfutter |
+| Gerste | barley | hof · Tierhaltung, Felder oder Betrieb | – | brauerei maelzen · Rauchpfanne von Haurn, Gerstenkessel von Khervad, Schafmischfutter |
+| Gerstenkessel von Khervad | gericht-zwerg | 1 × Gerste, 1 × Schweinefleisch, 1 × Rüben, 1 × Brunnenwasser, 1 × Feuerholz → 1 × Gerstenkessel von Khervad | Küche · Tradition oder 3 Ruf bei zwerg | verbrauchen gericht-zwerg |
 | Gerstenmalz | barley-malt | brauerei maelzen · 3 Gerste ergeben 2 Gerstenmalz | – | brauerei brauen · Abteibier, Auenbier, Malzschrot · +1 weitere · verwendung barley-malt |
 | Geschlämmter Töpferton | ton | 3 × Grubenlehm → 2 × Geschlämmter Töpferton · auch Markt · kaufe ton | Tischlerei | verkaufe ton · Amphora · Transportgefäß, Dolium · Gärgefäß, Schmiedeesse · +8 weitere · verwendung ton |
 | Geschlagenes Blattgold | blattgold | 1 × Goldbarren → 4 × Geschlagenes Blattgold | Schmiede | Vergoldeter Riegelpsalter |
@@ -64,8 +66,14 @@
 | Getreideschrot | schrot | 1 × Gereinigtes Korn → 1 × Getreideschrot · auch Markt · kaufe schrot | Küche · Werkzeug bleibt · Mörser und Stößel | verkaufe schrot · Fruchtbrei mit Abiu, Fruchtbrei mit Affenbrotfrucht, Fruchtbrei mit Atemoya · +34 weitere · verwendung schrot |
 | Gewaschene Schafwolle | waschwolle | 1 × Schafwolle, 1 × Feuerholz → 1 × Gewaschene Schafwolle + 1 × Wollfett · auch Markt · kaufe waschwolle | Textil und Leder · Werkzeug bleibt · Waschzuber | verkaufe waschwolle · Kardierte Wolle |
 | Gewebter Teppich | teppich | 2 × Wollstoff, 2 × Leinengarn → 1 × Gewebter Teppich · auch Markt · kaufe teppich | Textil und Leder | gebiet moeblieren teppich · Königliches Himmelbett |
+| Geweihter Bolzen | geweihter-bolzen | 3 × Bolzen mit Eisenspitze, 1 × Weihwasser → 3 × Geweihter Bolzen | Tischlerei · Pfeilmacherei · Vampyrjäger oder Wolfsmeisterei · orden handel | ausruesten geweihter-bolzen |
+| Geweihter Harnisch | geweihter-harnisch | 2 × Panzerplatte aus Eisen, 1 × Panzerfutter, 2 × Ledergurt, 2 × Riemenband, 1 × Weihwasser → 1 × Geweihter Harnisch | Schmiede · Vampyrjäger oder Wolfsmeisterei · orden handel | ausruesten geweihter-harnisch |
+| Geweihter Pfeil | geweihter-pfeil | 3 × Pfeil mit Eisenspitze, 1 × Weihwasser → 3 × Geweihter Pfeil | Tischlerei · Pfeilmacherei · Vampyrjäger oder Wolfsmeisterei · orden handel | ausruesten geweihter-pfeil |
+| Geweihtes Schwert | geweihtes-schwert | 1 × Ritterschwert · Eisenarbeiten, 1 × Weihwasser → 1 × Geweihtes Schwert | Schmiede · Vampyrjäger oder Wolfsmeisterei · orden handel | ausruesten geweihtes-schwert |
 | Gewundene Uferspange | amazone-gewundene-uferspange | Auftrag · Pfand für Amazonen | – | ausruesten amazone-gewundene-uferspange |
 | Gezeitenpult | tide-lectern | 3 × Brett, 2 × Kupfererz, 2 × Holzkeil → 1 × Gezeitenpult · auch Markt · kaufe tide-lectern | Tischlerei | gebiet moeblieren tide-lectern |
+| Giftbolzen | gift-bolzen | 3 × Bolzen mit Eisenspitze, 1 × Schattenharz aus dem Riss → 3 × Giftbolzen | Tischlerei · Pfeilmacherei | ausruesten gift-bolzen |
+| Giftpfeil | gift-pfeil | 3 × Pfeil mit Eisenspitze, 1 × Schattenharz aus dem Riss → 3 × Giftpfeil | Tischlerei · Pfeilmacherei | ausruesten gift-pfeil |
 | Gladius · Bronzearbeiten | zeug-bronze-gladius | 2 × Bronze, 1 × Leder → 1 × Gladius · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-gladius |
 | Gladius · Eisenarbeiten | zeug-eisen-gladius | 2 × Eisenbarren, 1 × Leder → 1 × Gladius · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-gladius |
 | Gladius · Kupferarbeiten | zeug-kupfer-gladius | 2 × Kupfer, 1 × Leder → 1 × Gladius · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-gladius |
@@ -88,7 +96,7 @@
 | Glefe · Silberarbeiten | zeug-silber-glefe | 2 × Silberbarren, 1 × Holzstab → 1 × Glefe · Silberarbeiten | Schmiede | ausruesten zeug-silber-glefe |
 | Glefe · Stahlarbeiten | zeug-stahl-glefe | 2 × Stahl, 1 × Holzstab → 1 × Glefe · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-glefe |
 | Glefe · Titanarbeiten | zeug-titan-glefe | 2 × Titanbarren, 1 × Holzstab → 1 × Glefe · Titanarbeiten | Schmiede | ausruesten zeug-titan-glefe |
-| Glimmaufguss | glimmer-mana-infusion | 2 × Kräuter, 1 × Quarz, 1 × Salz → 1 × Glimmaufguss | Alchemie · Manastube | verbrauchen glimmer-mana-infusion |
+| Glimmaufguss | glimmer-mana-infusion | 2 × Kräuter, 1 × Quarz, 1 × Salz → 1 × Glimmaufguss | Alchemie · Manastube | verbrauchen glimmer-mana-infusion · Magischer Bolzen, Magischer Pfeil |
 | Glimmbogen | elf-glimmbogen | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Glimmbogen | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei elf | ausruesten elf-glimmbogen |
 | Glimmgoldene Bruchaderalge · Auensaum | plant-auensaum-algae-adern-glimmgold-bruch | pflücken plant-auensaum-algae-adern-glimmgold-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-glimmgold-bruch |
 | Glimmgoldene Bruchaderalge · Tiefquell | plant-tiefquell-algae-adern-glimmgold-bruch | pflücken plant-tiefquell-algae-adern-glimmgold-bruch · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-glimmgold-bruch |
@@ -97,11 +105,3 @@
 | Glimmgoldene Bruchaderfarn · Schattendach | plant-schattendach-fern-adern-glimmgold-bruch | pflücken plant-schattendach-fern-adern-glimmgold-bruch · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-glimmgold-bruch |
 | Glimmgoldene Bruchaderhalm · Windrain | plant-windrain-grass-adern-glimmgold-bruch | pflücken plant-windrain-grass-adern-glimmgold-bruch · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-glimmgold-bruch |
 | Glimmgoldene Bruchadermoos · Glimmhain | plant-glimmhain-moss-adern-glimmgold-bruch | pflücken plant-glimmhain-moss-adern-glimmgold-bruch · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-moss-adern-glimmgold-bruch |
-| Glimmgoldene Bruchadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-bruch | pflücken plant-gratkante-moss-adern-glimmgold-bruch · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-bruch |
-| Glimmgoldene Bruchadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-bruch | pflücken plant-sporenmulde-moss-adern-glimmgold-bruch · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-bruch |
-| Glimmgoldene Bruchaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-bruch | pflücken plant-aschensenke-shrub-adern-glimmgold-bruch · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-bruch |
-| Glimmgoldene Bruchbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-bruch | pflücken plant-harzwald-flower-band-glimmgold-bruch · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandblüte · Windrain | plant-windrain-flower-band-glimmgold-bruch | pflücken plant-windrain-flower-band-glimmgold-bruch · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-bruch | pflücken plant-glimmhain-fern-band-glimmgold-bruch · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-bruch | pflücken plant-sporenmulde-fern-band-glimmgold-bruch · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-bruch |
-| Glimmgoldene Bruchbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-bruch | pflücken plant-aschensenke-grass-band-glimmgold-bruch · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-bruch |

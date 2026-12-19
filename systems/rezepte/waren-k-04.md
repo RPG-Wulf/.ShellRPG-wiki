@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Knotenjacke bis Küstenbogen aus Bronze · Silberfurt
+# Knoblauchkranz bis Küstenbogen aus Bronze · Harzwacht
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Knoblauchkranz | knoblauchkranz | 3 × Knoblauch, 1 × Hanfgarn → 1 × Knoblauchkranz | Textil und Leder · Seilerei | schutz knoblauch · dämpft sechs Vampyrangriffe, heilt keinen Biss. |
+| Knochenplattenpanzer | urzeitblut-knochenplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Knochenplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei urzeitblut | ausruesten urzeitblut-knochenplattenpanzer |
 | Knotenjacke | brueckenbund-knotenjacke | Auftrag · Stimmen aus Brückenbund | – | ausruesten brueckenbund-knotenjacke |
 | Kochbanane | kochbanane | ernte kochbanane · Bauernhof | – | Gemüsepfanne mit Kochbanane |
 | Kochplattenpanzer | oger-kochplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Kochplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei oger | ausruesten oger-kochplattenpanzer |
@@ -19,12 +21,12 @@
 | Kokospflaume-Wein | wein-kokospflaume | 4 × Kokospflaume, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Kokospflaume-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kokospflaume |
 | Kokum | kokum | ernte kokum · Bauernhof | – | verbrauchen kokum · Fruchtkaltschale mit Kokum, Kokum-Wein |
 | Kokum-Wein | wein-kokum | 4 × Kokum, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Kokum-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kokum |
-| Kompositbogen · Bronzearbeiten | zeug-bronze-kompositbogen | 2 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Kompositbogen · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-kompositbogen |
-| Kompositbogen · Eisenarbeiten | zeug-eisen-kompositbogen | 2 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Kompositbogen · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-kompositbogen |
-| Kompositbogen · Kupferarbeiten | zeug-kupfer-kompositbogen | 2 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Kompositbogen · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-kompositbogen |
-| Kompositbogen · Silberarbeiten | zeug-silber-kompositbogen | 2 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Kompositbogen · Silberarbeiten | Schmiede | ausruesten zeug-silber-kompositbogen |
-| Kompositbogen · Stahlarbeiten | zeug-stahl-kompositbogen | 2 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Kompositbogen · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-kompositbogen |
-| Kompositbogen · Titanarbeiten | zeug-titan-kompositbogen | 2 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Kompositbogen · Titanarbeiten | Schmiede | ausruesten zeug-titan-kompositbogen |
+| Kompositbogen · Bronzearbeiten | zeug-bronze-kompositbogen | 1 × Bronze, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kompositbogen · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-kompositbogen |
+| Kompositbogen · Eisenarbeiten | zeug-eisen-kompositbogen | 1 × Eisenbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kompositbogen · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-kompositbogen |
+| Kompositbogen · Kupferarbeiten | zeug-kupfer-kompositbogen | 1 × Kupfer, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kompositbogen · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-kompositbogen |
+| Kompositbogen · Silberarbeiten | zeug-silber-kompositbogen | 1 × Silberbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kompositbogen · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-kompositbogen |
+| Kompositbogen · Stahlarbeiten | zeug-stahl-kompositbogen | 1 × Stahl, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kompositbogen · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-kompositbogen |
+| Kompositbogen · Titanarbeiten | zeug-titan-kompositbogen | 1 × Titanbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Kompositbogen · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-kompositbogen |
 | Kompott mit Apfel | gericht-apfel | 2 × Apfel, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Kompott mit Apfel | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-apfel |
 | Kompott mit Birne | gericht-birne | 2 × Birne, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Kompott mit Birne | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-birne |
 | Kompott mit Elsbeere | gericht-elsbeere | 2 × Elsbeere, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Kompott mit Elsbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-elsbeere |
@@ -103,5 +105,3 @@
 | Kürbiskern | kuerbiskern | ernte kuerbiskern · Bauernhof | – | verbrauchen kuerbiskern · Röstbrot mit Kürbiskern |
 | Küstenbogen aus Bronze · Glimmforst | weapon-kuestenbogen-bronze-ingot-glimmforst | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Glimmforst | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-glimmforst |
 | Küstenbogen aus Bronze · Harzwacht | weapon-kuestenbogen-bronze-ingot-harzwacht | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Harzwacht | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-harzwacht |
-| Küstenbogen aus Bronze · Raukamm | weapon-kuestenbogen-bronze-ingot-raukamm | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Raukamm | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-raukamm |
-| Küstenbogen aus Bronze · Silberfurt | weapon-kuestenbogen-bronze-ingot-silberfurt | 1 × Bogenrohling, 1 × Bogensehne, 1 × Bronze → 1 × Küstenbogen aus Bronze · Silberfurt | Tischlerei · Bognerei · Stufe 3 | ausruesten weapon-kuestenbogen-bronze-ingot-silberfurt |

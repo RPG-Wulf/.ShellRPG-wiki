@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Nebelbandhalm · Gratkante bis Glimmgoldene Regenbandhalm · Aschensenke
+# Glimmgoldene Nebeladermoos · Gratkante bis Glimmgoldene Regenadermoos · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Nebeladermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-nebel | pflücken plant-gratkante-moss-adern-glimmgold-nebel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-nebel |
+| Glimmgoldene Nebeladermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-nebel | pflücken plant-sporenmulde-moss-adern-glimmgold-nebel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-nebel |
+| Glimmgoldene Nebeladerstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-nebel | pflücken plant-aschensenke-shrub-adern-glimmgold-nebel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-nebel |
+| Glimmgoldene Nebelbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-nebel | pflücken plant-harzwald-flower-band-glimmgold-nebel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-nebel |
+| Glimmgoldene Nebelbandblüte · Windrain | plant-windrain-flower-band-glimmgold-nebel | pflücken plant-windrain-flower-band-glimmgold-nebel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-nebel |
+| Glimmgoldene Nebelbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-nebel | pflücken plant-glimmhain-fern-band-glimmgold-nebel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-nebel |
+| Glimmgoldene Nebelbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-nebel | pflücken plant-sporenmulde-fern-band-glimmgold-nebel · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-nebel |
+| Glimmgoldene Nebelbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-nebel | pflücken plant-aschensenke-grass-band-glimmgold-nebel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-nebel |
 | Glimmgoldene Nebelbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-nebel | pflücken plant-gratkante-grass-band-glimmgold-nebel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-nebel |
 | Glimmgoldene Nebelbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-nebel | pflücken plant-wiesenrain-grass-band-glimmgold-nebel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-nebel |
 | Glimmgoldene Nebelbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-nebel | pflücken plant-auensaum-moss-band-glimmgold-nebel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-nebel |
@@ -97,11 +105,3 @@
 | Glimmgoldene Regenaderfarn · Schattendach | plant-schattendach-fern-adern-glimmgold-regen | pflücken plant-schattendach-fern-adern-glimmgold-regen · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-glimmgold-regen |
 | Glimmgoldene Regenaderhalm · Windrain | plant-windrain-grass-adern-glimmgold-regen | pflücken plant-windrain-grass-adern-glimmgold-regen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-glimmgold-regen |
 | Glimmgoldene Regenadermoos · Glimmhain | plant-glimmhain-moss-adern-glimmgold-regen | pflücken plant-glimmhain-moss-adern-glimmgold-regen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-moss-adern-glimmgold-regen |
-| Glimmgoldene Regenadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-regen | pflücken plant-gratkante-moss-adern-glimmgold-regen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-regen |
-| Glimmgoldene Regenadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-regen | pflücken plant-sporenmulde-moss-adern-glimmgold-regen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-regen |
-| Glimmgoldene Regenaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-regen | pflücken plant-aschensenke-shrub-adern-glimmgold-regen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-regen |
-| Glimmgoldene Regenbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-regen | pflücken plant-harzwald-flower-band-glimmgold-regen · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-regen |
-| Glimmgoldene Regenbandblüte · Windrain | plant-windrain-flower-band-glimmgold-regen | pflücken plant-windrain-flower-band-glimmgold-regen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-regen |
-| Glimmgoldene Regenbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-regen | pflücken plant-glimmhain-fern-band-glimmgold-regen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-regen |
-| Glimmgoldene Regenbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-regen | pflücken plant-sporenmulde-fern-band-glimmgold-regen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-regen |
-| Glimmgoldene Regenbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-regen | pflücken plant-aschensenke-grass-band-glimmgold-regen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-regen |

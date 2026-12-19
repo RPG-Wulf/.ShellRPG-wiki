@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Rundstab aus Kupfer · Raukamm bis Rutilerz
+# Rundstab aus Kupfer · Harzwacht bis Rutilerz
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Rundstab aus Kupfer · Harzwacht | weapon-rundstab-copper-ingot-harzwacht | 1 × Schaftbeschlag aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Rundstab aus Kupfer · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-rundstab-copper-ingot-harzwacht |
 | Rundstab aus Kupfer · Raukamm | weapon-rundstab-copper-ingot-raukamm | 1 × Schaftbeschlag aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Rundstab aus Kupfer · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-rundstab-copper-ingot-raukamm |
 | Rundstab aus Kupfer · Silberfurt | weapon-rundstab-copper-ingot-silberfurt | 1 × Schaftbeschlag aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Rundstab aus Kupfer · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-rundstab-copper-ingot-silberfurt |
 | Rundstab aus Kupfer · Tiefenkrone | weapon-rundstab-copper-ingot-tiefenkrone | 1 × Schaftbeschlag aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Rundstab aus Kupfer · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-rundstab-copper-ingot-tiefenkrone |

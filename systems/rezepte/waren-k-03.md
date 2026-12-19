@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Kettenrock aus Feuerstein · Glimmforst bis Knochenplattenpanzer
+# Kettenrock aus Feuerstein · Glimmforst bis Knoblauch
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -63,6 +63,7 @@
 | Kettenrock aus Stahl · Silberfurt | armor-kettenrock-steel-ingot-silberfurt | 2 × Ringgeflecht aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Kettenrock aus Stahl · Silberfurt | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-kettenrock-steel-ingot-silberfurt |
 | Kettenrock aus Stahl · Tiefenkrone | armor-kettenrock-steel-ingot-tiefenkrone | 2 × Ringgeflecht aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Kettenrock aus Stahl · Tiefenkrone | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-kettenrock-steel-ingot-tiefenkrone |
 | Kettenrock aus Stahl · Windkessel | armor-kettenrock-steel-ingot-windkessel | 2 × Ringgeflecht aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Kettenrock aus Stahl · Windkessel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-kettenrock-steel-ingot-windkessel |
+| Kezzis Knusperrüben | gericht-goblin | 1 × Rüben, 1 × Ingwer, 1 × Hofhonig, 1 × Feuerholz → 1 × Kezzis Knusperrüben | Küche · Tradition oder 3 Ruf bei goblin | verbrauchen gericht-goblin |
 | Khopesh · Bronzearbeiten | zeug-bronze-khopesh | 2 × Bronze, 1 × Leder → 1 × Khopesh · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-khopesh |
 | Khopesh · Eisenarbeiten | zeug-eisen-khopesh | 2 × Eisenbarren, 1 × Leder → 1 × Khopesh · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-khopesh |
 | Khopesh · Kupferarbeiten | zeug-kupfer-khopesh | 2 × Kupfer, 1 × Leder → 1 × Khopesh · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-khopesh |
@@ -80,7 +81,8 @@
 | Kilidsch · Titanarbeiten | zeug-titan-kilidsch | 2 × Titanbarren, 1 × Leder → 1 × Kilidsch · Titanarbeiten | Schmiede | ausruesten zeug-titan-kilidsch |
 | Kinnow | kinnow | ernte kinnow · Bauernhof | – | verbrauchen kinnow · Marmelade mit Kinnow, Kinnow-Wein |
 | Kinnow-Wein | wein-kinnow | 4 × Kinnow, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Kinnow-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kinnow |
-| Kirsche | kirsche | ernte kirsche · Bauernhof | – | verbrauchen kirsche · Mus mit Kirsche, Kirschwein |
+| Kirschbraten von Evarai | gericht-waldelf | 1 × Wildbret, 1 × Kirsche, 1 × Hofhonig, 1 × Salz, 1 × Feuerholz → 1 × Kirschbraten von Evarai | Küche · Tradition oder 3 Ruf bei waldelf | verbrauchen gericht-waldelf |
+| Kirsche | kirsche | ernte kirsche · Bauernhof | – | verbrauchen kirsche · Ishas rote Schale, Mus mit Kirsche, Kirschbraten von Evarai · +1 weitere · verwendung kirsche |
 | Kirschpflaume | kirschpflaume | ernte kirschpflaume · Bauernhof | – | verbrauchen kirschpflaume · Mus mit Kirschpflaume, Kirschpflaume-Wein |
 | Kirschpflaume-Wein | wein-kirschpflaume | 4 × Kirschpflaume, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Kirschpflaume-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-kirschpflaume |
 | Kirschwasser | kirschwasser | 1 × Kirschwein, 1 × Feuerholz → 1 × Kirschwasser | Brauerei · Werkzeug bleibt · Braufass | verbrauchen kirschwasser |
@@ -102,6 +104,4 @@
 | Klippenbeere | klippenbeere | pflücken klippenbeere · mountain, forest · sommer, herbst | Stufe 1 | verbrauchen klippenbeere · Fruchtaufstrich mit Klippenbeere, Wandertrunk, Klippenbeerwein |
 | Klippenbeerwein | wein-klippenbeere | 4 × Klippenbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Klippenbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-klippenbeere |
 | Klosterhefe | abteihefe | 1 × Hofhonig, 1 × Gereinigtes Korn, 1 × Brunnenwasser → 3 × Klosterhefe | Brauerei · Abtei | Abteibier |
-| Knoblauch | knoblauch | Bauernhof · hof saeen knoblauch | – | Knoblauchkranz und Fischsuppe · Fischsuppe, Knoblauchkranz |
-| Knoblauchkranz | knoblauchkranz | 3 × Knoblauch, 1 × Hanfgarn → 1 × Knoblauchkranz | Textil und Leder · Seilerei | schutz knoblauch · dämpft sechs Vampyrangriffe, heilt keinen Biss. |
-| Knochenplattenpanzer | urzeitblut-knochenplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Knochenplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei urzeitblut | ausruesten urzeitblut-knochenplattenpanzer |
+| Knoblauch | knoblauch | Bauernhof · hof saeen knoblauch | – | Knoblauchkranz und Fischsuppe · Fischsuppe, Fischtopf der Oryaden, Omas Festtagslaib · +3 weitere · verwendung knoblauch |

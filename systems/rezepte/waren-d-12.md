@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Die leere Schale im Federgras · Nives bis Die Salzstimme · Der schlafende Wal
+# Die leere Schale im Federgras · Maira bis Die Salzstimme · Der Knoten im Strom
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Die leere Schale im Federgras · Maira | b5336 | Markt · kaufe b5336 | – | buch b5336 |
 | Die leere Schale im Federgras · Nives | b5334 | Markt · kaufe b5334 | – | buch b5334 |
 | Die leere Schale im Federgras · Orso | b5335 | Markt · kaufe b5335 | – | buch b5335 |
 | Die leere Schale im Federgras · Ruun | b5337 | Markt · kaufe b5337 | – | buch b5337 |
@@ -104,4 +105,3 @@
 | Die Salzstimme · Das Lied aus Eisen | b6406 | Markt · kaufe b6406 | – | buch b6406 |
 | Die Salzstimme · Der Garten der Ohren | b5506 | Markt · kaufe b5506 | – | buch b5506 |
 | Die Salzstimme · Der Knoten im Strom | b5906 | Markt · kaufe b5906 | – | buch b5906 |
-| Die Salzstimme · Der schlafende Wal | b6206 | Markt · kaufe b6206 | – | buch b6206 |

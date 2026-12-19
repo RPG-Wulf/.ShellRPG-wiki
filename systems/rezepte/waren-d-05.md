@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Der blaue Faden auf den sieben Hügeln · Edda bis Der einzige Knopf · Das Gesetz gegen Löcher
+# Der blaue Faden auf den sieben Hügeln · Arva bis Der einarmige Salo · Die unbekannte Erbin
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Der blaue Faden auf den sieben Hügeln · Arva | b5410 | Markt · kaufe b5410 | – | buch b5410 |
 | Der blaue Faden auf den sieben Hügeln · Edda | b5418 | Markt · kaufe b5418 | – | buch b5418 |
 | Der blaue Faden auf den sieben Hügeln · Kelm | b5411 | Markt · kaufe b5411 | – | buch b5411 |
 | Der blaue Faden auf den sieben Hügeln · Maira | b5416 | Markt · kaufe b5416 | – | buch b5416 |
@@ -104,4 +105,3 @@
 | Der einarmige Salo · Die Rechnung des Schmieds | b5705 | Markt · kaufe b5705 | – | buch b5705 |
 | Der einarmige Salo · Die Stimme der Menge | b6305 | Markt · kaufe b6305 | – | buch b6305 |
 | Der einarmige Salo · Die unbekannte Erbin | b5505 | Markt · kaufe b5505 | – | buch b5505 |
-| Der einzige Knopf · Das Gesetz gegen Löcher | b5903 | Markt · kaufe b5903 | – | buch b5903 |

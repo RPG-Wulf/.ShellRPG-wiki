@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fuchsbogen · Erbstück von Merris von den Tauterrassen bis Furtversprechen · Rüstung von Cendra der Glockenstube · Schild
+# Fuchsbogen · Erbstück von Fendan vom Geisterlicht bis Furtversprechen · Rüstung von Bera vom Moosbruch · Schild
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fuchsbogen · Erbstück von Fendan vom Geisterlicht | legend-weapon-fuchsbogen-fendan | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-weapon-fuchsbogen-fendan |
+| Fuchsbogen · Erbstück von Isto dem Rundgänger | legend-weapon-fuchsbogen-isto | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-fuchsbogen-isto |
+| Fuchsbogen · Erbstück von Leskar von der Sternenbank | legend-weapon-fuchsbogen-leskar | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-leskar |
+| Fuchsbogen · Erbstück von Linna vom Fenstergrat | legend-weapon-fuchsbogen-linna | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-linna |
 | Fuchsbogen · Erbstück von Merris von den Tauterrassen | legend-weapon-fuchsbogen-merris | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-fuchsbogen-merris |
 | Fuchsbogen · Erbstück von Mirve von den Neun Furtsteinen | legend-weapon-fuchsbogen-mirve | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-weapon-fuchsbogen-mirve |
 | Fuchsbogen · Erbstück von Norvek der Salzsucher | legend-weapon-fuchsbogen-norvek | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-fuchsbogen-norvek |
@@ -101,7 +105,3 @@
 | Furtversprechen · Rüstung von Anrik dem Nebelläufer · Schild | legend-armor-furtversprechen-anrik-offhand | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-armor-furtversprechen-anrik-offhand |
 | Furtversprechen · Rüstung von Bera vom Moosbruch · Bruststück | legend-armor-furtversprechen-bera-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-furtversprechen-bera-armor |
 | Furtversprechen · Rüstung von Bera vom Moosbruch · Schild | legend-armor-furtversprechen-bera-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-furtversprechen-bera-offhand |
-| Furtversprechen · Rüstung von Brannok unter den Glimmerbögen · Bruststück | legend-armor-furtversprechen-brannok-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-furtversprechen-brannok-armor |
-| Furtversprechen · Rüstung von Brannok unter den Glimmerbögen · Schild | legend-armor-furtversprechen-brannok-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-furtversprechen-brannok-offhand |
-| Furtversprechen · Rüstung von Cendra der Glockenstube · Bruststück | legend-armor-furtversprechen-cendra-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-furtversprechen-cendra-armor |
-| Furtversprechen · Rüstung von Cendra der Glockenstube · Schild | legend-armor-furtversprechen-cendra-offhand | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-armor-furtversprechen-cendra-offhand |

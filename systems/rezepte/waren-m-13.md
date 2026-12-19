@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Moosbraune Tautropfblüte · Gratkante bis Myzelrohr
+# Moosbraune Tautropfblüte · Auensaum bis Myzelrohr
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Moosbraune Tautropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-tau | pflücken plant-auensaum-flower-tropf-moosbraun-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-tau |
+| Moosbraune Tautropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-tau | pflücken plant-glimmhain-flower-tropf-moosbraun-tau · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-tau |
 | Moosbraune Tautropfblüte · Gratkante | plant-gratkante-flower-tropf-moosbraun-tau | pflücken plant-gratkante-flower-tropf-moosbraun-tau · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-moosbraun-tau |
 | Moosbraune Tautropfblüte · Schattendach | plant-schattendach-flower-tropf-moosbraun-tau | pflücken plant-schattendach-flower-tropf-moosbraun-tau · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-moosbraun-tau |
 | Moosbraune Tautropfblüte · Windrain | plant-windrain-flower-tropf-moosbraun-tau | pflücken plant-windrain-flower-tropf-moosbraun-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-moosbraun-tau |
@@ -27,6 +29,7 @@
 | Morgenstern · Titanarbeiten | zeug-titan-morgenstern | 2 × Titanbarren, 1 × Holzstab → 1 × Morgenstern · Titanarbeiten | Schmiede | ausruesten zeug-titan-morgenstern |
 | Moschus Erdbeere | moschus-erdbeere | ernte moschus-erdbeere · Bauernhof | – | verbrauchen moschus-erdbeere · Fruchtaufstrich mit Moschus Erdbeere, Moschus Erdbeere-Wein |
 | Moschus Erdbeere-Wein | wein-moschus-erdbeere | 4 × Moschus Erdbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Moschus Erdbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-moschus-erdbeere |
+| Mückenschleier | mueckenschleier | 1 × Leinen, 2 × Hanfgarn → 1 × Mückenschleier | Textil und Leder | Im Gepäck schützt er beim Leeren von Reusen. |
 | Mühlenbrot | muehlenbrot | 2 × Feines Mühlenmehl, 1 × Brunnenwasser, 1 × Salz, 1 × Brauhefe → 3 × Mühlenbrot | Küche · Backhaus | verbrauchen muehlenbrot |
 | Mühlrad | muehlrad | 4 × Brett, 3 × Holzstab, 2 × Eisenwinkel → 1 × Mühlrad | Mechanik | Wasserrad |
 | Mühlstein | muehlstein | 2 × Granit, 1 × Felsbrocken → 1 × Mühlstein | Steinmetz und Schliff | Malzschrot, Feines Mühlenmehl |

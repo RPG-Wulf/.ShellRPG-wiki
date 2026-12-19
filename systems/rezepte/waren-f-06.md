@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fruchtaufstrich mit Camu Camu bis Fruchtkaltschale mit Jabuticaba
+# Fruchtaufstrich mit Blaue Heckenkirsche bis Fruchtkaltschale mit Grumichama
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fruchtaufstrich mit Blaue Heckenkirsche | gericht-blaue-heckenkirsche | 2 × Blaue Heckenkirsche, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Blaue Heckenkirsche | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-blaue-heckenkirsche |
+| Fruchtaufstrich mit Bodenkirsche | gericht-bodenkirsche | 2 × Bodenkirsche, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Bodenkirsche | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-bodenkirsche |
+| Fruchtaufstrich mit Boysenbeere | gericht-boysenbeere | 2 × Boysenbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Boysenbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-boysenbeere |
+| Fruchtaufstrich mit Brombeere | gericht-brombeere | 2 × Brombeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Brombeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-brombeere |
 | Fruchtaufstrich mit Camu Camu | gericht-camu-camu | 2 × Camu Camu, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Camu Camu | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-camu-camu |
 | Fruchtaufstrich mit Cranberry | gericht-cranberry | 2 × Cranberry, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Cranberry | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-cranberry |
 | Fruchtaufstrich mit Erdbeere | gericht-erdbeere | 2 × Erdbeere, 1 × Apfel, 2 × Rohrzucker → 2 × Fruchtaufstrich mit Erdbeere | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen gericht-erdbeere |
@@ -101,7 +105,3 @@
 | Fruchtkaltschale mit Goldene Passionsfrucht | gericht-goldene-passionsfrucht | 2 × Goldene Passionsfrucht, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Goldene Passionsfrucht | Küche | verbrauchen gericht-goldene-passionsfrucht |
 | Fruchtkaltschale mit Granatapfel | gericht-granatapfel | 2 × Granatapfel, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Granatapfel | Küche | verbrauchen gericht-granatapfel |
 | Fruchtkaltschale mit Grumichama | gericht-grumichama | 2 × Grumichama, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Grumichama | Küche | verbrauchen gericht-grumichama |
-| Fruchtkaltschale mit Guave | gericht-guave | 2 × Guave, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Guave | Küche | verbrauchen gericht-guave |
-| Fruchtkaltschale mit Guavira | gericht-guavira | 2 × Guavira, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Guavira | Küche | verbrauchen gericht-guavira |
-| Fruchtkaltschale mit Honigmelone | gericht-honigmelone | 2 × Honigmelone, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Honigmelone | Küche | verbrauchen gericht-honigmelone |
-| Fruchtkaltschale mit Jabuticaba | gericht-jabuticaba | 2 × Jabuticaba, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Jabuticaba | Küche | verbrauchen gericht-jabuticaba |

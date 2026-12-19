@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Hangaderalge · Auensaum bis Schiefergrüne Hangtropfmoos · Wiesenrain
+# Schiefergrüne Dorntropfhalm · Harzwald bis Schiefergrüne Hangtropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Dorntropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-dorn | pflücken plant-harzwald-grass-tropf-schiefergruen-dorn · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-dorn |
+| Schiefergrüne Dorntropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-dorn | pflücken plant-wiesenrain-moss-tropf-schiefergruen-dorn · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-dorn |
 | Schiefergrüne Hangaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-hang | pflücken plant-auensaum-algae-adern-schiefergruen-hang · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-hang |
 | Schiefergrüne Hangaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-hang | pflücken plant-tiefquell-algae-adern-schiefergruen-hang · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-hang |
 | Schiefergrüne Hangaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-hang | pflücken plant-wiesenrain-flower-adern-schiefergruen-hang · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-hang |
@@ -103,5 +105,3 @@
 | Schiefergrüne Hangtropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-hang | pflücken plant-schattendach-flower-tropf-schiefergruen-hang · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-hang |
 | Schiefergrüne Hangtropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-hang | pflücken plant-windrain-flower-tropf-schiefergruen-hang · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-hang |
 | Schiefergrüne Hangtropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-hang | pflücken plant-tiefquell-fern-tropf-schiefergruen-hang · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-hang |
-| Schiefergrüne Hangtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-hang | pflücken plant-harzwald-grass-tropf-schiefergruen-hang · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-hang |
-| Schiefergrüne Hangtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-hang | pflücken plant-wiesenrain-moss-tropf-schiefergruen-hang · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-hang |

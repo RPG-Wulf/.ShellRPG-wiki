@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Regenbandhalm · Gratkante bis Glimmgoldene Rinnenbandhalm · Aschensenke
+# Glimmgoldene Regenadermoos · Gratkante bis Glimmgoldene Rinnenadermoos · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Regenadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-regen | pflücken plant-gratkante-moss-adern-glimmgold-regen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-regen |
+| Glimmgoldene Regenadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-regen | pflücken plant-sporenmulde-moss-adern-glimmgold-regen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-regen |
+| Glimmgoldene Regenaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-regen | pflücken plant-aschensenke-shrub-adern-glimmgold-regen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-regen |
+| Glimmgoldene Regenbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-regen | pflücken plant-harzwald-flower-band-glimmgold-regen · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-regen |
+| Glimmgoldene Regenbandblüte · Windrain | plant-windrain-flower-band-glimmgold-regen | pflücken plant-windrain-flower-band-glimmgold-regen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-regen |
+| Glimmgoldene Regenbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-regen | pflücken plant-glimmhain-fern-band-glimmgold-regen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-regen |
+| Glimmgoldene Regenbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-regen | pflücken plant-sporenmulde-fern-band-glimmgold-regen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-regen |
+| Glimmgoldene Regenbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-regen | pflücken plant-aschensenke-grass-band-glimmgold-regen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-regen |
 | Glimmgoldene Regenbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-regen | pflücken plant-gratkante-grass-band-glimmgold-regen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-regen |
 | Glimmgoldene Regenbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-regen | pflücken plant-wiesenrain-grass-band-glimmgold-regen · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-regen |
 | Glimmgoldene Regenbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-regen | pflücken plant-auensaum-moss-band-glimmgold-regen · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-regen |
@@ -97,11 +105,3 @@
 | Glimmgoldene Rinnenaderfarn · Schattendach | plant-schattendach-fern-adern-glimmgold-rinnen | pflücken plant-schattendach-fern-adern-glimmgold-rinnen · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-glimmgold-rinnen |
 | Glimmgoldene Rinnenaderhalm · Windrain | plant-windrain-grass-adern-glimmgold-rinnen | pflücken plant-windrain-grass-adern-glimmgold-rinnen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-glimmgold-rinnen |
 | Glimmgoldene Rinnenadermoos · Glimmhain | plant-glimmhain-moss-adern-glimmgold-rinnen | pflücken plant-glimmhain-moss-adern-glimmgold-rinnen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-moss-adern-glimmgold-rinnen |
-| Glimmgoldene Rinnenadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-rinnen | pflücken plant-gratkante-moss-adern-glimmgold-rinnen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-rinnen |
-| Glimmgoldene Rinnenadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-rinnen | pflücken plant-sporenmulde-moss-adern-glimmgold-rinnen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-rinnen |
-| Glimmgoldene Rinnenaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-rinnen | pflücken plant-aschensenke-shrub-adern-glimmgold-rinnen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-rinnen |
-| Glimmgoldene Rinnenbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-rinnen | pflücken plant-harzwald-flower-band-glimmgold-rinnen · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-rinnen |
-| Glimmgoldene Rinnenbandblüte · Windrain | plant-windrain-flower-band-glimmgold-rinnen | pflücken plant-windrain-flower-band-glimmgold-rinnen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-rinnen |
-| Glimmgoldene Rinnenbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-rinnen | pflücken plant-glimmhain-fern-band-glimmgold-rinnen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-rinnen |
-| Glimmgoldene Rinnenbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-rinnen | pflücken plant-sporenmulde-fern-band-glimmgold-rinnen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-rinnen |
-| Glimmgoldene Rinnenbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-rinnen | pflücken plant-aschensenke-grass-band-glimmgold-rinnen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-rinnen |

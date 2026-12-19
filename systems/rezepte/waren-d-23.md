@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dunstblaue Saumtropfblüte · Schattendach bis Dunstblaue Sicheltropfblüte · Gratkante
+# Dunstblaue Saumtropfblüte · Gratkante bis Dunstblaue Sicheltropfblüte · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Dunstblaue Saumtropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-saum | pflücken plant-gratkante-flower-tropf-dunstblau-saum · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-saum |
 | Dunstblaue Saumtropfblüte · Schattendach | plant-schattendach-flower-tropf-dunstblau-saum | pflücken plant-schattendach-flower-tropf-dunstblau-saum · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-dunstblau-saum |
 | Dunstblaue Saumtropfblüte · Windrain | plant-windrain-flower-tropf-dunstblau-saum | pflücken plant-windrain-flower-tropf-dunstblau-saum · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-dunstblau-saum |
 | Dunstblaue Saumtropffarn · Tiefquell | plant-tiefquell-fern-tropf-dunstblau-saum | pflücken plant-tiefquell-fern-tropf-dunstblau-saum · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-dunstblau-saum |
@@ -104,4 +105,3 @@
 | Dunstblaue Sicheltropfblüte · Aschensenke | plant-aschensenke-flower-tropf-dunstblau-sichel | pflücken plant-aschensenke-flower-tropf-dunstblau-sichel · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-dunstblau-sichel |
 | Dunstblaue Sicheltropfblüte · Auensaum | plant-auensaum-flower-tropf-dunstblau-sichel | pflücken plant-auensaum-flower-tropf-dunstblau-sichel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-dunstblau-sichel |
 | Dunstblaue Sicheltropfblüte · Glimmhain | plant-glimmhain-flower-tropf-dunstblau-sichel | pflücken plant-glimmhain-flower-tropf-dunstblau-sichel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-dunstblau-sichel |
-| Dunstblaue Sicheltropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-sichel | pflücken plant-gratkante-flower-tropf-dunstblau-sichel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-sichel |

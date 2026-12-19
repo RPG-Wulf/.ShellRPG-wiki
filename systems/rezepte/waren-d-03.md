@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Das Lied der Steine am Eissaum · Ruun bis Das weiße Wachs im Federgras · Orso
+# Das Lied der Steine am Eissaum · Orso bis Das weiße Wachs im Federgras · Nives
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Das Lied der Steine am Eissaum · Orso | b5085 | Markt · kaufe b5085 | – | buch b5085 |
 | Das Lied der Steine am Eissaum · Ruun | b5087 | Markt · kaufe b5087 | – | buch b5087 |
 | Das Lied der Steine am Eissaum · Serin | b5082 | Markt · kaufe b5082 | – | buch b5082 |
 | Das Lied der Steine am Eissaum · Thora | b5083 | Markt · kaufe b5083 | – | buch b5083 |
@@ -104,4 +105,3 @@
 | Das weiße Wachs im Federgras · Kelm | b5351 | Markt · kaufe b5351 | – | buch b5351 |
 | Das weiße Wachs im Federgras · Maira | b5356 | Markt · kaufe b5356 | – | buch b5356 |
 | Das weiße Wachs im Federgras · Nives | b5354 | Markt · kaufe b5354 | – | buch b5354 |
-| Das weiße Wachs im Federgras · Orso | b5355 | Markt · kaufe b5355 | – | buch b5355 |

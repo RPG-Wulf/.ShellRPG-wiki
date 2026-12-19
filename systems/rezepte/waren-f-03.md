@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Ferras Messer · Der Tintenfisch bis Fischerboot · Litanei der Tiefe · Starktakelung
+# Ferras Messer · Der Tintenfisch bis Fischerboot · Linsenkapitel · Schutzplanken
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -12,7 +12,7 @@
 | Ferras Messer · Die unbekannte Erbin | b5925 | Markt · kaufe b5925 | – | buch b5925 |
 | Fesseln | fesseln | 2 × Eisenbarren → 1 × Fesseln | Schmiede | Gefangenenmenü · Verhör |
 | Feuchter Papierbogen | nassbogen | 1 × Faserbrei → 4 × Feuchter Papierbogen | Skriptorium · Papiermühle · Werkzeug bleibt · Schöpfsieb | Papierbogen |
-| Feuerholz | feuerholz | 1 × Baumstamm → 5 × Feuerholz · auch Markt · kaufe feuerholz | Tischlerei | verkaufe feuerholz · Apfelbrand, Bierwürze, Birnenbrand · +27 weitere · verwendung feuerholz |
+| Feuerholz | feuerholz | 1 × Baumstamm → 5 × Feuerholz · auch Markt · kaufe feuerholz | Tischlerei | verkaufe feuerholz · Apfelbrand, Bierwürze, Birnenbrand · +52 weitere · verwendung feuerholz |
 | Feuerschleier | glutpakt-feuerschleier | Auftrag · Stimmen aus Glutpakt | – | ausruesten glutpakt-feuerschleier |
 | Feuerstein | flint-nodule | 2 × Felsbrocken → 1 × Feuerstein | Steinmetz und Schliff | Brustplatte aus Feuerstein · Aschensund, Brustplatte aus Feuerstein · Frostgrat, Brustplatte aus Feuerstein · Glimmforst · +200 weitere · verwendung flint-nodule |
 | Feuersteinspieß | flint-spear | 2 × Feuerstein, 1 × Holzbündel → 1 × Feuersteinspieß | Steinmetz und Schliff | ausruesten flint-spear |
@@ -21,6 +21,7 @@
 | Findlingsplattenpanzer | messingzirkel-findlingsplattenpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Findlingsplattenpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei messingzirkel | ausruesten messingzirkel-findlingsplattenpanzer |
 | Fingerlimette | fingerlimette | ernte fingerlimette · Bauernhof | – | verbrauchen fingerlimette · Marmelade mit Fingerlimette, Fingerlimette-Wein |
 | Fingerlimette-Wein | wein-fingerlimette | 4 × Fingerlimette, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Fingerlimette-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-fingerlimette |
+| Fischbällchen von Sair | gericht-katzenwesen | 1 × Frischer Fang, 1 × Hühnerei, 1 × Ofenbrot, 1 × Ingwer, 1 × Feuerholz → 1 × Fischbällchen von Sair | Küche · Tradition oder 3 Ruf bei katzenwesen | verbrauchen gericht-katzenwesen |
 | Fischerboot · Abgewandte Wurzel · Starktakelung | ship-faction-abgewandte-wurzel-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Abgewandte Wurzel · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-abgewandte-wurzel-kutter |
 | Fischerboot · Amazonen · Starktakelung | ship-race-amazone-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Amazonen · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-race-amazone-kutter |
 | Fischerboot · Antiker · Eisspant | ship-race-antiker-kutter | 10 × Brett, 4 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Antiker · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-antiker-kutter |
@@ -104,4 +105,3 @@
 | Fischerboot · Leersaum · Starktakelung | ship-faction-leersaum-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Leersaum · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leersaum-kutter |
 | Fischerboot · Leuchtmoosgärten · Schutzplanken | ship-faction-leuchtmoosgaerten-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Leuchtmoosgärten · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-leuchtmoosgaerten-kutter |
 | Fischerboot · Linsenkapitel · Schutzplanken | ship-faction-linsenkapitel-kutter | 11 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Linsenkapitel · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-linsenkapitel-kutter |
-| Fischerboot · Litanei der Tiefe · Starktakelung | ship-faction-litanei-der-tiefe-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Litanei der Tiefe · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-litanei-der-tiefe-kutter |

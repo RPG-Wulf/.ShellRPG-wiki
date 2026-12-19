@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Tauaderalge · Auensaum bis Schiefergrüne Tautropfmoos · Wiesenrain
+# Schiefergrüne Sicheltropfhalm · Harzwald bis Schiefergrüne Tautropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schiefergrüne Sicheltropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-sichel | pflücken plant-harzwald-grass-tropf-schiefergruen-sichel · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-sichel |
+| Schiefergrüne Sicheltropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-sichel | pflücken plant-wiesenrain-moss-tropf-schiefergruen-sichel · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-sichel |
 | Schiefergrüne Tauaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-tau | pflücken plant-auensaum-algae-adern-schiefergruen-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-tau |
 | Schiefergrüne Tauaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-tau | pflücken plant-tiefquell-algae-adern-schiefergruen-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-tau |
 | Schiefergrüne Tauaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-tau | pflücken plant-wiesenrain-flower-adern-schiefergruen-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-tau |
@@ -103,5 +105,3 @@
 | Schiefergrüne Tautropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-tau | pflücken plant-schattendach-flower-tropf-schiefergruen-tau · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-tau |
 | Schiefergrüne Tautropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-tau | pflücken plant-windrain-flower-tropf-schiefergruen-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-tau |
 | Schiefergrüne Tautropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-tau | pflücken plant-tiefquell-fern-tropf-schiefergruen-tau · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-tau |
-| Schiefergrüne Tautropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-tau | pflücken plant-harzwald-grass-tropf-schiefergruen-tau · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-tau |
-| Schiefergrüne Tautropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-tau | pflücken plant-wiesenrain-moss-tropf-schiefergruen-tau · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-tau |

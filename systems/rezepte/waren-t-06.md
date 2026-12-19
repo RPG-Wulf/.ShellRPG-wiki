@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Traubenwein bis Turmlamellen
+# Traubentrester bis Turmlamellen
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Traubentrester | traubentrester | 1 × als Nebenprodukt von Weinfass · kette weinfass | – | Vergorener Trester |
 | Traubenwein | wein-weintraube | 1 × Weinfass, 1 × Glasflasche → 1 × Traubenwein | Brauerei | trinken wein-weintraube · Weinbrand |
 | Trauerweide · Setzling | weide-setzling | Markt · kaufe weide-setzling | – | verkaufe weide-setzling |
 | Treberbrot | treberbrot | 1 × Feines Brotmehl, 1 × Biertreber, 1 × Brauhefe, 1 × Brunnenwasser → 1 × Treberbrot | Küche · Backhaus · Bibliothek · rezept studieren treberbrot → rezept lernen treberbrot | verbrauchen treberbrot |

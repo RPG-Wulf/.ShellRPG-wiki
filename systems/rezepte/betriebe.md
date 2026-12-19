@@ -228,6 +228,9 @@ Gerste und Weizen bringen zusätzlich Heu. Alle zehn Takte braucht der aktive Sc
 - `werk tischler` · Tischler · alle 3 Takte · Brett
 - `werk mine` · Bergleute · alle 4 Takte
 - `werk kirche` · Priester · alle 6 Takte · Weihwasser
+- `werk abtei` · Priester · alle 6 Takte · Weihwasser
+- `werk kloster` · Priester · alle 6 Takte · Weihwasser
+- `werk kathedrale` · Priester · alle 6 Takte · Weihwasser
 - `brauerei` · Brauer · alle 5 Takte · brauen, maelzen
 - `imkerei` · Imker · alle 5 Takte · arbeiten
 - `dochtmacherei` · Dochtmacher · alle 4 Takte · drehen

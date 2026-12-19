@@ -3,6 +3,56 @@
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
+## Techniken im Kampf
+
+| Klasse | Technik | Befehl | Kosten | Zwischenzüge | Wirkung bei Erfolg |
+| --- | --- | --- | --- | --- | --- |
+| Ritter | Bollwerk | nutzen bollwerk | 5 Ausdauer | 1 | Diese Runde +5 Abwehr, mit Schild +7. |
+| Ritter | Lanzenstoß | nutzen lanzenstoss | 7 Ausdauer | 1 | Stoß für 9 Schaden, gegen Deckung 12. |
+| Paladin | Lichturteil | zaubern lichturteil | 8 Mana | 1 | 8 Lichtschaden, gegen Unheilige 13. |
+| Paladin | Handauflegen | zaubern handauflegen | 9 Mana | 2 | Bis zu 12 LP heilen, der Gegner greift weiter an. |
+| Illusionist | Spiegelbild | zaubern spiegelbild | 8 Mana | 2 | Ein Trugbild fängt genau eine Antwort ab. |
+| Illusionist | Lockruf | zaubern lockruf | 5 Mana | 1 | Falsche Schritte senken den Angriff zweimal um 4. |
+| Illusionist | Scheinlücke | zaubern scheinluecke | 6 Mana | 1 | Täuscht eine Lücke vor. Dein nächster Angriff binnen zwei Zügen trifft leichter (+4). |
+| Illusionist | Nebelpfad | zaubern nebelpfad | 7 Mana | 1 | Falsche Fährte gibt der nächsten Flucht binnen zwei Zügen +4. |
+| Beschwörer | Glutfalke | zaubern glutfalke | 10 Mana | 2 | Zwei Anflüge mit jeweils 60 % Chance auf 5 Schaden. |
+| Beschwörer | Felsgeist | zaubern felsgeist | 8 Mana | 2 | Zwei Runden +4 Abwehr. Nur ein Geist zugleich. |
+| Bogenschütze | Sehnenzug | nutzen sehnenzug | 5 Ausdauer | 1 | Ein Pfeil mit +4 Schaden und +2 auf die Trefferprobe. |
+| Bogenschütze | Streifschuss | nutzen streifschuss | 6 Ausdauer | 1 | Ein Pfeil, bei Treffer −4 auf die nächste Antwort. |
+| Armbrustschütze | Panzerfuge | nutzen panzerfuge | 6 Ausdauer | 1 | Ein Bolzen umgeht bis zu 5 Punkte Rüstung. |
+| Armbrustschütze | Spannhebel | nutzen spannhebel | 4 Ausdauer | 1 | Beim Nachladen +4 Abwehr und +3 auf den nächsten Bolzentreffer binnen zwei Zügen. |
+| Berserker | Blutsturm | nutzen blutsturm | 7 Ausdauer | 1 | 11 Schaden, aber die Antwort erhält +2 Angriff. |
+
+## Küchen der Völker
+
+| Herkunft | Gericht | Befehl | Zubereitung |
+| --- | --- | --- | --- |
+| Menschen | Wildpastete aus Thalven | kette gericht-human | Wild und Zwetschgen schmoren, unter einer Teigdecke backen. |
+| Zwerge | Gerstenkessel von Khervad | kette gericht-zwerg | Rüben anrösten und mit Schweinefleisch und Gerste langsam garen. |
+| Orks | Aras Lammfladen | kette gericht-ork | Schaffleisch würzen, Fladen füllen und auf der Platte durchbacken. |
+| Blutorks | Ishas rote Schale | kette gericht-blutork | Würfel von Rüben und Schaf schmoren, mit Sauerkirschen abschmecken. |
+| Amazonen | Fischtopf der Oryaden | kette gericht-amazone | Knoblauchbrühe ziehen lassen, Fisch darin garen und mit Zitrone säuern. |
+| Balrogs | Glutbraten von Arghava | kette gericht-balrog | Den Braten über Glut garen und zuletzt mit Apfel und Honig glasieren. |
+| Gnome | Illwiger Birnenküchlein | kette gericht-gnom | Dünne Birnenspalten in Eiermilchteig tauchen und ausbacken. |
+| Trolle | Fischsuppe von Torgul | kette gericht-troll | Rüben weich garen, mit Milch aufgießen und Dorsch darin ziehen lassen. |
+| Oger | Omas Festtagslaib | kette gericht-oger | Fleisch fein hacken, mit Ei und Brot binden und im Ofen garen. |
+| Goblins | Kezzis Knusperrüben | kette gericht-goblin | Gekochte Rüben trocken rösten und dünn mit Ingwerhonig überziehen. |
+| Hoglins | Winterbrei aus Hovar | kette gericht-hoglin | Getreide schroten, in Milch quellen lassen und mit Bratapfel auftragen. |
+| Hoger | Daras gedeckter Auflauf | kette gericht-hoger | Geschmortes Fleisch mit Rüben schichten, mit Krume und Käse überbacken. |
+| Katzenwesen | Fischbällchen von Sair | kette gericht-katzenwesen | Fisch auslösen, mit Ei und Krume formen und über Ingwerdampf garen. |
+| Fischwesen | Nauléier Tangpäckchen | kette gericht-fischwesen | Dorsch in Gluttang wickeln und im eigenen Saft dämpfen. |
+| Sssrathi | Sssiri Sssath | kette gericht-schlangenwesen | Fleisch weich schmoren. Datteln zuletzt dazugeben und mit Mandeln bestreuen. |
+| Elfen | Ilarische Mandelsuppe | kette gericht-elf | Mandeln mit Wasser mahlen, mit Brot binden und kühl mit Trauben servieren. |
+| Dunkelelfen | Neyas dunkles Brot | kette gericht-dunkelelf | Roggen mahlen, als dünnes Fladenbrot backen und mit Käse reichen. |
+| Hochelfen | Birnen des offenen Hofes | kette gericht-hochelf | Birnen in Zitronensud pochieren, mit Honig und Mandelstiften auftragen. |
+| Waldelfen | Kirschbraten von Evarai | kette gericht-waldelf | Die Wildkeule langsam garen. Die Kirschen im Bratensaft einkochen. |
+| Dryaden | Veas Blütenmus | kette gericht-dryade | Früchte im eigenen Saft zerfallen lassen und mit Blütenhonig rühren. |
+| Riesenblütige | Rauchpfanne von Haurn | kette gericht-riesenblut | Gerste vorkochen, Schaffleisch und Rüben rösten, zusammen fertig garen. |
+| Urzeitblütige | Erdofenwild von Oruaka | kette gericht-urzeitblut | Wild mit Knoblauch würzen und zugedeckt im heißen Erdofen garen. |
+| Halblinge | Gästekuchen von Mellwick | kette gericht-halbling | Die Hälften auf dem Teig verteilen, backen und noch warm teilen. |
+| Dämonen | Nhalische Nachtglut | kette gericht-daemon | Der Glutkern flüstert die Namen der Toten. Nur Nhalim vertragen diese Speise. |
+| Lycaner | Ilvarenbraten | kette gericht-lycaner | Das Fleisch im Birnensaft schmoren und mit gerösteten Rüben servieren. |
+
 ## Den Kreis in einer Aktion vollziehen
 
 Lies die angegebene Buchseite. Trage 1 × Salz, 5 × Wachskerze und die jeweilige Gabe bei dir. Der Einzelbefehl prüft Wissen, Ort, Zeitpunkt und Ziel. Bei Fehlschlag bleiben die Zutaten erhalten.
@@ -183,11 +233,26 @@ Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
 - `infektion`
 - `behandeln`
 - `profil`
+- `frisur`
 - `haarfarbe`
 - `glocke`
 - `name Vorname Nachname`
 - `beruf`
 - `klasse`
+- `herkunft`
+- `sprachen`
+- `sprache`
+- `lexikon`
+- `sprich`
+- `schrift`
+- `alphabet`
+- `reiche`
+- `ort`
+- `sage`
+- `techniken`
+- `zustand`
+- `medizin`
+- `heilen`
 - `fraktionen`
 - `fraktion &lt;Name&gt;`
 - `map`
@@ -272,6 +337,9 @@ Einfluss auf die Ortsverderbnis vor Begrenzung und Abklingen · +3
 - `wandel archiv`
 - `hof wildschaf`
 - `ritual ausfuehren &lt;Name&gt;`
+- `gerichte`
+- `pflanzenwissen`
+- `orden handel`
 - `obst`
 - `ernte`
 - `kochen`

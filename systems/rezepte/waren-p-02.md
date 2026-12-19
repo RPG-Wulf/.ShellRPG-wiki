@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Panzertunika aus Schiefer · Tiefenkrone bis Pernach · Stahlarbeiten
+# Panzertunika aus Schiefer · Schattentau bis Pernach · Kupferarbeiten
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Panzertunika aus Schiefer · Schattentau | armor-panzertunika-slate-flake-schattentau | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Schattentau | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-schattentau |
+| Panzertunika aus Schiefer · Silberfurt | armor-panzertunika-slate-flake-silberfurt | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Silberfurt | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-silberfurt |
 | Panzertunika aus Schiefer · Tiefenkrone | armor-panzertunika-slate-flake-tiefenkrone | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Tiefenkrone | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-tiefenkrone |
 | Panzertunika aus Schiefer · Windkessel | armor-panzertunika-slate-flake-windkessel | 2 × Schiefer, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Panzertunika aus Schiefer · Windkessel | Schmiede · Stufe 1 | ausruesten armor-panzertunika-slate-flake-windkessel |
 | Panzertunika aus Stahl · Aschensund | armor-panzertunika-steel-ingot-aschensund | 2 × Ringgeflecht aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Panzertunika aus Stahl · Aschensund | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-panzertunika-steel-ingot-aschensund |
@@ -103,5 +105,3 @@
 | Pernach · Bronzearbeiten | zeug-bronze-pernach | 2 × Bronze, 1 × Holzstab → 1 × Pernach · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-pernach |
 | Pernach · Eisenarbeiten | zeug-eisen-pernach | 2 × Eisenbarren, 1 × Holzstab → 1 × Pernach · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-pernach |
 | Pernach · Kupferarbeiten | zeug-kupfer-pernach | 2 × Kupfer, 1 × Holzstab → 1 × Pernach · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-pernach |
-| Pernach · Silberarbeiten | zeug-silber-pernach | 2 × Silberbarren, 1 × Holzstab → 1 × Pernach · Silberarbeiten | Schmiede | ausruesten zeug-silber-pernach |
-| Pernach · Stahlarbeiten | zeug-stahl-pernach | 2 × Stahl, 1 × Holzstab → 1 × Pernach · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-pernach |

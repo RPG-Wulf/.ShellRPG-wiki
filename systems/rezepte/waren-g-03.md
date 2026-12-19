@@ -1,10 +1,18 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Glimmgoldene Dornbandhalm · Gratkante bis Glimmgoldene Hangbandhalm · Aschensenke
+# Glimmgoldene Dornadermoos · Gratkante bis Glimmgoldene Hangadermoos · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Glimmgoldene Dornadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-dorn | pflücken plant-gratkante-moss-adern-glimmgold-dorn · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-dorn |
+| Glimmgoldene Dornadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-dorn | pflücken plant-sporenmulde-moss-adern-glimmgold-dorn · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-dorn |
+| Glimmgoldene Dornaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-dorn | pflücken plant-aschensenke-shrub-adern-glimmgold-dorn · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-dorn |
+| Glimmgoldene Dornbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-dorn | pflücken plant-harzwald-flower-band-glimmgold-dorn · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-dorn |
+| Glimmgoldene Dornbandblüte · Windrain | plant-windrain-flower-band-glimmgold-dorn | pflücken plant-windrain-flower-band-glimmgold-dorn · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-dorn |
+| Glimmgoldene Dornbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-dorn | pflücken plant-glimmhain-fern-band-glimmgold-dorn · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-dorn |
+| Glimmgoldene Dornbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-dorn | pflücken plant-sporenmulde-fern-band-glimmgold-dorn · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-dorn |
+| Glimmgoldene Dornbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-dorn | pflücken plant-aschensenke-grass-band-glimmgold-dorn · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-dorn |
 | Glimmgoldene Dornbandhalm · Gratkante | plant-gratkante-grass-band-glimmgold-dorn | pflücken plant-gratkante-grass-band-glimmgold-dorn · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-grass-band-glimmgold-dorn |
 | Glimmgoldene Dornbandhalm · Wiesenrain | plant-wiesenrain-grass-band-glimmgold-dorn | pflücken plant-wiesenrain-grass-band-glimmgold-dorn · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-grass-band-glimmgold-dorn |
 | Glimmgoldene Dornbandmoos · Auensaum | plant-auensaum-moss-band-glimmgold-dorn | pflücken plant-auensaum-moss-band-glimmgold-dorn · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-moss-band-glimmgold-dorn |
@@ -97,11 +105,3 @@
 | Glimmgoldene Hangaderfarn · Schattendach | plant-schattendach-fern-adern-glimmgold-hang | pflücken plant-schattendach-fern-adern-glimmgold-hang · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-fern-adern-glimmgold-hang |
 | Glimmgoldene Hangaderhalm · Windrain | plant-windrain-grass-adern-glimmgold-hang | pflücken plant-windrain-grass-adern-glimmgold-hang · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-grass-adern-glimmgold-hang |
 | Glimmgoldene Hangadermoos · Glimmhain | plant-glimmhain-moss-adern-glimmgold-hang | pflücken plant-glimmhain-moss-adern-glimmgold-hang · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-moss-adern-glimmgold-hang |
-| Glimmgoldene Hangadermoos · Gratkante | plant-gratkante-moss-adern-glimmgold-hang | pflücken plant-gratkante-moss-adern-glimmgold-hang · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-moss-adern-glimmgold-hang |
-| Glimmgoldene Hangadermoos · Sporenmulde | plant-sporenmulde-moss-adern-glimmgold-hang | pflücken plant-sporenmulde-moss-adern-glimmgold-hang · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-moss-adern-glimmgold-hang |
-| Glimmgoldene Hangaderstrauch · Aschensenke | plant-aschensenke-shrub-adern-glimmgold-hang | pflücken plant-aschensenke-shrub-adern-glimmgold-hang · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-shrub-adern-glimmgold-hang |
-| Glimmgoldene Hangbandblüte · Harzwald | plant-harzwald-flower-band-glimmgold-hang | pflücken plant-harzwald-flower-band-glimmgold-hang · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-flower-band-glimmgold-hang |
-| Glimmgoldene Hangbandblüte · Windrain | plant-windrain-flower-band-glimmgold-hang | pflücken plant-windrain-flower-band-glimmgold-hang · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-band-glimmgold-hang |
-| Glimmgoldene Hangbandfarn · Glimmhain | plant-glimmhain-fern-band-glimmgold-hang | pflücken plant-glimmhain-fern-band-glimmgold-hang · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-fern-band-glimmgold-hang |
-| Glimmgoldene Hangbandfarn · Sporenmulde | plant-sporenmulde-fern-band-glimmgold-hang | pflücken plant-sporenmulde-fern-band-glimmgold-hang · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-fern-band-glimmgold-hang |
-| Glimmgoldene Hangbandhalm · Aschensenke | plant-aschensenke-grass-band-glimmgold-hang | pflücken plant-aschensenke-grass-band-glimmgold-hang · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-grass-band-glimmgold-hang |

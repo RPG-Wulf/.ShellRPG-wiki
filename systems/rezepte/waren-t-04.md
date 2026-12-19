@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Tiefenbeil aus Mithril · Harzwacht bis Torgleve aus Mithril · Harzwacht
+# Tiefenbeil aus Mithril · Glimmforst bis Torgleve aus Mithril · Glimmforst
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Tiefenbeil aus Mithril · Glimmforst | weapon-tiefenbeil-mithril-glimmforst | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-glimmforst |
 | Tiefenbeil aus Mithril · Harzwacht | weapon-tiefenbeil-mithril-harzwacht | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-harzwacht |
 | Tiefenbeil aus Mithril · Raukamm | weapon-tiefenbeil-mithril-raukamm | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-raukamm |
 | Tiefenbeil aus Mithril · Silberfurt | weapon-tiefenbeil-mithril-silberfurt | 1 × Beilkopf aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Tiefenbeil aus Mithril · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-tiefenbeil-mithril-silberfurt |
@@ -104,4 +105,3 @@
 | Torgleve aus Kupfer · Silberfurt | weapon-torgleve-copper-ingot-silberfurt | 1 × Stangenblatt aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Kupfer · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-torgleve-copper-ingot-silberfurt |
 | Torgleve aus Kupfer · Tiefenkrone | weapon-torgleve-copper-ingot-tiefenkrone | 1 × Stangenblatt aus Kupfer, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Kupfer · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-torgleve-copper-ingot-tiefenkrone |
 | Torgleve aus Mithril · Glimmforst | weapon-torgleve-mithril-glimmforst | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-glimmforst |
-| Torgleve aus Mithril · Harzwacht | weapon-torgleve-mithril-harzwacht | 1 × Stangenblatt aus Mithril, 1 × Holzstab, 1 × Riemenband → 1 × Torgleve aus Mithril · Harzwacht | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-torgleve-mithril-harzwacht |

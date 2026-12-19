@@ -5,7 +5,7 @@
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
-| Zahnrad | zahnrad | 1 × Bronze → 1 × Zahnrad | Mechanik · Schmiede · Forschung · keldrun | Aderläufer, Lotkäfer, Zwergen-Wächtermechanismus |
+| Zahnrad | zahnrad | 1 × Bronze → 1 × Zahnrad | Mechanik · Schmiede · Forschung · keldrun | Aderläufer, Lotkäfer, Savas Silberwacht · +1 weitere · verwendung zahnrad |
 | Zhanmadao · Bronzearbeiten | zeug-bronze-zhanmadao | 3 × Bronze, 1 × Leder → 1 × Zhanmadao · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-zhanmadao |
 | Zhanmadao · Eisenarbeiten | zeug-eisen-zhanmadao | 3 × Eisenbarren, 1 × Leder → 1 × Zhanmadao · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-zhanmadao |
 | Zhanmadao · Kupferarbeiten | zeug-kupfer-zhanmadao | 3 × Kupfer, 1 × Leder → 1 × Zhanmadao · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-zhanmadao |
@@ -24,7 +24,7 @@
 | Zirkelarmbrust | messingzirkel-zirkelarmbrust | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Zirkelarmbrust | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei messingzirkel | ausruesten messingzirkel-zirkelarmbrust |
 | Zitronatzitrone | zitronatzitrone | ernte zitronatzitrone · Bauernhof | – | verbrauchen zitronatzitrone · Marmelade mit Zitronatzitrone, Zitronatzitrone-Wein |
 | Zitronatzitrone-Wein | wein-zitronatzitrone | 4 × Zitronatzitrone, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Zitronatzitrone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-zitronatzitrone |
-| Zitrone | zitrone | ernte zitrone · Bauernhof | – | verbrauchen zitrone · Gebratener Dorsch, Marmelade mit Zitrone, Zitronenwein · +1 weitere · verwendung zitrone |
+| Zitrone | zitrone | ernte zitrone · Bauernhof | – | verbrauchen zitrone · Gebratener Dorsch, Fischtopf der Oryaden, Nauléier Tangpäckchen · +4 weitere · verwendung zitrone |
 | Zitronenbaum · Setzling | zitrone-setzling | Markt · kaufe zitrone-setzling | – | verkaufe zitrone-setzling |
 | Zitronentrunk | zitronentrunk | 1 × Zitrone, 1 × Hofhonig → 1 × Zitronentrunk · auch Markt · kaufe zitronentrunk | Küche | verbrauchen zitronentrunk |
 | Zitronenwein | wein-zitrone | 4 × Zitrone, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Zitronenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-zitrone |
@@ -43,6 +43,6 @@
 | Zwergen-Wächtermechanismus | waechtermechanismus | 2 × Zahnrad, 1 × Bronzelager, 1 × Kupferspule, 1 × Goldene Kontaktbrücke, 1 × Titanrahmen, 1 × Mithrilkern → 1 × Zwergen-Wächtermechanismus | Mechanik · Maschinenhalle · Forschung · orunthal | gebiet aufstellen waechtermechanismus |
 | Zwergenmet | zwergenmet | 3 × Hofhonig, 2 × Brunnenwasser, 1 × Gerstenmalz, 1 × Brauhefe, 1 × Glasflasche → 1 × Zwergenmet | Brauerei · Werkzeug bleibt · Braufass, Gärfass · brauerei sockeln zwergenmet · urkunde-zwergenmet | verbrauchen zwergenmet |
 | Zwergischer Stollenautomat | dwarf-tunnel-automaton | 1 × Mithrilbarren der Tiefenadern, 2 × Eisenbarren, 2 × Balken → 1 × Zwergischer Stollenautomat | Mechanik · Maschinenhalle · Stufe 7 | gebiet aufstellen stollenautomat |
-| Zwetschge | zwetschge | ernte zwetschge · Bauernhof | – | verbrauchen zwetschge · Mus mit Zwetschge, Zwetschgenwein |
+| Zwetschge | zwetschge | ernte zwetschge · Bauernhof | – | verbrauchen zwetschge · Veas Blütenmus, Gästekuchen von Mellwick, Wildpastete aus Thalven · +2 weitere · verwendung zwetschge |
 | Zwetschgenwein | wein-zwetschge | 4 × Zwetschge, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Zwetschgenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-zwetschge |
 | Zyanidstein | cyanide | werk mine · abhängig vom Vorkommen | – | stadt probe cyanide · Alchemist · einmal je Sorte |

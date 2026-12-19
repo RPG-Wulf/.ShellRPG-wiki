@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Schild bis Brustplatte aus Quarz · Glimmforst
+# Brückeneid · Rüstung von Linna vom Fenstergrat · Schild bis Brustplatte aus Mithril · Tiefenkrone
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Brückeneid · Rüstung von Linna vom Fenstergrat · Schild | legend-armor-brueckeneid-linna-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-brueckeneid-linna-offhand |
+| Brückeneid · Rüstung von Merris von den Tauterrassen · Bruststück | legend-armor-brueckeneid-merris-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-brueckeneid-merris-armor |
+| Brückeneid · Rüstung von Merris von den Tauterrassen · Schild | legend-armor-brueckeneid-merris-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-brueckeneid-merris-offhand |
+| Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Bruststück | legend-armor-brueckeneid-mirve-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-brueckeneid-mirve-armor |
 | Brückeneid · Rüstung von Mirve von den Neun Furtsteinen · Schild | legend-armor-brueckeneid-mirve-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-brueckeneid-mirve-offhand |
 | Brückeneid · Rüstung von Norvek der Salzsucher · Bruststück | legend-armor-brueckeneid-norvek-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-brueckeneid-norvek-armor |
 | Brückeneid · Rüstung von Norvek der Salzsucher · Schild | legend-armor-brueckeneid-norvek-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-brueckeneid-norvek-offhand |
@@ -31,7 +35,7 @@
 | Brückeneid · Rüstung von Yarro aus der Hallenwerft · Bruststück | legend-armor-brueckeneid-yarro-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-brueckeneid-yarro-armor |
 | Brückeneid · Rüstung von Yarro aus der Hallenwerft · Schild | legend-armor-brueckeneid-yarro-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-brueckeneid-yarro-offhand |
 | Brückenholz | brueckenholz | 1 × Balken, 2 × Holzkeil → 1 × Brückenholz | Tischlerei | Raukammer Feldwerkzeug |
-| Brunnenwasser | wasser | ernte wasser · Brunnen | – | Abteibier, Klosterhefe, Geschliffener Axtkopf · +291 weitere · verwendung wasser |
+| Brunnenwasser | wasser | ernte wasser · Brunnen | – | Abteibier, Klosterhefe, Geschliffener Axtkopf · +300 weitere · verwendung wasser |
 | Brustplatte aus Bronze · Aschensund | armor-brustplatte-bronze-ingot-aschensund | 2 × Panzerplatte aus Bronze, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Bronze · Aschensund | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten armor-brustplatte-bronze-ingot-aschensund |
 | Brustplatte aus Bronze · Frostgrat | armor-brustplatte-bronze-ingot-frostgrat | 2 × Panzerplatte aus Bronze, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Bronze · Frostgrat | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten armor-brustplatte-bronze-ingot-frostgrat |
 | Brustplatte aus Bronze · Glimmforst | armor-brustplatte-bronze-ingot-glimmforst | 2 × Panzerplatte aus Bronze, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Bronze · Glimmforst | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten armor-brustplatte-bronze-ingot-glimmforst |
@@ -101,7 +105,3 @@
 | Brustplatte aus Mithril · Schattentau | armor-brustplatte-mithril-schattentau | 2 × Panzerplatte aus Mithril, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Mithril · Schattentau | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten armor-brustplatte-mithril-schattentau |
 | Brustplatte aus Mithril · Silberfurt | armor-brustplatte-mithril-silberfurt | 2 × Panzerplatte aus Mithril, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Mithril · Silberfurt | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten armor-brustplatte-mithril-silberfurt |
 | Brustplatte aus Mithril · Tiefenkrone | armor-brustplatte-mithril-tiefenkrone | 2 × Panzerplatte aus Mithril, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Mithril · Tiefenkrone | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten armor-brustplatte-mithril-tiefenkrone |
-| Brustplatte aus Mithril · Windkessel | armor-brustplatte-mithril-windkessel | 2 × Panzerplatte aus Mithril, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Brustplatte aus Mithril · Windkessel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten armor-brustplatte-mithril-windkessel |
-| Brustplatte aus Quarz · Aschensund | armor-brustplatte-quartz-aschensund | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Aschensund | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-aschensund |
-| Brustplatte aus Quarz · Frostgrat | armor-brustplatte-quartz-frostgrat | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Frostgrat | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-frostgrat |
-| Brustplatte aus Quarz · Glimmforst | armor-brustplatte-quartz-glimmforst | 4 × Quarz, 1 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Brustplatte aus Quarz · Glimmforst | Schmiede · Stufe 5 | ausruesten armor-brustplatte-quartz-glimmforst |

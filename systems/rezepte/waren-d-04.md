@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Das weiße Wachs im Federgras · Ruun bis Der blaue Faden auf den sieben Hügeln · Arva
+# Das weiße Wachs im Federgras · Orso bis Der blaue Faden am Eissaum · Yven
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Das weiße Wachs im Federgras · Orso | b5355 | Markt · kaufe b5355 | – | buch b5355 |
 | Das weiße Wachs im Federgras · Ruun | b5357 | Markt · kaufe b5357 | – | buch b5357 |
 | Das weiße Wachs im Federgras · Serin | b5352 | Markt · kaufe b5352 | – | buch b5352 |
 | Das weiße Wachs im Federgras · Thora | b5353 | Markt · kaufe b5353 | – | buch b5353 |
@@ -59,7 +60,7 @@
 | Das zweite Paar Schuhe · Die Klinke im Dornbusch | b5801 | Markt · kaufe b5801 | – | buch b5801 |
 | Das zweite Paar Schuhe · Die taube Fee | b5501 | Markt · kaufe b5501 | – | buch b5501 |
 | Das zweite Paar Schuhe · Ein Esel aus Salz | b5701 | Markt · kaufe b5701 | – | buch b5701 |
-| Dattel | dattel | ernte dattel · Bauernhof | – | verbrauchen dattel · Mus mit Dattel, Dattelwein |
+| Dattel | dattel | ernte dattel · Bauernhof | – | verbrauchen dattel · Mus mit Dattel, Sssiri Sssath, Dattelwein |
 | Dattelwein | wein-dattel | 4 × Dattel, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Dattelwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-dattel |
 | Daumenschraube | daumenschraube | 2 × Eisenbarren → 1 × Daumenschraube | Schmiede | Gefangenenmenü · Verhör |
 | Davidsonspflaume | davidsonspflaume | ernte davidsonspflaume · Bauernhof | – | verbrauchen davidsonspflaume · Mus mit Davidsonspflaume, Davidsonspflaume-Wein |
@@ -104,4 +105,3 @@
 | Der blaue Faden am Eissaum · Serin | b5012 | Markt · kaufe b5012 | – | buch b5012 |
 | Der blaue Faden am Eissaum · Thora | b5013 | Markt · kaufe b5013 | – | buch b5013 |
 | Der blaue Faden am Eissaum · Yven | b5019 | Markt · kaufe b5019 | – | buch b5019 |
-| Der blaue Faden auf den sieben Hügeln · Arva | b5410 | Markt · kaufe b5410 | – | buch b5410 |

@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Moosbraune Nebeltropfblüte · Gratkante bis Moosbraune Regentropfblüte · Glimmhain
+# Moosbraune Nebeltropfblüte · Auensaum bis Moosbraune Regentropfblüte · Aschensenke
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Moosbraune Nebeltropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-nebel | pflücken plant-auensaum-flower-tropf-moosbraun-nebel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-nebel |
+| Moosbraune Nebeltropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-nebel | pflücken plant-glimmhain-flower-tropf-moosbraun-nebel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-nebel |
 | Moosbraune Nebeltropfblüte · Gratkante | plant-gratkante-flower-tropf-moosbraun-nebel | pflücken plant-gratkante-flower-tropf-moosbraun-nebel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-moosbraun-nebel |
 | Moosbraune Nebeltropfblüte · Schattendach | plant-schattendach-flower-tropf-moosbraun-nebel | pflücken plant-schattendach-flower-tropf-moosbraun-nebel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-moosbraun-nebel |
 | Moosbraune Nebeltropfblüte · Windrain | plant-windrain-flower-tropf-moosbraun-nebel | pflücken plant-windrain-flower-tropf-moosbraun-nebel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-moosbraun-nebel |
@@ -103,5 +105,3 @@
 | Moosbraune Regenschleierstrauch · Windrain | plant-windrain-shrub-schleier-moosbraun-regen | pflücken plant-windrain-shrub-schleier-moosbraun-regen · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-shrub-schleier-moosbraun-regen |
 | Moosbraune Regentropfalge · Sporenmulde | plant-sporenmulde-algae-tropf-moosbraun-regen | pflücken plant-sporenmulde-algae-tropf-moosbraun-regen · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-algae-tropf-moosbraun-regen |
 | Moosbraune Regentropfblüte · Aschensenke | plant-aschensenke-flower-tropf-moosbraun-regen | pflücken plant-aschensenke-flower-tropf-moosbraun-regen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-moosbraun-regen |
-| Moosbraune Regentropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-regen | pflücken plant-auensaum-flower-tropf-moosbraun-regen · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-regen |
-| Moosbraune Regentropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-regen | pflücken plant-glimmhain-flower-tropf-moosbraun-regen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-regen |

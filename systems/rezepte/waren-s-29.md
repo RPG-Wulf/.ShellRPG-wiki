@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Stahlkettenhemd bis Sternschleuder aus Eisen · Silberfurt
+# Stachelbeerwein bis Sternschleuder aus Ebenerz · Tiefenkrone
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Stachelbeerwein | wein-stachelbeere | 4 × Stachelbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Stachelbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-stachelbeere |
+| Stadzollsäbel | freistadt-stadzollsaebel | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Stadzollsäbel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei freistadt | ausruesten freistadt-stadzollsaebel |
+| Stahl | steel-ingot | 1 × Eisenbarren, 1 × Holzkohle → 1 × Stahl · auch Markt · kaufe steel-ingot | Schmiede · Verhüttungsplatz | verkaufe steel-ingot · Reisekappe aus Stahl · Aschensund, Reisekappe aus Stahl · Frostgrat, Reisekappe aus Stahl · Glimmforst · +208 weitere · verwendung steel-ingot |
+| Stahlhelm mit Nasenschutz | wachhelm | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Stahlhelm mit Nasenschutz | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |
 | Stahlkettenhemd | steel-hauberk | 2 × Ringgeflecht aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Stahlkettenhemd | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten steel-hauberk |
 | Stahlnadel | naehnadel | 1 × Stahl → 4 × Stahlnadel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Ballonhülle, Leinenhemd, Leinenhose · +5 weitere · verwendung naehnadel |
 | Stahlplattenrüstung | steel-plate | 2 × Panzerplatte aus Stahl, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Stahlplattenrüstung | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | ausruesten steel-plate |
@@ -101,7 +105,3 @@
 | Sternschleuder aus Ebenerz · Raukamm | weapon-sternschleuder-ebon-ore-ingot-raukamm | 1 × Riemenband, 1 × Faserstrang, 1 × Ebenerz → 1 × Sternschleuder aus Ebenerz · Raukamm | Textil und Leder · Seilerei · Stufe 8 | ausruesten weapon-sternschleuder-ebon-ore-ingot-raukamm |
 | Sternschleuder aus Ebenerz · Silberfurt | weapon-sternschleuder-ebon-ore-ingot-silberfurt | 1 × Riemenband, 1 × Faserstrang, 1 × Ebenerz → 1 × Sternschleuder aus Ebenerz · Silberfurt | Textil und Leder · Seilerei · Stufe 8 | ausruesten weapon-sternschleuder-ebon-ore-ingot-silberfurt |
 | Sternschleuder aus Ebenerz · Tiefenkrone | weapon-sternschleuder-ebon-ore-ingot-tiefenkrone | 1 × Riemenband, 1 × Faserstrang, 1 × Ebenerz → 1 × Sternschleuder aus Ebenerz · Tiefenkrone | Textil und Leder · Seilerei · Stufe 8 | ausruesten weapon-sternschleuder-ebon-ore-ingot-tiefenkrone |
-| Sternschleuder aus Eisen · Glimmforst | weapon-sternschleuder-iron-ore-glimmforst | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Glimmforst | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-glimmforst |
-| Sternschleuder aus Eisen · Harzwacht | weapon-sternschleuder-iron-ore-harzwacht | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Harzwacht | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-harzwacht |
-| Sternschleuder aus Eisen · Raukamm | weapon-sternschleuder-iron-ore-raukamm | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Raukamm | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-raukamm |
-| Sternschleuder aus Eisen · Silberfurt | weapon-sternschleuder-iron-ore-silberfurt | 1 × Riemenband, 1 × Faserstrang, 1 × Eisenbarren → 1 × Sternschleuder aus Eisen · Silberfurt | Textil und Leder · Seilerei · Stufe 5 | ausruesten weapon-sternschleuder-iron-ore-silberfurt |

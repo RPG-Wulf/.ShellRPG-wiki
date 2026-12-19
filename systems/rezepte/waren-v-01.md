@@ -15,10 +15,12 @@
 | Vauns letzte Münze · Die Glocke ohne Turm | b5910 | Markt · kaufe b5910 | – | buch b5910 |
 | Vauns letzte Münze · Die letzte Wurzel | b6110 | Markt · kaufe b6110 | – | buch b6110 |
 | Vauns letzte Münze · Die Waage am Weg | b6210 | Markt · kaufe b6210 | – | buch b6210 |
+| Veas Blütenmus | gericht-dryade | 1 × Apfel, 1 × Zwetschge, 1 × Hofhonig, 1 × Feuerholz → 1 × Veas Blütenmus | Küche · Tradition oder 3 Ruf bei dryade | verbrauchen gericht-dryade |
 | Vergoldeter Riegelpsalter | goldchronik | 2 × Geschlagenes Blattgold, 3 × Pergamentblatt, 1 × Eisengallustinte → 1 × Vergoldeter Riegelpsalter | Skriptorium | verbrauchen goldchronik |
 | Vergoldeter Schaltkontakt | goldkontakt | 1 × Goldbarren, 1 × Kupfer → 2 × Vergoldeter Schaltkontakt | Mechanik · Fraktion messingzirkel | Erzsucher des Messingzirkels |
 | Vergorener Trester | trestermaische | 1 × Traubentrester, 1 × Brauhefe → 1 × Vergorener Trester | Brauerei · Werkzeug bleibt · Gärfass | Grappa |
 | Verstärkte Lederrüstung | reinforced-leather | 4 × Leder, 1 × Ledergurt, 2 × Riemenband → 1 × Verstärkte Lederrüstung | Textil und Leder | ausruesten reinforced-leather |
+| Veyrs letzter Eid | veyrs-eid | Waffe des Risswirts · nur im Dämonenkampf | – | ausruesten veyrs-eid |
 | Vieltaschenmantel | diebesgilde-vieltaschenmantel | Auftrag · Stimmen aus Diebesgilde | – | ausruesten diebesgilde-vieltaschenmantel |
 | Vogel Kirsche | vogel-kirsche | ernte vogel-kirsche · Bauernhof | – | Gelee mit Vogel Kirsche, Vogel Kirsche-Wein |
 | Vogel Kirsche-Wein | wein-vogel-kirsche | 4 × Vogel Kirsche, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Vogel Kirsche-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-vogel-kirsche |

@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schiefergrüne Bruchaderalge · Auensaum bis Schiefergrüne Bruchtropfmoos · Wiesenrain
+# Schieferbeil bis Schiefergrüne Bruchtropffarn · Tiefquell
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schieferbeil | slate-hatchet | 2 × Schiefer, 1 × Holzbündel → 1 × Schieferbeil | Steinmetz und Schliff | ausruesten slate-hatchet |
+| Schieferfarbener Umhang | dunkelelf-schieferfarbener-umhang | Auftrag · Stimmen aus Dunkelelfen | – | ausruesten dunkelelf-schieferfarbener-umhang |
 | Schiefergrüne Bruchaderalge · Auensaum | plant-auensaum-algae-adern-schiefergruen-bruch | pflücken plant-auensaum-algae-adern-schiefergruen-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-algae-adern-schiefergruen-bruch |
 | Schiefergrüne Bruchaderalge · Tiefquell | plant-tiefquell-algae-adern-schiefergruen-bruch | pflücken plant-tiefquell-algae-adern-schiefergruen-bruch · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-algae-adern-schiefergruen-bruch |
 | Schiefergrüne Bruchaderblüte · Wiesenrain | plant-wiesenrain-flower-adern-schiefergruen-bruch | pflücken plant-wiesenrain-flower-adern-schiefergruen-bruch · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-flower-adern-schiefergruen-bruch |
@@ -103,5 +105,3 @@
 | Schiefergrüne Bruchtropfblüte · Schattendach | plant-schattendach-flower-tropf-schiefergruen-bruch | pflücken plant-schattendach-flower-tropf-schiefergruen-bruch · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-schiefergruen-bruch |
 | Schiefergrüne Bruchtropfblüte · Windrain | plant-windrain-flower-tropf-schiefergruen-bruch | pflücken plant-windrain-flower-tropf-schiefergruen-bruch · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-schiefergruen-bruch |
 | Schiefergrüne Bruchtropffarn · Tiefquell | plant-tiefquell-fern-tropf-schiefergruen-bruch | pflücken plant-tiefquell-fern-tropf-schiefergruen-bruch · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-schiefergruen-bruch |
-| Schiefergrüne Bruchtropfhalm · Harzwald | plant-harzwald-grass-tropf-schiefergruen-bruch | pflücken plant-harzwald-grass-tropf-schiefergruen-bruch · forest · fruehling, herbst | Stufe 1 | verbrauchen plant-harzwald-grass-tropf-schiefergruen-bruch |
-| Schiefergrüne Bruchtropfmoos · Wiesenrain | plant-wiesenrain-moss-tropf-schiefergruen-bruch | pflücken plant-wiesenrain-moss-tropf-schiefergruen-bruch · grassland · fruehling, sommer | Stufe 1 | verbrauchen plant-wiesenrain-moss-tropf-schiefergruen-bruch |

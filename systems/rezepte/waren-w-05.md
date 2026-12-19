@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Wüstenschleier bis Wurzelumhang
+# Wollsocken bis Wurzelumhang
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Wollsocken | wollsocken | 2 × Wollgarn → 1 × Wollsocken · auch Markt · kaufe wollsocken | Textil und Leder | ausruesten wollsocken |
+| Wollstoff | wollstoff | 2 × Wollgarn → 1 × Wollstoff · auch Markt · kaufe wollstoff | Textil und Leder · Werkzeug bleibt · Webstuhl | verkaufe wollstoff · Wolldecke, Rossdecke, Rüstungspuppe · +3 weitere · verwendung wollstoff |
 | Wüstenschleier | schlangenwesen-wuestenschleier | Auftrag · Stimmen aus Sssrathi | – | ausruesten schlangenwesen-wuestenschleier |
 | Wurfaxt · Bronzearbeiten | zeug-bronze-wurfaxt | 2 × Bronze, 1 × Holzstab → 1 × Wurfaxt · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-wurfaxt |
 | Wurfaxt · Eisenarbeiten | zeug-eisen-wurfaxt | 2 × Eisenbarren, 1 × Holzstab → 1 × Wurfaxt · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-wurfaxt |

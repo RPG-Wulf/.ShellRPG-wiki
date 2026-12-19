@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Reisekappe aus Mithril · Quarzsteg bis Ritterschwert · Bronzearbeiten
+# Reisekappe aus Mithril · Harzwacht bis Rissgleve
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Reisekappe aus Mithril · Harzwacht | armor-reisekappe-mithril-harzwacht | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Harzwacht | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-harzwacht |
 | Reisekappe aus Mithril · Quarzsteg | armor-reisekappe-mithril-quarzsteg | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Quarzsteg | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-quarzsteg |
 | Reisekappe aus Mithril · Raukamm | armor-reisekappe-mithril-raukamm | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Raukamm | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-raukamm |
 | Reisekappe aus Mithril · Schattentau | armor-reisekappe-mithril-schattentau | 5 × Mithril, 1 × Wolle → 1 × Reisekappe aus Mithril · Schattentau | Textil und Leder · Stufe 8 | ausruesten armor-reisekappe-mithril-schattentau |
@@ -53,12 +54,12 @@
 | Reiteraxt · Silberarbeiten | zeug-silber-reiteraxt | 2 × Silberbarren, 1 × Holzstab → 1 × Reiteraxt · Silberarbeiten | Schmiede | ausruesten zeug-silber-reiteraxt |
 | Reiteraxt · Stahlarbeiten | zeug-stahl-reiteraxt | 2 × Stahl, 1 × Holzstab → 1 × Reiteraxt · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-reiteraxt |
 | Reiteraxt · Titanarbeiten | zeug-titan-reiteraxt | 2 × Titanbarren, 1 × Holzstab → 1 × Reiteraxt · Titanarbeiten | Schmiede | ausruesten zeug-titan-reiteraxt |
-| Reiterbogen · Bronzearbeiten | zeug-bronze-reiterbogen | 2 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Reiterbogen · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-reiterbogen |
-| Reiterbogen · Eisenarbeiten | zeug-eisen-reiterbogen | 2 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Reiterbogen · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-reiterbogen |
-| Reiterbogen · Kupferarbeiten | zeug-kupfer-reiterbogen | 2 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Reiterbogen · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-reiterbogen |
-| Reiterbogen · Silberarbeiten | zeug-silber-reiterbogen | 2 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Reiterbogen · Silberarbeiten | Schmiede | ausruesten zeug-silber-reiterbogen |
-| Reiterbogen · Stahlarbeiten | zeug-stahl-reiterbogen | 2 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Reiterbogen · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-reiterbogen |
-| Reiterbogen · Titanarbeiten | zeug-titan-reiterbogen | 2 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Reiterbogen · Titanarbeiten | Schmiede | ausruesten zeug-titan-reiterbogen |
+| Reiterbogen · Bronzearbeiten | zeug-bronze-reiterbogen | 1 × Bronze, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reiterbogen · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-reiterbogen |
+| Reiterbogen · Eisenarbeiten | zeug-eisen-reiterbogen | 1 × Eisenbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reiterbogen · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-reiterbogen |
+| Reiterbogen · Kupferarbeiten | zeug-kupfer-reiterbogen | 1 × Kupfer, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reiterbogen · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-reiterbogen |
+| Reiterbogen · Silberarbeiten | zeug-silber-reiterbogen | 1 × Silberbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reiterbogen · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-reiterbogen |
+| Reiterbogen · Stahlarbeiten | zeug-stahl-reiterbogen | 1 × Stahl, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reiterbogen · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-reiterbogen |
+| Reiterbogen · Titanarbeiten | zeug-titan-reiterbogen | 1 × Titanbarren, 1 × Bogenrohling, 1 × Bogensehne → 1 × Reiterbogen · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-reiterbogen |
 | Reiterhammer · Bronzearbeiten | zeug-bronze-reiterhammer | 2 × Bronze, 1 × Holzstab → 1 × Reiterhammer · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-reiterhammer |
 | Reiterhammer · Eisenarbeiten | zeug-eisen-reiterhammer | 2 × Eisenbarren, 1 × Holzstab → 1 × Reiterhammer · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-reiterhammer |
 | Reiterhammer · Kupferarbeiten | zeug-kupfer-reiterhammer | 2 × Kupfer, 1 × Holzstab → 1 × Reiterhammer · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-reiterhammer |
@@ -68,12 +69,12 @@
 | Reitzügel | reitzuegel | 2 × Riemenband, 1 × Eisenbarren → 1 × Reitzügel | Textil und Leder | ausruesten reitzuegel · Zuggeschirr |
 | Reneklode | reneklode | ernte reneklode · Bauernhof | – | verbrauchen reneklode · Mus mit Reneklode, Reneklodenwein |
 | Reneklodenwein | wein-reneklode | 4 × Reneklode, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Reneklodenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-reneklode |
-| Repetierarmbrust · Bronzearbeiten | zeug-bronze-repetierarmbrust | 1 × Bronze, 1 × Holzstab, 1 × Faserstrang → 1 × Repetierarmbrust · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-repetierarmbrust |
-| Repetierarmbrust · Eisenarbeiten | zeug-eisen-repetierarmbrust | 1 × Eisenbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Repetierarmbrust · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-repetierarmbrust |
-| Repetierarmbrust · Kupferarbeiten | zeug-kupfer-repetierarmbrust | 1 × Kupfer, 1 × Holzstab, 1 × Faserstrang → 1 × Repetierarmbrust · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-repetierarmbrust |
-| Repetierarmbrust · Silberarbeiten | zeug-silber-repetierarmbrust | 1 × Silberbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Repetierarmbrust · Silberarbeiten | Schmiede | ausruesten zeug-silber-repetierarmbrust |
-| Repetierarmbrust · Stahlarbeiten | zeug-stahl-repetierarmbrust | 1 × Stahl, 1 × Holzstab, 1 × Faserstrang → 1 × Repetierarmbrust · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-repetierarmbrust |
-| Repetierarmbrust · Titanarbeiten | zeug-titan-repetierarmbrust | 1 × Titanbarren, 1 × Holzstab, 1 × Faserstrang → 1 × Repetierarmbrust · Titanarbeiten | Schmiede | ausruesten zeug-titan-repetierarmbrust |
+| Repetierarmbrust · Bronzearbeiten | zeug-bronze-repetierarmbrust | 1 × Bronze, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Repetierarmbrust · Bronzearbeiten | Schmiede · Bognerei | ausruesten zeug-bronze-repetierarmbrust |
+| Repetierarmbrust · Eisenarbeiten | zeug-eisen-repetierarmbrust | 1 × Eisenbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Repetierarmbrust · Eisenarbeiten | Schmiede · Bognerei | ausruesten zeug-eisen-repetierarmbrust |
+| Repetierarmbrust · Kupferarbeiten | zeug-kupfer-repetierarmbrust | 1 × Kupfer, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Repetierarmbrust · Kupferarbeiten | Schmiede · Bognerei | ausruesten zeug-kupfer-repetierarmbrust |
+| Repetierarmbrust · Silberarbeiten | zeug-silber-repetierarmbrust | 1 × Silberbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Repetierarmbrust · Silberarbeiten | Schmiede · Bognerei | ausruesten zeug-silber-repetierarmbrust |
+| Repetierarmbrust · Stahlarbeiten | zeug-stahl-repetierarmbrust | 1 × Stahl, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Repetierarmbrust · Stahlarbeiten | Schmiede · Bognerei | ausruesten zeug-stahl-repetierarmbrust |
+| Repetierarmbrust · Titanarbeiten | zeug-titan-repetierarmbrust | 1 × Titanbarren, 1 × Armbrustschaft, 1 × Bogensehne, 1 × Grubenscharnier → 1 × Repetierarmbrust · Titanarbeiten | Schmiede · Bognerei | ausruesten zeug-titan-repetierarmbrust |
 | Rezeptblatt · Gefütterter Wollmantel | rezept-wollmantel | Bibliothek · rezept suchen oder rezept studieren wollmantel | – | rezept lernen wollmantel · bekannte Abschriften verkaufen |
 | Rezeptblatt · Honiglaib | rezept-honiglaib | Bibliothek · rezept suchen oder rezept studieren honiglaib | – | rezept lernen honiglaib · bekannte Abschriften verkaufen |
 | Rezeptblatt · Kräuterkäse | rezept-kraeuterkaese | Bibliothek · rezept suchen oder rezept studieren kraeuterkaese | – | rezept lernen kraeuterkaese · bekannte Abschriften verkaufen |
@@ -83,7 +84,7 @@
 | Richterdorn | schilfgericht-richterdorn | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Richterdorn | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schilfgericht | ausruesten schilfgericht-richterdorn |
 | Richterschleier | schilfgericht-richterschleier | Auftrag · Stimmen aus Schilfgericht | – | ausruesten schilfgericht-richterschleier |
 | Richtschwert | richtschwert | 2 × Eisenbarren → 1 × Richtschwert | Schmiede | Hinrichtung im Gefangenenmenü |
-| Riemenband | riemenband | 1 × Leder, 1 × Fasern → 2 × Riemenband | Textil und Leder · Gerberei | Uferlamellen, Weidenlanze, Aschenwams der Ruinenleser · +1108 weitere · verwendung riemenband |
+| Riemenband | riemenband | 1 × Leder, 1 × Fasern → 2 × Riemenband | Textil und Leder · Gerberei | Uferlamellen, Weidenlanze, Aschenwams der Ruinenleser · +1109 weitere · verwendung riemenband |
 | Riesengranadilla | riesengranadilla | ernte riesengranadilla · Bauernhof | – | verbrauchen riesengranadilla · Fruchtkaltschale mit Riesengranadilla, Riesengranadilla-Wein |
 | Riesengranadilla-Wein | wein-riesengranadilla | 4 × Riesengranadilla, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Riesengranadilla-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-riesengranadilla |
 | Riffharpune | fischwesen-riffharpune | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Riffharpune | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei fischwesen | ausruesten fischwesen-riffharpune |
@@ -104,4 +105,3 @@
 | Rippenklinge | urzeitblut-rippenklinge | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Rippenklinge | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei urzeitblut | ausruesten urzeitblut-rippenklinge |
 | Rippenmantel | urzeitblut-rippenmantel | Auftrag · Stimmen aus Urzeitblütige | – | ausruesten urzeitblut-rippenmantel |
 | Rissgleve | daemon-rissgleve | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Rissgleve | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei daemon | ausruesten daemon-rissgleve |
-| Ritterschwert · Bronzearbeiten | zeug-bronze-ritterschwert | 2 × Bronze, 1 × Leder → 1 × Ritterschwert · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-ritterschwert |

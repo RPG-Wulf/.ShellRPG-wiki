@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fruchtkaltschale mit Javaapfel bis Fuchsbogen · Erbstück von Linna vom Fenstergrat
+# Fruchtkaltschale mit Guave bis Fuchsbogen · Erbstück von Fara von den Schilfstegen
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fruchtkaltschale mit Guave | gericht-guave | 2 × Guave, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Guave | Küche | verbrauchen gericht-guave |
+| Fruchtkaltschale mit Guavira | gericht-guavira | 2 × Guavira, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Guavira | Küche | verbrauchen gericht-guavira |
+| Fruchtkaltschale mit Honigmelone | gericht-honigmelone | 2 × Honigmelone, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Honigmelone | Küche | verbrauchen gericht-honigmelone |
+| Fruchtkaltschale mit Jabuticaba | gericht-jabuticaba | 2 × Jabuticaba, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Jabuticaba | Küche | verbrauchen gericht-jabuticaba |
 | Fruchtkaltschale mit Javaapfel | gericht-javaapfel | 2 × Javaapfel, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Javaapfel | Küche | verbrauchen gericht-javaapfel |
 | Fruchtkaltschale mit Kaktusfeige | gericht-kaktusfeige | 2 × Kaktusfeige, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kaktusfeige | Küche | verbrauchen gericht-kaktusfeige |
 | Fruchtkaltschale mit Kiwano | gericht-kiwano | 2 × Kiwano, 1 × Brunnenwasser, 1 × Hofhonig → 2 × Fruchtkaltschale mit Kiwano | Küche | verbrauchen gericht-kiwano |
@@ -101,7 +105,3 @@
 | Fuchsbogen · Erbstück von Enda die Hallenwächterin | legend-weapon-fuchsbogen-enda | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-weapon-fuchsbogen-enda |
 | Fuchsbogen · Erbstück von Enva die Funkenhüterin | legend-weapon-fuchsbogen-enva | Kampfbeute · stufenabhängig | Stufe 16 | ausruesten legend-weapon-fuchsbogen-enva |
 | Fuchsbogen · Erbstück von Fara von den Schilfstegen | legend-weapon-fuchsbogen-fara | Kampfbeute · stufenabhängig | Stufe 14 | ausruesten legend-weapon-fuchsbogen-fara |
-| Fuchsbogen · Erbstück von Fendan vom Geisterlicht | legend-weapon-fuchsbogen-fendan | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-weapon-fuchsbogen-fendan |
-| Fuchsbogen · Erbstück von Isto dem Rundgänger | legend-weapon-fuchsbogen-isto | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-fuchsbogen-isto |
-| Fuchsbogen · Erbstück von Leskar von der Sternenbank | legend-weapon-fuchsbogen-leskar | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-leskar |
-| Fuchsbogen · Erbstück von Linna vom Fenstergrat | legend-weapon-fuchsbogen-linna | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-fuchsbogen-linna |

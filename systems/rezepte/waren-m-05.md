@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Moosbraune Dorntropfblüte · Gratkante bis Moosbraune Hangtropfblüte · Glimmhain
+# Moosbraune Dorntropfblüte · Auensaum bis Moosbraune Hangtropfblüte · Aschensenke
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Moosbraune Dorntropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-dorn | pflücken plant-auensaum-flower-tropf-moosbraun-dorn · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-dorn |
+| Moosbraune Dorntropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-dorn | pflücken plant-glimmhain-flower-tropf-moosbraun-dorn · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-dorn |
 | Moosbraune Dorntropfblüte · Gratkante | plant-gratkante-flower-tropf-moosbraun-dorn | pflücken plant-gratkante-flower-tropf-moosbraun-dorn · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-moosbraun-dorn |
 | Moosbraune Dorntropfblüte · Schattendach | plant-schattendach-flower-tropf-moosbraun-dorn | pflücken plant-schattendach-flower-tropf-moosbraun-dorn · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-moosbraun-dorn |
 | Moosbraune Dorntropfblüte · Windrain | plant-windrain-flower-tropf-moosbraun-dorn | pflücken plant-windrain-flower-tropf-moosbraun-dorn · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-moosbraun-dorn |
@@ -103,5 +105,3 @@
 | Moosbraune Hangschleierstrauch · Windrain | plant-windrain-shrub-schleier-moosbraun-hang | pflücken plant-windrain-shrub-schleier-moosbraun-hang · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-shrub-schleier-moosbraun-hang |
 | Moosbraune Hangtropfalge · Sporenmulde | plant-sporenmulde-algae-tropf-moosbraun-hang | pflücken plant-sporenmulde-algae-tropf-moosbraun-hang · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-algae-tropf-moosbraun-hang |
 | Moosbraune Hangtropfblüte · Aschensenke | plant-aschensenke-flower-tropf-moosbraun-hang | pflücken plant-aschensenke-flower-tropf-moosbraun-hang · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-moosbraun-hang |
-| Moosbraune Hangtropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-hang | pflücken plant-auensaum-flower-tropf-moosbraun-hang · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-hang |
-| Moosbraune Hangtropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-hang | pflücken plant-glimmhain-flower-tropf-moosbraun-hang · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-hang |

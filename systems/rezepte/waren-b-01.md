@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Babaco bis Blasebalg
+# Babaco bis Bisento · Titanarbeiten
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -11,6 +11,7 @@
 | Bärenfellrüstung | fellruestung-baer | 2 × Fell eines Bären, 2 × Fasern, 1 × Ledergurt, 2 × Riemenband → 1 × Bärenfellrüstung | Textil und Leder · Gerberei | ausruesten fellruestung-baer |
 | Balken | beams | 2 × Baumstamm → 1 × Balken · auch Markt · kaufe beams | Tischlerei | verkaufe beams · Bettgestell, Brückenholz, Deichsel · +338 weitere · verwendung beams |
 | Ballonhülle | ballonhuelle | 4 × Leinen, 2 × Papierbogen, 2 × Lastband, 2 × Kammgarn, 1 × Harzleim → 1 × Ballonhülle | Textil und Leder · Weberei · Werkzeug bleibt · Stahlnadel | Linienballon, Raubballon |
+| Balsam der gläsernen Adern | glasbalsam | 4 × Kräuter, 1 × Quarz, 1 × Hofhonig → 1 × Balsam der gläsernen Adern | Alchemie | Heilmittel nur gegen chronischen Glashusten. |
 | Bambus | bambus | ernte bambus · Bauernhof | – | Bambuskorb, Bambusständer, Satz Käfigstäbe · +2 weitere · verwendung bambus |
 | Bambuskorb | bambuskorb | 3 × Bambus, 1 × Fasern → 1 × Bambuskorb | Tischlerei | ernte apfel · zusätzliche Portion |
 | Bambusständer | bambusstaender | 4 × Bambus, 2 × Riemenband → 1 × Bambusständer | Tischlerei | gebiet moeblieren bambusstaender |
@@ -46,7 +47,7 @@
 | Baselard · Silberarbeiten | zeug-silber-baselard | 1 × Silberbarren, 1 × Leder → 1 × Baselard · Silberarbeiten | Schmiede | ausruesten zeug-silber-baselard |
 | Baselard · Stahlarbeiten | zeug-stahl-baselard | 1 × Stahl, 1 × Leder → 1 × Baselard · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-baselard |
 | Baselard · Titanarbeiten | zeug-titan-baselard | 1 × Titanbarren, 1 × Leder → 1 × Baselard · Titanarbeiten | Schmiede | ausruesten zeug-titan-baselard |
-| Baumharz | harz | kaufe tanne-setzling → hain pflanzen tanne → 18 Takte → hain ernten tanne | – | Harzfackel, Harzleim |
+| Baumharz | harz | kaufe tanne-setzling → hain pflanzen tanne → 18 Takte → hain ernten tanne | – | Harzfackel, Harzleim, Schattenharz aus dem Riss |
 | Baumstachelbeere | baumstachelbeere | ernte baumstachelbeere · Bauernhof | – | verbrauchen baumstachelbeere · Fruchtkaltschale mit Baumstachelbeere, Baumstachelbeere-Wein |
 | Baumstachelbeere-Wein | wein-baumstachelbeere | 4 × Baumstachelbeere, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Baumstachelbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-baumstachelbeere |
 | Baumstamm | logs | 2 × Holz → 1 × Baumstamm · auch Markt · kaufe logs | Tischlerei | verkaufe logs · Amboss, Balken, Brett · +6 weitere · verwendung logs |
@@ -93,7 +94,8 @@
 | Biertreber | treber | 2 × als Nebenprodukt von Bierwürze · kette bierwuerze | – | Treberbrot, Schafmischfutter |
 | Bierwürze | bierwuerze | 1 × Biermaische, 1 × Feuerholz → 3 × Bierwürze + 2 × Biertreber | Brauerei · Werkzeug bleibt · Läuterbottich | Hopfenbier, Malzbier |
 | Birnbaum · Setzling | birne-setzling | Markt · kaufe birne-setzling | – | verkaufe birne-setzling |
-| Birne | birne | ernte birne · Bauernhof | – | verbrauchen birne · Kompott mit Birne, Obstkorb, Birnenwein |
+| Birne | birne | ernte birne · Bauernhof | – | verbrauchen birne · Kompott mit Birne, Illwiger Birnenküchlein, Birnen des offenen Hofes · +3 weitere · verwendung birne |
+| Birnen des offenen Hofes | gericht-hochelf | 1 × Birne, 1 × Hofhonig, 1 × Zitrone, 1 × Mandel, 1 × Feuerholz → 1 × Birnen des offenen Hofes | Küche · Tradition oder 3 Ruf bei hochelf | verbrauchen gericht-hochelf |
 | Birnenbrand | birnenbrand | 1 × Birnenwein, 1 × Feuerholz → 1 × Birnenbrand | Brauerei · Werkzeug bleibt · Braufass | verbrauchen birnenbrand |
 | Birnenschaumwein | perry | 1 × Birnenwein, 1 × Rohrzucker → 1 × Birnenschaumwein | Brauerei · Werkzeug bleibt · Gärfass | verbrauchen perry |
 | Birnenwein | wein-birne | 4 × Birne, 1 × Brauhefe, 1 × Glasflasche → 1 × Birnenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-birne · Birnenbrand, Birnenschaumwein |
@@ -103,5 +105,3 @@
 | Bisento · Silberarbeiten | zeug-silber-bisento | 3 × Silberbarren, 1 × Holzstab → 1 × Bisento · Silberarbeiten | Schmiede | ausruesten zeug-silber-bisento |
 | Bisento · Stahlarbeiten | zeug-stahl-bisento | 3 × Stahl, 1 × Holzstab → 1 × Bisento · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-bisento |
 | Bisento · Titanarbeiten | zeug-titan-bisento | 3 × Titanbarren, 1 × Holzstab → 1 × Bisento · Titanarbeiten | Schmiede | ausruesten zeug-titan-bisento |
-| Bitlanze | wuerfelwacht-bitlanze | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Bitlanze | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei wuerfelwacht | ausruesten wuerfelwacht-bitlanze |
-| Blasebalg | blasebalg | 2 × Brett, 2 × Leder, 2 × Kupferniete → 1 × Blasebalg | Tischlerei · Schreinerei | Schmiedeesse |

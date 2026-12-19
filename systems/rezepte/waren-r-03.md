@@ -1,11 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Ritterschwert · Eisenarbeiten bis Rundschild aus Ebenerz · Schattentau
+# Ritterschwert · Bronzearbeiten bis Rundschild aus Ebenerz · Raukamm
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
-| Ritterschwert · Eisenarbeiten | zeug-eisen-ritterschwert | 2 × Eisenbarren, 1 × Leder → 1 × Ritterschwert · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-ritterschwert |
+| Ritterschwert · Bronzearbeiten | zeug-bronze-ritterschwert | 2 × Bronze, 1 × Leder → 1 × Ritterschwert · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-ritterschwert |
+| Ritterschwert · Eisenarbeiten | zeug-eisen-ritterschwert | 2 × Eisenbarren, 1 × Leder → 1 × Ritterschwert · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-ritterschwert · Geweihtes Schwert |
 | Ritterschwert · Kupferarbeiten | zeug-kupfer-ritterschwert | 2 × Kupfer, 1 × Leder → 1 × Ritterschwert · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-ritterschwert |
 | Ritterschwert · Silberarbeiten | zeug-silber-ritterschwert | 2 × Silberbarren, 1 × Leder → 1 × Ritterschwert · Silberarbeiten | Schmiede | ausruesten zeug-silber-ritterschwert |
 | Ritterschwert · Stahlarbeiten | zeug-stahl-ritterschwert | 2 × Stahl, 1 × Leder → 1 × Ritterschwert · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-ritterschwert |
@@ -39,7 +40,7 @@
 | Röstbrot mit Walnuss | gericht-walnuss | 2 × Walnuss, 2 × Feines Brotmehl, 1 × Brunnenwasser, 1 × Salz → 2 × Röstbrot mit Walnuss | Küche | verbrauchen gericht-walnuss |
 | Röstbrot mit Wassernuss | gericht-wassernuss | 2 × Wassernuss, 2 × Feines Brotmehl, 1 × Brunnenwasser, 1 × Salz → 2 × Röstbrot mit Wassernuss | Küche | verbrauchen gericht-wassernuss |
 | Roggengarbe | rye-sheaf | acker · Anbau, Verarbeitung oder Stall | – | acker roggen |
-| Roggenkorn | rye-grain | acker · Anbau, Verarbeitung oder Stall | – | acker futter |
+| Roggenkorn | rye-grain | acker · Anbau, Verarbeitung oder Stall | – | acker futter · Neyas dunkles Brot |
 | Rohhaut | rawhide | Fell aus Jagd oder Jäger · z. B. wildnis gerben hase | – | Leder, Naturleder, Pergamenthaut |
 | Rohrzucker | rohrzucker | 2 × Zuckerrohrsaft, 1 × Feuerholz → 3 × Rohrzucker + 1 × Melasse | Küche · Zuckermühle | Cidre, Fruchtaufstrich mit Açaí Beere, Fruchtaufstrich mit Acerola · +354 weitere · verwendung rohrzucker |
 | Rohwolle | raw-wool | 1 × Schafwolle → 1 × Rohwolle · auch Markt · kaufe raw-wool | Textil und Leder | verkaufe raw-wool · Wolle |
@@ -69,7 +70,7 @@
 | Rottenrohr | schwarzdornrotte-rottenrohr | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Rottenrohr | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei schwarzdornrotte | ausruesten schwarzdornrotte-rottenrohr |
 | Rottenwerfer | eisenkiefer-rottenwerfer | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Rottenwerfer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei eisenkiefer | ausruesten eisenkiefer-rottenwerfer |
 | Rucksack | rucksack | 2 × Leinen, 2 × Ledergurt, 2 × Riemenband → 1 × Rucksack | Textil und Leder · Gerberei | ausruesten rucksack · 24 zusätzliche Plätze |
-| Rüben | beets | hof · Tierhaltung, Felder oder Betrieb | – | verbrauchen beets |
+| Rüben | beets | hof · Tierhaltung, Felder oder Betrieb | – | verbrauchen beets · Ishas rote Schale, Kezzis Knusperrüben, Daras gedeckter Auflauf · +4 weitere · verwendung beets |
 | Rückenbolzen | gratwacht-rueckenbolzen | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Rückenbolzen | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei gratwacht | ausruesten gratwacht-rueckenbolzen |
 | Rührei | eierspeise | 2 × Hühnerei, 1 × Hofmilch, 1 × Feuerholz → 1 × Rührei · auch Markt · kaufe eierspeise | Küche · Werkzeug bleibt · Gemauerte Kochstelle, Eiserner Kochtopf | verbrauchen eierspeise |
 | Rüstungspuppe | ruestungspuppe | 2 × Holzstab, 1 × Wollstoff, 2 × Heu → 1 × Rüstungspuppe | Tischlerei | gebiet moeblieren ruestungspuppe · Mannequin |
@@ -104,4 +105,3 @@
 | Rundschild aus Ebenerz · Harzwacht | armor-rundschild-ebon-ore-ingot-harzwacht | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Harzwacht | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-harzwacht |
 | Rundschild aus Ebenerz · Quarzsteg | armor-rundschild-ebon-ore-ingot-quarzsteg | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Quarzsteg | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-quarzsteg |
 | Rundschild aus Ebenerz · Raukamm | armor-rundschild-ebon-ore-ingot-raukamm | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Raukamm | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-raukamm |
-| Rundschild aus Ebenerz · Schattentau | armor-rundschild-ebon-ore-ingot-schattentau | 1 × Schildbeschlag aus Ebenerz, 1 × Brett, 1 × Riemenband → 1 × Rundschild aus Ebenerz · Schattentau | Schmiede · Plattnerei · Stufe 8 | ausruesten armor-rundschild-ebon-ore-ingot-schattentau |

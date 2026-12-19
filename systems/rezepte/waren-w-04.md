@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Winterwacht · Rüstung von Torun der Pegler · Bruststück bis Wollstoff
+# Winterwacht · Rüstung von Tavin vor dem Morgentor · Bruststück bis Wollritualrobe
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Winterwacht · Rüstung von Tavin vor dem Morgentor · Bruststück | legend-armor-winterwacht-tavin-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-winterwacht-tavin-armor |
+| Winterwacht · Rüstung von Tavin vor dem Morgentor · Schild | legend-armor-winterwacht-tavin-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-winterwacht-tavin-offhand |
 | Winterwacht · Rüstung von Torun der Pegler · Bruststück | legend-armor-winterwacht-torun-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-winterwacht-torun-armor |
 | Winterwacht · Rüstung von Torun der Pegler · Schild | legend-armor-winterwacht-torun-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-winterwacht-torun-offhand |
 | Winterwacht · Rüstung von Tovik am Roten Stein · Bruststück | legend-armor-winterwacht-tovik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-winterwacht-tovik-armor |
@@ -103,5 +105,3 @@
 | Wollmispel-Wein | wein-wollmispel | 4 × Wollmispel, 1 × Brauhefe, 1 × Glasflasche → 1 × Wollmispel-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-wollmispel |
 | Wollreisemantel | wool-travel-coat | 3 × Wolle → 1 × Wollreisemantel | Textil und Leder | ausruesten wool-travel-coat |
 | Wollritualrobe | wool-ritual-robe | 3 × Wolle → 1 × Wollritualrobe | Textil und Leder | ausruesten wool-ritual-robe |
-| Wollsocken | wollsocken | 2 × Wollgarn → 1 × Wollsocken · auch Markt · kaufe wollsocken | Textil und Leder | ausruesten wollsocken |
-| Wollstoff | wollstoff | 2 × Wollgarn → 1 × Wollstoff · auch Markt · kaufe wollstoff | Textil und Leder · Werkzeug bleibt · Webstuhl | verkaufe wollstoff · Wolldecke, Rossdecke, Rüstungspuppe · +3 weitere · verwendung wollstoff |

@@ -8,7 +8,14 @@ Regen bringt Gras in die Wüste. Aus der Wiese kann Wald werden. `land bilanz` z
 
 ## Einstieg in die Welt
 
-Die [Spielanleitung für Pangae v0.34.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+Die [Spielanleitung für Pangae v0.35.0](pangae-spielanleitung.md) beschreibt den Entwicklungsstand. Die Version der laufenden Welt kann davon abweichen.
+
+Mit `sprache schlangenwesen` hörst du den Namen der Sssrathi in der eigenen Sprache. `reiche` zeigt die Karte deines Volkes. In `ort Khervad` und `ort Vardûr` findest du zwei getrennte Reiseziele. `sage vardur` erzählt, warum die Krone im Exil blieb.
+
+Menschen starten mit 20 bis 30 Jahren. `techniken` erklärt die eigene Kampfklasse, `orden handel` führt zum Angebot der Jagdorden. `zustand` nennt Beschwerden und Ursachen. `gerichte alle` zeigt 25 Küchen.
+
+[Sprachen und Ortsnamen](rezepte/sprachen.md)
+
 
 | Spielerfrage | Weg im Spiel |
 | --- | --- |

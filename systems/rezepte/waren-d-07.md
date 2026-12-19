@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Der längste Zopf · Das eiserne Tor bis Der offene Mund · Das Auge der Eiche
+# Der längste Zopf · Das Echo der Braut bis Der neue Grund · Ein Krug für die Welt
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Der längste Zopf · Das Echo der Braut | b5561 | Markt · kaufe b5561 | – | buch b5561 |
 | Der längste Zopf · Das eiserne Tor | b5661 | Markt · kaufe b5661 | – | buch b5661 |
 | Der längste Zopf · Das Urteil der Schnecken | b6161 | Markt · kaufe b6161 | – | buch b6161 |
 | Der längste Zopf · Der Eiszapfen | b6261 | Markt · kaufe b6261 | – | buch b6261 |
@@ -104,4 +105,3 @@
 | Der neue Grund · Die vier Wurzeln | b5839 | Markt · kaufe b5839 | – | buch b5839 |
 | Der neue Grund · Die wandernde Furche | b6439 | Markt · kaufe b6439 | – | buch b6439 |
 | Der neue Grund · Ein Krug für die Welt | b6139 | Markt · kaufe b6139 | – | buch b6139 |
-| Der offene Mund · Das Auge der Eiche | b5684 | Markt · kaufe b5684 | – | buch b5684 |

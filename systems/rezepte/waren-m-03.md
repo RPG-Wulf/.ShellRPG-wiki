@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Montante · Kupferarbeiten bis Moosbraune Bruchtropfblüte · Glimmhain
+# Montante · Bronzearbeiten bis Moosbraune Bruchtropfblüte · Aschensenke
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Montante · Bronzearbeiten | zeug-bronze-montante | 3 × Bronze, 1 × Leder → 1 × Montante · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-montante |
+| Montante · Eisenarbeiten | zeug-eisen-montante | 3 × Eisenbarren, 1 × Leder → 1 × Montante · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-montante |
 | Montante · Kupferarbeiten | zeug-kupfer-montante | 3 × Kupfer, 1 × Leder → 1 × Montante · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-montante |
 | Montante · Silberarbeiten | zeug-silber-montante | 3 × Silberbarren, 1 × Leder → 1 × Montante · Silberarbeiten | Schmiede | ausruesten zeug-silber-montante |
 | Montante · Stahlarbeiten | zeug-stahl-montante | 3 × Stahl, 1 × Leder → 1 × Montante · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-montante |
@@ -103,5 +105,3 @@
 | Moosbraune Bruchschleierstrauch · Windrain | plant-windrain-shrub-schleier-moosbraun-bruch | pflücken plant-windrain-shrub-schleier-moosbraun-bruch · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-shrub-schleier-moosbraun-bruch |
 | Moosbraune Bruchtropfalge · Sporenmulde | plant-sporenmulde-algae-tropf-moosbraun-bruch | pflücken plant-sporenmulde-algae-tropf-moosbraun-bruch · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-algae-tropf-moosbraun-bruch |
 | Moosbraune Bruchtropfblüte · Aschensenke | plant-aschensenke-flower-tropf-moosbraun-bruch | pflücken plant-aschensenke-flower-tropf-moosbraun-bruch · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-moosbraun-bruch |
-| Moosbraune Bruchtropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-bruch | pflücken plant-auensaum-flower-tropf-moosbraun-bruch · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-bruch |
-| Moosbraune Bruchtropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-bruch | pflücken plant-glimmhain-flower-tropf-moosbraun-bruch · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-bruch |

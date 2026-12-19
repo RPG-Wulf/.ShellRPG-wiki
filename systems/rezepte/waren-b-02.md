@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Blaue Heckenkirsche bis Brandwacht · Rüstung von Bera vom Moosbruch · Bruststück
+# Bitlanze bis Brandwacht · Rüstung von Anrik dem Nebelläufer · Bruststück
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Bitlanze | wuerfelwacht-bitlanze | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Bitlanze | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei wuerfelwacht | ausruesten wuerfelwacht-bitlanze |
+| Blasebalg | blasebalg | 2 × Brett, 2 × Leder, 2 × Kupferniete → 1 × Blasebalg | Tischlerei · Schreinerei | Schmiedeesse |
 | Blaue Heckenkirsche | blaue-heckenkirsche | ernte blaue-heckenkirsche · Bauernhof | – | verbrauchen blaue-heckenkirsche · Fruchtaufstrich mit Blaue Heckenkirsche, Blaue Heckenkirsche-Wein |
 | Blaue Heckenkirsche-Wein | wein-blaue-heckenkirsche | 4 × Blaue Heckenkirsche, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Blaue Heckenkirsche-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-blaue-heckenkirsche |
 | Blutorange | blutorange | ernte blutorange · Bauernhof | – | verbrauchen blutorange · Marmelade mit Blutorange, Blutorange-Wein |
@@ -86,11 +88,11 @@
 | Bogenkeule · Erbstück von Tovik am Roten Stein | legend-weapon-bogenkeule-tovik | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-bogenkeule-tovik |
 | Bogenkeule · Erbstück von Vevin dem Grashüter | legend-weapon-bogenkeule-vevin | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-bogenkeule-vevin |
 | Bogenkeule · Erbstück von Yarro aus der Hallenwerft | legend-weapon-bogenkeule-yarro | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-bogenkeule-yarro |
-| Bogenrohling | bogenrohling | 2 × Holzstab, 1 × Brett → 1 × Bogenrohling | Tischlerei · Schreinerei | Drehbogen der stillen Jagd, Fuchsbogen aus Bronze · Glimmforst, Fuchsbogen aus Bronze · Harzwacht · +98 weitere · verwendung bogenrohling |
-| Bogensehne | bogensehne | 1 × Faserstrang → 1 × Bogensehne | Textil und Leder · Seilerei | Drehbogen der stillen Jagd, Fensterarmbrust aus Bronze · Glimmforst, Fensterarmbrust aus Bronze · Harzwacht · +148 weitere · verwendung bogensehne |
+| Bogenrohling | bogenrohling | 2 × Holzstab, 1 × Brett → 1 × Bogenrohling | Tischlerei · Schreinerei | Drehbogen der stillen Jagd, Fuchsbogen aus Bronze · Glimmforst, Fuchsbogen aus Bronze · Harzwacht · +134 weitere · verwendung bogenrohling |
+| Bogensehne | bogensehne | 1 × Faserstrang → 1 × Bogensehne | Textil und Leder · Seilerei | Drehbogen der stillen Jagd, Fensterarmbrust aus Bronze · Glimmforst, Fensterarmbrust aus Bronze · Harzwacht · +214 weitere · verwendung bogensehne |
 | Bohlenschrank | bohlenschrank | 5 × Brett, 2 × Holzkeil → 1 × Bohlenschrank · auch Markt · kaufe bohlenschrank | Tischlerei | verkaufe bohlenschrank |
 | Bolzen mit Bronzespitze | bronze-bolzen | 1 × Bronze, 1 × Bolzenschaft, 1 × Befiederung → 6 × Bolzen mit Bronzespitze | Tischlerei | ausruesten bronze-bolzen |
-| Bolzen mit Eisenspitze | eisen-bolzen | 1 × Eisenbarren, 1 × Bolzenschaft, 1 × Befiederung → 6 × Bolzen mit Eisenspitze | Tischlerei | ausruesten eisen-bolzen |
+| Bolzen mit Eisenspitze | eisen-bolzen | 1 × Eisenbarren, 1 × Bolzenschaft, 1 × Befiederung → 6 × Bolzen mit Eisenspitze | Tischlerei | ausruesten eisen-bolzen · Breitkopfbolzen, Panzerbrecherbolzen, Geweihter Bolzen · +2 weitere · verwendung eisen-bolzen |
 | Bolzen mit Kupferspitze | kupfer-bolzen | 1 × Kupfer, 1 × Bolzenschaft, 1 × Befiederung → 6 × Bolzen mit Kupferspitze | Tischlerei | ausruesten kupfer-bolzen |
 | Bolzen mit Silberspitze | silber-bolzen | 1 × Silberbarren, 1 × Bolzenschaft, 1 × Befiederung → 6 × Bolzen mit Silberspitze | Tischlerei | ausruesten silber-bolzen |
 | Bolzen mit Stahlspitze | stahl-bolzen | 1 × Stahl, 1 × Bolzenschaft, 1 × Befiederung → 6 × Bolzen mit Stahlspitze | Tischlerei | ausruesten stahl-bolzen |
@@ -103,5 +105,3 @@
 | Boysenbeere-Wein | wein-boysenbeere | 4 × Boysenbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Boysenbeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-boysenbeere |
 | Brandspindel | daemon-brandspindel | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Brandspindel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei daemon | ausruesten daemon-brandspindel |
 | Brandwacht · Rüstung von Anrik dem Nebelläufer · Bruststück | legend-armor-brandwacht-anrik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 18 | ausruesten legend-armor-brandwacht-anrik-armor |
-| Brandwacht · Rüstung von Anrik dem Nebelläufer · Schild | legend-armor-brandwacht-anrik-offhand | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-armor-brandwacht-anrik-offhand |
-| Brandwacht · Rüstung von Bera vom Moosbruch · Bruststück | legend-armor-brandwacht-bera-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 14 | ausruesten legend-armor-brandwacht-bera-armor |

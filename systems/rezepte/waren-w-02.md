@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Webstuhl bis Windschwert aus Eisen · Harzwacht
+# Webstuhl bis Windschwert aus Eisen · Glimmforst
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -9,10 +9,10 @@
 | Weidenkorb | weidenkorb | 4 × Weidenrute → 1 × Weidenkorb · auch Markt · kaufe weidenkorb | Tischlerei | verkaufe weidenkorb · Fischreuse, Kastenfalle, Obstkorb |
 | Weidenlanze | amazone-weidenlanze | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Weidenlanze | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei amazone | ausruesten amazone-weidenlanze |
 | Weidenrute | weidenrute | Markt · kaufe weidenrute | – | verkaufe weidenrute · Fischreuse, Weidenkorb |
-| Weihwasser | holy-water | werk kirche | – | weihwasser · Kampf gegen Untote |
+| Weihwasser | holy-water | werk kirche · werk abtei · werk kloster · werk kathedrale | – | weihwasser · Kampf gegen Untote · Geweihter Bolzen, Geweihter Harnisch, Geweihter Pfeil · +1 weitere · verwendung holy-water |
 | Weinbrand | weinbrand | 1 × Traubenwein, 1 × Feuerholz → 1 × Weinbrand | Brauerei · Werkzeug bleibt · Braufass | verbrauchen weinbrand |
 | Weinfass | weinfass | 4 × Weintrauben, 1 × Brauhefe → 1 × Weinfass + 1 × Traubentrester | Brauerei · Werkzeug bleibt · Gärfass | keltern Weintraube · Traubenwein |
-| Weintrauben | weintraube | ernte weintraube · Bauernhof | – | stampfen Weintrauben · Fruchtkaltschale mit Weintraube, Weinfass |
+| Weintrauben | weintraube | ernte weintraube · Bauernhof | – | stampfen Weintrauben · Ilarische Mandelsuppe, Fruchtkaltschale mit Weintraube, Weinfass |
 | Weißdornfrucht | weissdornfrucht | ernte weissdornfrucht · Bauernhof | – | verbrauchen weissdornfrucht · Kompott mit Weißdornfrucht, Weißdornfrucht-Wein |
 | Weißdornfrucht-Wein | wein-weissdornfrucht | 4 × Weißdornfrucht, 1 × Brauhefe, 1 × Glasflasche → 1 × Weißdornfrucht-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-weissdornfrucht |
 | Weiße Johannisbeere | weisse-johannisbeere | ernte weisse-johannisbeere · Bauernhof | – | verbrauchen weisse-johannisbeere · Fruchtaufstrich mit Weiße Johannisbeere, Weiße Johannisbeere-Wein |
@@ -24,7 +24,7 @@
 | Weiße Tafel | weisse-tafel | 2 × Marmor, 1 × Feuerstein → 1 × Weiße Tafel | Steinmetz und Schliff | Schichtmaß |
 | Weizen | wheat | Markt · kaufe wheat | – | acker mahlen · Gereinigtes Korn |
 | Weizengarbe | wheat-sheaf | acker · Anbau, Verarbeitung oder Stall | – | acker weizen |
-| Weizenmehl | wheat-flour | acker · Anbau, Verarbeitung oder Stall | – | acker backen |
+| Weizenmehl | wheat-flour | acker · Anbau, Verarbeitung oder Stall | – | acker backen · Aras Lammfladen |
 | Werkzeugstiel | werkzeugstiel | 1 × Holzstab → 1 × Werkzeugstiel | Tischlerei · Schreinerei · Werkzeug bleibt · Reisemesser | Holzfälleraxt, Schaufel, Spitzhacke |
 | Wettergewicht | riesenblut-wettergewicht | Auftrag · Pfand für Riesenblütige | – | ausruesten riesenblut-wettergewicht |
 | Wetterhaken | gratwacht-wetterhaken | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Wetterhaken | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei gratwacht | ausruesten gratwacht-wetterhaken |
@@ -33,7 +33,8 @@
 | Wildbirne | wildbirne | ernte wildbirne · Bauernhof | – | verbrauchen wildbirne · Kompott mit Wildbirne, Wildbirne-Wein |
 | Wildbirne-Wein | wein-wildbirne | 4 × Wildbirne, 1 × Brauhefe, 1 × Glasflasche → 1 × Wildbirne-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-wildbirne |
 | Wildbraten | wildbraten | 1 × Wildbret, 1 × Salz, 1 × Feuerholz → 1 × Wildbraten · auch Markt · kaufe wildbraten | Küche · Werkzeug bleibt · Gemauerte Kochstelle, Eiserner Kochtopf | verbrauchen wildbraten |
-| Wildbret | wildbret | wildnis · Jagdbogen anlegen · jagd hase | – | Wildbraten |
+| Wildbret | wildbret | wildnis · Jagdbogen anlegen · jagd hase | – | Nhalische Nachtglut, Wildpastete aus Thalven, Ilvarenbraten · +3 weitere · verwendung wildbret |
+| Wildpastete aus Thalven | gericht-human | 1 × Wildbret, 1 × Feines Brotmehl, 1 × Hühnerei, 1 × Zwetschge, 1 × Feuerholz → 1 × Wildpastete aus Thalven | Küche · Tradition oder 3 Ruf bei human | verbrauchen gericht-human |
 | Wildschwein-Leder | leder-wildschwein | 1 × Wildschweinhaut, 1 × Salz → 1 × Wildschwein-Leder | Textil und Leder · Gerberei | leder schneiden wildschwein |
 | Wildschweinfellrüstung | fellruestung-wildschwein | 2 × Wildschweinhaut, 2 × Fasern, 1 × Ledergurt, 2 × Riemenband → 1 × Wildschweinfellrüstung | Textil und Leder · Gerberei | ausruesten fellruestung-wildschwein |
 | Wildschweinhaut | schwarzwildhaut | werk jaeger wildschwein | – | Wildschweinfellrüstung, Wildschwein-Leder |
@@ -104,4 +105,3 @@
 | Windschwert aus Ebenerz · Silberfurt | weapon-windschwert-ebon-ore-ingot-silberfurt | 1 × Schwertklinge aus Ebenerz, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Ebenerz · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-windschwert-ebon-ore-ingot-silberfurt |
 | Windschwert aus Ebenerz · Tiefenkrone | weapon-windschwert-ebon-ore-ingot-tiefenkrone | 1 × Schwertklinge aus Ebenerz, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Ebenerz · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-windschwert-ebon-ore-ingot-tiefenkrone |
 | Windschwert aus Eisen · Glimmforst | weapon-windschwert-iron-ore-glimmforst | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-glimmforst |
-| Windschwert aus Eisen · Harzwacht | weapon-windschwert-iron-ore-harzwacht | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Windschwert aus Eisen · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-windschwert-iron-ore-harzwacht |

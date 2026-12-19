@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Der offene Mund · Das Rad der Monde bis Die dritte Glocke am Eissaum · Thora
+# Der offene Mund · Das Auge der Eiche bis Die dritte Glocke am Eissaum · Serin
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Der offene Mund · Das Auge der Eiche | b5684 | Markt · kaufe b5684 | – | buch b5684 |
 | Der offene Mund · Das Rad der Monde | b6284 | Markt · kaufe b6284 | – | buch b6284 |
 | Der offene Mund · Das Rechenwerk der Blätter | b5884 | Markt · kaufe b5884 | – | buch b5884 |
 | Der offene Mund · Der goldene Käfer | b6384 | Markt · kaufe b6384 | – | buch b6384 |
@@ -104,4 +105,3 @@
 | Die dritte Glocke am Eissaum · Orso | b5025 | Markt · kaufe b5025 | – | buch b5025 |
 | Die dritte Glocke am Eissaum · Ruun | b5027 | Markt · kaufe b5027 | – | buch b5027 |
 | Die dritte Glocke am Eissaum · Serin | b5022 | Markt · kaufe b5022 | – | buch b5022 |
-| Die dritte Glocke am Eissaum · Thora | b5023 | Markt · kaufe b5023 | – | buch b5023 |

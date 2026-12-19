@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Meyer Zitrone bis Montante · Eisenarbeiten
+# Messkeil bis Mondzweihänder · Erbstück von Yarro aus der Hallenwerft
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Messkeil | tiefenschmiede-messkeil | Auftrag · Pfand für Tiefenschmiede | – | ausruesten tiefenschmiede-messkeil |
+| Met | met | 2 × Hofhonig, 1 × Brauhefe, 2 × Brunnenwasser, 1 × Glasflasche → 1 × Met | Brauerei · Werkzeug bleibt · Gärfass · brauerei sockeln met · urkunde-met | verbrauchen met |
 | Meyer Zitrone | meyer-zitrone | ernte meyer-zitrone · Bauernhof | – | verbrauchen meyer-zitrone · Marmelade mit Meyer Zitrone, Meyer Zitrone-Wein |
 | Meyer Zitrone-Wein | wein-meyer-zitrone | 4 × Meyer Zitrone, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Meyer Zitrone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-meyer-zitrone |
 | Minneola | minneola | ernte minneola · Bauernhof | – | verbrauchen minneola · Marmelade mit Minneola, Minneola-Wein |
@@ -24,7 +26,7 @@
 | Moltebeere | moltebeere | ernte moltebeere · Bauernhof | – | verbrauchen moltebeere · Fruchtaufstrich mit Moltebeere, Moltebeere-Wein |
 | Moltebeere-Wein | wein-moltebeere | 4 × Moltebeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Moltebeere-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-moltebeere |
 | Mondbirne | mondbirne | Weiler · Bauernhof · stadt anwerben halblingsgaertner | – | verbrauchen mondbirne |
-| Mondfarn | mondfarn | pflücken mondfarn · forest, sunken_forest · herbst, winter | Stufe 1 | verbrauchen mondfarn · Manatrank, Mondtinktur |
+| Mondfarn | mondfarn | pflücken mondfarn · forest, sunken_forest · herbst, winter | Stufe 1 | verbrauchen mondfarn · Manatrank, Mondtinktur, Tau der Namenlosen |
 | Mondklaue | lycaner-mondklaue | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Mondklaue | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei lycaner | ausruesten lycaner-mondklaue |
 | Mondschnalle | katzenwesen-mondschnalle | Auftrag · Pfand für Katzenwesen | – | ausruesten katzenwesen-mondschnalle |
 | Mondtinktur | mondtinktur | 1 × Hanf, 1 × Mondfarn → 1 × Mondtinktur | Alchemie | verbrauchen mondtinktur |
@@ -103,5 +105,3 @@
 | Mondzweihänder · Erbstück von Tovik am Roten Stein | legend-weapon-mondzweihand-tovik | Kampfbeute · stufenabhängig | Stufe 18 | ausruesten legend-weapon-mondzweihand-tovik |
 | Mondzweihänder · Erbstück von Vevin dem Grashüter | legend-weapon-mondzweihand-vevin | Kampfbeute · stufenabhängig | Stufe 15 | ausruesten legend-weapon-mondzweihand-vevin |
 | Mondzweihänder · Erbstück von Yarro aus der Hallenwerft | legend-weapon-mondzweihand-yarro | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-mondzweihand-yarro |
-| Montante · Bronzearbeiten | zeug-bronze-montante | 3 × Bronze, 1 × Leder → 1 × Montante · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-montante |
-| Montante · Eisenarbeiten | zeug-eisen-montante | 3 × Eisenbarren, 1 × Leder → 1 × Montante · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-montante |

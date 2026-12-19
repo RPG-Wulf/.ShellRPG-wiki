@@ -1,10 +1,14 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Stollenwacht · Rüstung von Skadi der Kreidechronik · Bruststück bis Surinamkirsche-Wein
+# Stollenwacht · Rüstung von Rulgar aus dem Schattenzug · Bruststück bis Surinamkirsche-Wein
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Stollenwacht · Rüstung von Rulgar aus dem Schattenzug · Bruststück | legend-armor-stollenwacht-rulgar-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 12 | ausruesten legend-armor-stollenwacht-rulgar-armor |
+| Stollenwacht · Rüstung von Rulgar aus dem Schattenzug · Schild | legend-armor-stollenwacht-rulgar-offhand | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-armor-stollenwacht-rulgar-offhand |
+| Stollenwacht · Rüstung von Sanna am Kupferseil · Bruststück | legend-armor-stollenwacht-sanna-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 13 | ausruesten legend-armor-stollenwacht-sanna-armor |
+| Stollenwacht · Rüstung von Sanna am Kupferseil · Schild | legend-armor-stollenwacht-sanna-offhand | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-armor-stollenwacht-sanna-offhand |
 | Stollenwacht · Rüstung von Skadi der Kreidechronik · Bruststück | legend-armor-stollenwacht-skadi-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 11 | ausruesten legend-armor-stollenwacht-skadi-armor |
 | Stollenwacht · Rüstung von Skadi der Kreidechronik · Schild | legend-armor-stollenwacht-skadi-offhand | Kampfbeute · stufenabhängig | Stufe 11 | ausruesten legend-armor-stollenwacht-skadi-offhand |
 | Stollenwacht · Rüstung von Sorell vom Stummen Fluss · Bruststück | legend-armor-stollenwacht-sorell-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 16 | ausruesten legend-armor-stollenwacht-sorell-armor |

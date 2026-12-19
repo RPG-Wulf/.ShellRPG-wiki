@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Tartsche aus Mithril · Quarzsteg bis Taupendel · Erbstück von Norvek der Salzsucher
+# Tartsche aus Mithril · Quarzsteg bis Taupendel · Erbstück von Mirve von den Neun Furtsteinen
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -41,6 +41,7 @@
 | Tartsche aus Stahl · Silberfurt | armor-tartsche-steel-ingot-silberfurt | 1 × Schildbeschlag aus Stahl, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Stahl · Silberfurt | Schmiede · Plattnerei · Stufe 5 | ausruesten armor-tartsche-steel-ingot-silberfurt |
 | Tartsche aus Stahl · Tiefenkrone | armor-tartsche-steel-ingot-tiefenkrone | 1 × Schildbeschlag aus Stahl, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Stahl · Tiefenkrone | Schmiede · Plattnerei · Stufe 5 | ausruesten armor-tartsche-steel-ingot-tiefenkrone |
 | Tartsche aus Stahl · Windkessel | armor-tartsche-steel-ingot-windkessel | 1 × Schildbeschlag aus Stahl, 1 × Brett, 1 × Riemenband → 1 × Tartsche aus Stahl · Windkessel | Schmiede · Plattnerei · Stufe 5 | ausruesten armor-tartsche-steel-ingot-windkessel |
+| Tau der Namenlosen | namenstau | 1 × Mondfarn, 1 × Quarz, 1 × Hofhonig, 1 × Brunnenwasser → 1 × Tau der Namenlosen | Alchemie | Heilmittel nur gegen den chronischen Fluch Bleischuld von Nhal. Gibt die Ausdauergrenze frei. |
 | Taupendel aus Bronze · Glimmforst | weapon-taupendel-bronze-ingot-glimmforst | 3 × Bronze, 1 × Quarz → 1 × Taupendel aus Bronze · Glimmforst | Schmiede · Stufe 3 | ausruesten weapon-taupendel-bronze-ingot-glimmforst |
 | Taupendel aus Bronze · Harzwacht | weapon-taupendel-bronze-ingot-harzwacht | 3 × Bronze, 1 × Quarz → 1 × Taupendel aus Bronze · Harzwacht | Schmiede · Stufe 3 | ausruesten weapon-taupendel-bronze-ingot-harzwacht |
 | Taupendel aus Bronze · Raukamm | weapon-taupendel-bronze-ingot-raukamm | 3 × Bronze, 1 × Quarz → 1 × Taupendel aus Bronze · Raukamm | Schmiede · Stufe 3 | ausruesten weapon-taupendel-bronze-ingot-raukamm |
@@ -104,4 +105,3 @@
 | Taupendel · Erbstück von Linna vom Fenstergrat | legend-weapon-taupendel-linna | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-weapon-taupendel-linna |
 | Taupendel · Erbstück von Merris von den Tauterrassen | legend-weapon-taupendel-merris | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-taupendel-merris |
 | Taupendel · Erbstück von Mirve von den Neun Furtsteinen | legend-weapon-taupendel-mirve | Kampfbeute · stufenabhängig | Stufe 12 | ausruesten legend-weapon-taupendel-mirve |
-| Taupendel · Erbstück von Norvek der Salzsucher | legend-weapon-taupendel-norvek | Kampfbeute · stufenabhängig | Stufe 13 | ausruesten legend-weapon-taupendel-norvek |

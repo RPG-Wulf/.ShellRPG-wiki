@@ -1,10 +1,12 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Moosbraune Sicheltropfblüte · Gratkante bis Moosbraune Tautropfblüte · Glimmhain
+# Moosbraune Sicheltropfblüte · Auensaum bis Moosbraune Tautropfblüte · Aschensenke
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Moosbraune Sicheltropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-sichel | pflücken plant-auensaum-flower-tropf-moosbraun-sichel · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-sichel |
+| Moosbraune Sicheltropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-sichel | pflücken plant-glimmhain-flower-tropf-moosbraun-sichel · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-sichel |
 | Moosbraune Sicheltropfblüte · Gratkante | plant-gratkante-flower-tropf-moosbraun-sichel | pflücken plant-gratkante-flower-tropf-moosbraun-sichel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-moosbraun-sichel |
 | Moosbraune Sicheltropfblüte · Schattendach | plant-schattendach-flower-tropf-moosbraun-sichel | pflücken plant-schattendach-flower-tropf-moosbraun-sichel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-moosbraun-sichel |
 | Moosbraune Sicheltropfblüte · Windrain | plant-windrain-flower-tropf-moosbraun-sichel | pflücken plant-windrain-flower-tropf-moosbraun-sichel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-moosbraun-sichel |
@@ -103,5 +105,3 @@
 | Moosbraune Tauschleierstrauch · Windrain | plant-windrain-shrub-schleier-moosbraun-tau | pflücken plant-windrain-shrub-schleier-moosbraun-tau · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-shrub-schleier-moosbraun-tau |
 | Moosbraune Tautropfalge · Sporenmulde | plant-sporenmulde-algae-tropf-moosbraun-tau | pflücken plant-sporenmulde-algae-tropf-moosbraun-tau · fungal_grove, deep_forge · sommer, winter | Stufe 1 | verbrauchen plant-sporenmulde-algae-tropf-moosbraun-tau |
 | Moosbraune Tautropfblüte · Aschensenke | plant-aschensenke-flower-tropf-moosbraun-tau | pflücken plant-aschensenke-flower-tropf-moosbraun-tau · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-moosbraun-tau |
-| Moosbraune Tautropfblüte · Auensaum | plant-auensaum-flower-tropf-moosbraun-tau | pflücken plant-auensaum-flower-tropf-moosbraun-tau · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-moosbraun-tau |
-| Moosbraune Tautropfblüte · Glimmhain | plant-glimmhain-flower-tropf-moosbraun-tau | pflücken plant-glimmhain-flower-tropf-moosbraun-tau · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-moosbraun-tau |

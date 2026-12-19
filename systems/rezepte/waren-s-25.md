@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Schultermantel aus Feuerstein · Harzwacht bis Schuppenwams aus Eisen · Windkessel
+# Schultermantel aus Feuerstein · Aschensund bis Schuppenwams aus Eisen · Schattentau
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Schultermantel aus Feuerstein · Aschensund | armor-schultermantel-flint-nodule-aschensund | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Aschensund | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-aschensund |
+| Schultermantel aus Feuerstein · Frostgrat | armor-schultermantel-flint-nodule-frostgrat | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Frostgrat | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-frostgrat |
+| Schultermantel aus Feuerstein · Glimmforst | armor-schultermantel-flint-nodule-glimmforst | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Glimmforst | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-glimmforst |
 | Schultermantel aus Feuerstein · Harzwacht | armor-schultermantel-flint-nodule-harzwacht | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Harzwacht | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-harzwacht |
 | Schultermantel aus Feuerstein · Quarzsteg | armor-schultermantel-flint-nodule-quarzsteg | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Quarzsteg | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-quarzsteg |
 | Schultermantel aus Feuerstein · Raukamm | armor-schultermantel-flint-nodule-raukamm | 2 × Feuerstein, 1 × Wolle → 1 × Schultermantel aus Feuerstein · Raukamm | Textil und Leder · Stufe 1 | ausruesten armor-schultermantel-flint-nodule-raukamm |
@@ -102,6 +105,3 @@
 | Schuppenwams aus Eisen · Quarzsteg | armor-schuppenwams-iron-ore-quarzsteg | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Quarzsteg | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-quarzsteg |
 | Schuppenwams aus Eisen · Raukamm | armor-schuppenwams-iron-ore-raukamm | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Raukamm | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-raukamm |
 | Schuppenwams aus Eisen · Schattentau | armor-schuppenwams-iron-ore-schattentau | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Schattentau | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-schattentau |
-| Schuppenwams aus Eisen · Silberfurt | armor-schuppenwams-iron-ore-silberfurt | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Silberfurt | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-silberfurt |
-| Schuppenwams aus Eisen · Tiefenkrone | armor-schuppenwams-iron-ore-tiefenkrone | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Tiefenkrone | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-tiefenkrone |
-| Schuppenwams aus Eisen · Windkessel | armor-schuppenwams-iron-ore-windkessel | 2 × Lamellensatz aus Eisen, 1 × Panzerfutter, 2 × Riemenband, 1 × Ledergurt → 1 × Schuppenwams aus Eisen · Windkessel | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten armor-schuppenwams-iron-ore-windkessel |

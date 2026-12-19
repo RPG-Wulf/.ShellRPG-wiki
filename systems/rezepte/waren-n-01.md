@@ -26,6 +26,7 @@
 | Natalpflaume | natalpflaume | ernte natalpflaume · Bauernhof | – | verbrauchen natalpflaume · Mus mit Natalpflaume, Natalpflaume-Wein |
 | Natalpflaume-Wein | wein-natalpflaume | 4 × Natalpflaume, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Natalpflaume-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-natalpflaume |
 | Naturleder | leder-rohhaut | 1 × Rohhaut, 1 × Salz → 1 × Naturleder | Textil und Leder · Gerberei | leder schneiden rohhaut |
+| Nauléier Tangpäckchen | gericht-fischwesen | 1 × Dorsch, 1 × Gluttang, 1 × Zitrone, 1 × Feuerholz → 1 × Nauléier Tangpäckchen | Küche · Tradition oder 3 Ruf bei fischwesen | verbrauchen gericht-fischwesen |
 | Nebelpanzer | gestaltwandler-nebelpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Nebelpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei gestaltwandler | ausruesten gestaltwandler-nebelpanzer |
 | Nebelschutz · Rüstung von Anrik dem Nebelläufer · Bruststück | legend-armor-nebelschutz-anrik-armor | Kampfbeute · zum Anlegen 1 Ledergurt und 2 Riemenbänder anfertigen | Stufe 10 | ausruesten legend-armor-nebelschutz-anrik-armor |
 | Nebelschutz · Rüstung von Anrik dem Nebelläufer · Schild | legend-armor-nebelschutz-anrik-offhand | Kampfbeute · stufenabhängig | Stufe 10 | ausruesten legend-armor-nebelschutz-anrik-offhand |
@@ -81,6 +82,8 @@
 | Nektarinenwein | wein-nektarine | 4 × Nektarine, 1 × Brauhefe, 1 × Glasflasche, 1 × Rohrzucker → 1 × Nektarinenwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-nektarine |
 | Netzannone | netzannone | ernte netzannone · Bauernhof | – | verbrauchen netzannone · Fruchtbrei mit Netzannone, Netzannone-Wein |
 | Netzannone-Wein | wein-netzannone | 4 × Netzannone, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Netzannone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-netzannone |
+| Neyas dunkles Brot | gericht-dunkelelf | 1 × Roggenkorn, 1 × Brunnenwasser, 1 × Salz, 1 × Hofkäse, 1 × Feuerholz → 1 × Neyas dunkles Brot | Küche · Tradition oder 3 Ruf bei dunkelelf | verbrauchen gericht-dunkelelf |
+| Nhalische Nachtglut | gericht-daemon | 1 × Flüsternder Glutkern von Nhal, 1 × Wildbret, 1 × Feuerholz → 1 × Nhalische Nachtglut | Küche · Verträglich nur für Dämonen · Tradition oder 3 Ruf bei daemon | verbrauchen gericht-daemon |
 | Nierendolch · Bronzearbeiten | zeug-bronze-nierendolch | 1 × Bronze, 1 × Leder → 1 × Nierendolch · Bronzearbeiten | Schmiede | ausruesten zeug-bronze-nierendolch |
 | Nierendolch · Eisenarbeiten | zeug-eisen-nierendolch | 1 × Eisenbarren, 1 × Leder → 1 × Nierendolch · Eisenarbeiten | Schmiede | ausruesten zeug-eisen-nierendolch |
 | Nierendolch · Kupferarbeiten | zeug-kupfer-nierendolch | 1 × Kupfer, 1 × Leder → 1 × Nierendolch · Kupferarbeiten | Schmiede | ausruesten zeug-kupfer-nierendolch |

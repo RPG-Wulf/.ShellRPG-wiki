@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Fischerboot · Lycaner · Breitsegel bis Flachklinge aus Eisen · Silberfurt
+# Fischerboot · Litanei der Tiefe · Starktakelung bis Flachklinge aus Eisen · Glimmforst
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Fischerboot · Litanei der Tiefe · Starktakelung | ship-faction-litanei-der-tiefe-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Litanei der Tiefe · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-litanei-der-tiefe-kutter |
 | Fischerboot · Lycaner · Breitsegel | ship-race-lycaner-kutter | 10 × Brett, 3 × Balken, 5 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Lycaner · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-race-lycaner-kutter |
 | Fischerboot · Menschen · Eisspant | ship-race-human-kutter | 10 × Brett, 4 × Balken, 4 × Leinen, 2 × Schiffsnieten, 2 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Menschen · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-race-human-kutter |
 | Fischerboot · Messingzirkel · Starktakelung | ship-faction-messingzirkel-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Messingzirkel · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-messingzirkel-kutter |
@@ -85,6 +86,8 @@
 | Fischerboot · Zwerge · Starktakelung | ship-race-zwerg-kutter | 10 × Brett, 3 × Balken, 4 × Leinen, 2 × Schiffsnieten, 3 × Hanf- und Flachstau, 1 × Holzteer → 1 × Fischerboot · Zwerge · Starktakelung | Schiffbau · Küstenwerft | werft ausfahrt ship-race-zwerg-kutter |
 | Fischreuse | fischreuse | 6 × Weidenrute, 2 × Hanfgarn, 1 × Weidenkorb → 1 × Fischreuse | Tischlerei · Schreinerei | falle fisch · am Ufer mit Gerste bestücken. Liefert Flussfisch. |
 | Fischsuppe | fischsuppe | 1 × Frischer Fang, 1 × Brunnenwasser, 1 × Knoblauch, 1 × Salz → 1 × Fischsuppe | Küche | essen fischsuppe · sättigt und stärkt. |
+| Fischsuppe von Torgul | gericht-troll | 1 × Dorsch, 1 × Hofmilch, 1 × Rüben, 1 × Salz, 1 × Feuerholz → 1 × Fischsuppe von Torgul | Küche · Tradition oder 3 Ruf bei troll | verbrauchen gericht-troll |
+| Fischtopf der Oryaden | gericht-amazone | 1 × Frischer Fang, 1 × Zitrone, 1 × Knoblauch, 1 × Brunnenwasser, 1 × Feuerholz → 1 × Fischtopf der Oryaden | Küche · Tradition oder 3 Ruf bei amazone | verbrauchen gericht-amazone |
 | Flaches Lehmdach | flachdach | 2 × Balken, 4 × Brett, 4 × Grubenlehm → 1 × Flaches Lehmdach · auch Markt · kaufe flachdach | Tischlerei | verkaufe flachdach |
 | Flachklinge aus Bronze · Glimmforst | weapon-flachklinge-bronze-ingot-glimmforst | 1 × Schwertklinge aus Bronze, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Bronze · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-flachklinge-bronze-ingot-glimmforst |
 | Flachklinge aus Bronze · Harzwacht | weapon-flachklinge-bronze-ingot-harzwacht | 1 × Schwertklinge aus Bronze, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Bronze · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 3 | ausruesten weapon-flachklinge-bronze-ingot-harzwacht |
@@ -102,6 +105,3 @@
 | Flachklinge aus Ebenerz · Silberfurt | weapon-flachklinge-ebon-ore-ingot-silberfurt | 1 × Schwertklinge aus Ebenerz, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Ebenerz · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-flachklinge-ebon-ore-ingot-silberfurt |
 | Flachklinge aus Ebenerz · Tiefenkrone | weapon-flachklinge-ebon-ore-ingot-tiefenkrone | 1 × Schwertklinge aus Ebenerz, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Ebenerz · Tiefenkrone | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-flachklinge-ebon-ore-ingot-tiefenkrone |
 | Flachklinge aus Eisen · Glimmforst | weapon-flachklinge-iron-ore-glimmforst | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Glimmforst | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-glimmforst |
-| Flachklinge aus Eisen · Harzwacht | weapon-flachklinge-iron-ore-harzwacht | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Harzwacht | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-harzwacht |
-| Flachklinge aus Eisen · Raukamm | weapon-flachklinge-iron-ore-raukamm | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Raukamm | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-raukamm |
-| Flachklinge aus Eisen · Silberfurt | weapon-flachklinge-iron-ore-silberfurt | 1 × Schwertklinge aus Eisen, 1 × Klingengriff, 1 × Parierbügel → 1 × Flachklinge aus Eisen · Silberfurt | Schmiede · Schwertfegerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 5 | ausruesten weapon-flachklinge-iron-ore-silberfurt |

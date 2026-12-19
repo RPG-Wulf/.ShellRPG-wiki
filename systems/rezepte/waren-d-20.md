@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Dunstblaue Nebeltropfblüte · Schattendach bis Dunstblaue Regentropfblüte · Gratkante
+# Dunstblaue Nebeltropfblüte · Gratkante bis Dunstblaue Regentropfblüte · Glimmhain
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Dunstblaue Nebeltropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-nebel | pflücken plant-gratkante-flower-tropf-dunstblau-nebel · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-nebel |
 | Dunstblaue Nebeltropfblüte · Schattendach | plant-schattendach-flower-tropf-dunstblau-nebel | pflücken plant-schattendach-flower-tropf-dunstblau-nebel · rainforest · sommer, herbst | Stufe 1 | verbrauchen plant-schattendach-flower-tropf-dunstblau-nebel |
 | Dunstblaue Nebeltropfblüte · Windrain | plant-windrain-flower-tropf-dunstblau-nebel | pflücken plant-windrain-flower-tropf-dunstblau-nebel · steppe · fruehling, sommer | Stufe 1 | verbrauchen plant-windrain-flower-tropf-dunstblau-nebel |
 | Dunstblaue Nebeltropffarn · Tiefquell | plant-tiefquell-fern-tropf-dunstblau-nebel | pflücken plant-tiefquell-fern-tropf-dunstblau-nebel · cavern, glow_cavern, mine · herbst, winter | Stufe 1 | verbrauchen plant-tiefquell-fern-tropf-dunstblau-nebel |
@@ -104,4 +105,3 @@
 | Dunstblaue Regentropfblüte · Aschensenke | plant-aschensenke-flower-tropf-dunstblau-regen | pflücken plant-aschensenke-flower-tropf-dunstblau-regen · desert, ash_desert, ash_fields · fruehling, winter | Stufe 1 | verbrauchen plant-aschensenke-flower-tropf-dunstblau-regen |
 | Dunstblaue Regentropfblüte · Auensaum | plant-auensaum-flower-tropf-dunstblau-regen | pflücken plant-auensaum-flower-tropf-dunstblau-regen · riverland, sunken_forest · fruehling, sommer | Stufe 1 | verbrauchen plant-auensaum-flower-tropf-dunstblau-regen |
 | Dunstblaue Regentropfblüte · Glimmhain | plant-glimmhain-flower-tropf-dunstblau-regen | pflücken plant-glimmhain-flower-tropf-dunstblau-regen · glowwood, burned_glowwood, charred_forest · herbst, winter | Stufe 1 | verbrauchen plant-glimmhain-flower-tropf-dunstblau-regen |
-| Dunstblaue Regentropfblüte · Gratkante | plant-gratkante-flower-tropf-dunstblau-regen | pflücken plant-gratkante-flower-tropf-dunstblau-regen · mountain, pass, alpine_frost · sommer, herbst | Stufe 1 | verbrauchen plant-gratkante-flower-tropf-dunstblau-regen |

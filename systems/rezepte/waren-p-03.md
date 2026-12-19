@@ -1,14 +1,16 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Pernach · Titanarbeiten bis Purpurgranadilla-Wein
+# Pernach · Silberarbeiten bis Purpurgranadilla-Wein
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Pernach · Silberarbeiten | zeug-silber-pernach | 2 × Silberbarren, 1 × Holzstab → 1 × Pernach · Silberarbeiten | Schmiede | ausruesten zeug-silber-pernach |
+| Pernach · Stahlarbeiten | zeug-stahl-pernach | 2 × Stahl, 1 × Holzstab → 1 × Pernach · Stahlarbeiten | Schmiede | ausruesten zeug-stahl-pernach |
 | Pernach · Titanarbeiten | zeug-titan-pernach | 2 × Titanbarren, 1 × Holzstab → 1 × Pernach · Titanarbeiten | Schmiede | ausruesten zeug-titan-pernach |
 | Pfanddolch | diebesgilde-pfanddolch | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Pfanddolch | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei diebesgilde | ausruesten diebesgilde-pfanddolch |
 | Pfeil mit Bronzespitze | bronze-pfeil | 1 × Bronze, 1 × Pfeilschaft, 1 × Befiederung → 6 × Pfeil mit Bronzespitze | Tischlerei | ausruesten bronze-pfeil |
-| Pfeil mit Eisenspitze | eisen-pfeil | 1 × Eisenbarren, 1 × Pfeilschaft, 1 × Befiederung → 6 × Pfeil mit Eisenspitze | Tischlerei | ausruesten eisen-pfeil |
+| Pfeil mit Eisenspitze | eisen-pfeil | 1 × Eisenbarren, 1 × Pfeilschaft, 1 × Befiederung → 6 × Pfeil mit Eisenspitze | Tischlerei | ausruesten eisen-pfeil · Breitkopfpfeil, Panzerbrecherpfeil, Geweihter Pfeil · +2 weitere · verwendung eisen-pfeil |
 | Pfeil mit Kupferspitze | kupfer-pfeil | 1 × Kupfer, 1 × Pfeilschaft, 1 × Befiederung → 6 × Pfeil mit Kupferspitze | Tischlerei | ausruesten kupfer-pfeil |
 | Pfeil mit Silberspitze | silber-pfeil | 1 × Silberbarren, 1 × Pfeilschaft, 1 × Befiederung → 6 × Pfeil mit Silberspitze | Tischlerei | ausruesten silber-pfeil |
 | Pfeil mit Stahlspitze | stahl-pfeil | 1 × Stahl, 1 × Pfeilschaft, 1 × Befiederung → 6 × Pfeil mit Stahlspitze | Tischlerei | ausruesten stahl-pfeil |

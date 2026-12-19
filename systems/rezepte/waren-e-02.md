@@ -1,5 +1,5 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Ein schiefer Schatten im Federgras · Yven bis Erzhammer aus Ebenerz · Glimmforst
+# Ein schiefer Schatten im Federgras · Yven bis Erzhammer aus Dämonit · Tiefenkrone
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
@@ -60,7 +60,7 @@
 | Eiscremebohne | eiscremebohne | ernte eiscremebohne · Bauernhof | – | verbrauchen eiscremebohne · Fruchtbrei mit Eiscremebohne, Eiscremebohne-Wein |
 | Eiscremebohne-Wein | wein-eiscremebohne | 4 × Eiscremebohne, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Eiscremebohne-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-eiscremebohne |
 | Eisen | iron-ore | 2 × Eisen aus aktivem Abbau → 1 × Eisen | Schmiede | Reisekappe aus Eisen · Aschensund, Reisekappe aus Eisen · Frostgrat, Reisekappe aus Eisen · Glimmforst · +41 weitere · verwendung iron-ore |
-| Eisenbarren | iron-ingot | 1 × Eisenluppe → 1 × Eisenbarren · auch Markt · kaufe iron-ingot | Schmiede · Verhüttungsplatz | verkaufe iron-ingot · Aderläufer, Furtbogen, Uferlamellen · +348 weitere · verwendung iron-ingot |
+| Eisenbarren | iron-ingot | 1 × Eisenluppe → 1 × Eisenbarren · auch Markt · kaufe iron-ingot | Schmiede · Verhüttungsplatz | verkaufe iron-ingot · Aderläufer, Furtbogen, Uferlamellen · +352 weitere · verwendung iron-ingot |
 | Eisenbecher | eisenbecher | 1 × Eisenbarren → 1 × Eisenbecher | Schmiede | Auenbier im Eisenbecher |
 | Eisengallustinte | iron-gall-ink | 1 × Gallapfel, 1 × Eisenvitriol, 1 × Schreibgummi, 1 × Brunnenwasser → 1 × Eisengallustinte · auch Markt · kaufe iron-gall-ink | Alchemie · Tintenwerkstatt · Werkzeug bleibt · Mörser und Stößel · Schreiber · human, zwerg | verkaufe iron-gall-ink · Vergoldeter Riegelpsalter, Schriftrolle · Rückkehrsegen, Schriftrolle · Weidenruf · +90 weitere · verwendung iron-gall-ink |
 | Eisenkrug | eisenkrug | 2 × Eisenbarren → 1 × Eisenkrug | Schmiede | Auenbier im Eisenbecher |
@@ -91,6 +91,7 @@
 | Erdnuss | erdnuss | ernte erdnuss · Bauernhof | – | verbrauchen erdnuss · Röstbrot mit Erdnuss |
 | Erdnussbutterfrucht | erdnussbutterfrucht | ernte erdnussbutterfrucht · Bauernhof | – | verbrauchen erdnussbutterfrucht · Fruchtbrei mit Erdnussbutterfrucht, Erdnussbutterfrucht-Wein |
 | Erdnussbutterfrucht-Wein | wein-erdnussbutterfrucht | 4 × Erdnussbutterfrucht, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Erdnussbutterfrucht-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-erdnussbutterfrucht |
+| Erdofenwild von Oruaka | gericht-urzeitblut | 1 × Wildbret, 1 × Knoblauch, 1 × Salz, 1 × Feuerholz → 1 × Erdofenwild von Oruaka | Küche · Tradition oder 3 Ruf bei urzeitblut | verbrauchen gericht-urzeitblut |
 | Erinnerungsnadel | wirtsgedaechtnis-erinnerungsnadel | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Erinnerungsnadel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei wirtsgedaechtnis | ausruesten wirtsgedaechtnis-erinnerungsnadel |
 | Erkalteter Kernpanzer | balrog-erkalteter-kernpanzer | 3 × Eisenbarren, 2 × Riemenband, 1 × Wollfilz, 1 × Ledergurt → 1 × Erkalteter Kernpanzer | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei balrog | ausruesten balrog-erkalteter-kernpanzer |
 | Ernteschürze | halbling-ernteschuerze | Auftrag · Stimmen aus Halblinge | – | ausruesten halbling-ernteschuerze |
@@ -104,4 +105,3 @@
 | Erzhammer aus Dämonit · Raukamm | weapon-erzhammer-demonite-ingot-raukamm | 1 × Hammerkopf aus Dämonit, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Dämonit · Raukamm | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-demonite-ingot-raukamm |
 | Erzhammer aus Dämonit · Silberfurt | weapon-erzhammer-demonite-ingot-silberfurt | 1 × Hammerkopf aus Dämonit, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Dämonit · Silberfurt | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-demonite-ingot-silberfurt |
 | Erzhammer aus Dämonit · Tiefenkrone | weapon-erzhammer-demonite-ingot-tiefenkrone | 1 × Hammerkopf aus Dämonit, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Dämonit · Tiefenkrone | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-demonite-ingot-tiefenkrone |
-| Erzhammer aus Ebenerz · Glimmforst | weapon-erzhammer-ebon-ore-ingot-glimmforst | 1 × Hammerkopf aus Ebenerz, 1 × Holzstab, 1 × Riemenband → 1 × Erzhammer aus Ebenerz · Glimmforst | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Stufe 8 | ausruesten weapon-erzhammer-ebon-ore-ingot-glimmforst |

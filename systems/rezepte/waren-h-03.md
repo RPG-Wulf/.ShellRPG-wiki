@@ -52,9 +52,9 @@
 | Hölzernes Schaufelblatt | schaufelblatt | 1 × Brett → 1 × Hölzernes Schaufelblatt | Tischlerei · Schreinerei · Werkzeug bleibt · Reisemesser | Schaufel |
 | Hof-Talg | tallow | hof · Tierhaltung, Felder oder Betrieb | – | wachszieherei talg · Lampenruß |
 | Hofblumen | meadow-flowers | hof · Tierhaltung, Felder oder Betrieb | – | ritual vorbereiten ahnenrat · Ahnenband |
-| Hofhonig | honey | imkerei arbeiten · Bienenstand | – | verbrauchen honey · Klosterhefe, Gegentinktur, Fruchtkaltschale mit Amazonas Guave · +80 weitere · verwendung honey |
-| Hofkäse | kaese | 2 × Hofmilch, 1 × Salz → 1 × Hofkäse · auch Markt · kaufe kaese | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen kaese · Belegtes Brot |
-| Hofmilch | milk | Markt · kaufe milk | – | verbrauchen milk · Rührei, Frischkäse, Fruchtbrei mit Abiu · +36 weitere · verwendung milk |
+| Hofhonig | honey | imkerei arbeiten · Bienenstand | – | verbrauchen honey · Klosterhefe, Gegentinktur, Fruchtkaltschale mit Amazonas Guave · +88 weitere · verwendung honey |
+| Hofkäse | kaese | 2 × Hofmilch, 1 × Salz → 1 × Hofkäse · auch Markt · kaufe kaese | Küche · Werkzeug bleibt · Eiserner Kochtopf | verbrauchen kaese · Belegtes Brot, Neyas dunkles Brot, Daras gedeckter Auflauf |
+| Hofmilch | milk | Markt · kaufe milk | – | verbrauchen milk · Rührei, Frischkäse, Fruchtbrei mit Abiu · +40 weitere · verwendung milk |
 | Hohlbolzen | diebesgilde-hohlbolzen | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Hohlbolzen | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei diebesgilde | ausruesten diebesgilde-hohlbolzen |
 | Holunderbeere | holunderbeere | ernte holunderbeere · Bauernhof | – | Gelee mit Holunderbeere, Holunderbeerwein |
 | Holunderbeerwein | wein-holunderbeere | 4 × Holunderbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Holunderbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-holunderbeere |
@@ -66,7 +66,7 @@
 | Holzkeil | wedges | 1 × Brett → 3 × Holzkeil | Tischlerei | Armbrustschaft, Bohlenschrank, Bücherregal · +9 weitere · verwendung wedges |
 | Holzkohle | holzkohle | 1 × Baumstamm → 3 × Holzkohle · auch Markt · kaufe holzkohle | Tischlerei · Köhlerei · Dryaden, Wald- und Hochelfen kaufen Kohle | ritual vorbereiten aschepakt · Amphora · Transportgefäß, Dämonitbarren, Dolium · Gärgefäß · +13 weitere · verwendung holzkohle |
 | Holzlöffel | holzloeffel | 1 × Brett → 3 × Holzlöffel · auch Markt · kaufe holzloeffel | Tischlerei | verkaufe holzloeffel |
-| Holzstab | staves | 1 × Baumstamm → 2 × Holzstab | Tischlerei | Furtbogen, Grauhammer des Gewölbes, Sternenlanze der Schleusenwacht · +852 weitere · verwendung staves |
+| Holzstab | staves | 1 × Baumstamm → 2 × Holzstab | Tischlerei | Furtbogen, Grauhammer des Gewölbes, Sternenlanze der Schleusenwacht · +786 weitere · verwendung staves |
 | Holzteer | ship-tar | 2 × Baumstamm → 1 × Holzteer | Tischlerei | Fischerboot · Abgewandte Wurzel · Starktakelung, Snekkja · Abgewandte Wurzel · Schutzplanken, Fischerboot · Aschenbecken · Starktakelung · +321 weitere · verwendung ship-tar |
 | Holztür | wooden-door | 4 × Brett, 1 × Eisen → 1 × Holztür · auch Markt · kaufe wooden-door | Tischlerei | verkaufe wooden-door |
 | Hongkong Kumquat | hongkong-kumquat | ernte hongkong-kumquat · Bauernhof | – | verbrauchen hongkong-kumquat · Marmelade mit Hongkong Kumquat, Hongkong Kumquat-Wein |
@@ -77,7 +77,7 @@
 | Hopfenbier | hopfenbier | 1 × Bierwürze, 1 × Hopfendolden, 1 × Brauhefe, 1 × Glasflasche → 1 × Hopfenbier | Brauerei · Werkzeug bleibt · Braufass, Gärfass · brauerei sockeln hopfenbier · urkunde-hopfenbier | verbrauchen hopfenbier |
 | Hopfendolden | hopfen | hof saeen hopfen · Bauernhof | – | Abteibier, Hopfenbier |
 | Hühnerbraten | huehnerbraten | 1 × Hähnchenfleisch, 1 × Salz, 1 × Feuerholz → 1 × Hühnerbraten · auch Markt · kaufe huehnerbraten | Küche · Werkzeug bleibt · Gemauerte Kochstelle, Eiserner Kochtopf | verbrauchen huehnerbraten |
-| Hühnerei | huehnerei | Markt · kaufe huehnerei | – | verkaufe huehnerei · Rührei, Apfelkuchen, Reisekeks |
+| Hühnerei | huehnerei | Markt · kaufe huehnerei | – | verkaufe huehnerei · Rührei, Illwiger Birnenküchlein, Gästekuchen von Mellwick · +5 weitere · verwendung huehnerei |
 | Hütergewand | wirtsgedaechtnis-huetergewand | Auftrag · Stimmen aus Wirtsgedächtnis | – | ausruesten wirtsgedaechtnis-huetergewand |
 | Hyūganatsu | hyuganatsu | ernte hyuganatsu · Bauernhof | – | verbrauchen hyuganatsu · Marmelade mit Hyūganatsu, Hyūganatsu-Wein |
 | Hyūganatsu-Wein | wein-hyuganatsu | 4 × Hyūganatsu, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 2 × Rohrzucker → 1 × Hyūganatsu-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-hyuganatsu |

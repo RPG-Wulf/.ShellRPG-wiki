@@ -1,10 +1,13 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Snekkja · Abgewandte Wurzel · Schutzplanken bis Stahlhelm mit Nasenschutz
+# Silbernes Wolfssiegel bis Stachelbeere
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Silbernes Wolfssiegel | silber-siegel | 1 × Silberbarren, 1 × Leder → 1 × Silbernes Wolfssiegel | Schmiede | ausruesten silber-siegel |
+| Silberrindenstab | dryade-silberrindenstab | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Silberrindenstab | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei dryade | ausruesten dryade-silberrindenstab |
+| Slivovitz | slivovitz | 1 × Pflaumenwein, 1 × Feuerholz → 1 × Slivovitz | Brauerei · Werkzeug bleibt · Braufass | verbrauchen slivovitz |
 | Snekkja · Abgewandte Wurzel · Schutzplanken | ship-faction-abgewandte-wurzel-snekkja | 23 × Brett, 6 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Abgewandte Wurzel · Schutzplanken | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-abgewandte-wurzel-snekkja |
 | Snekkja · Bleigewichte · Eisspant | ship-faction-bleigewichte-snekkja | 22 × Brett, 7 × Balken, 6 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Bleigewichte · Eisspant | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-bleigewichte-snekkja |
 | Snekkja · Blindsteinsaat · Breitsegel | ship-faction-blindsteinsaat-snekkja | 22 × Brett, 6 × Balken, 7 × Leinen, 4 × Schiffsnieten, 4 × Hanf- und Flachstau, 2 × Holzteer → 1 × Snekkja · Blindsteinsaat · Breitsegel | Schiffbau · Küstenwerft | werft ausfahrt ship-faction-blindsteinsaat-snekkja |
@@ -98,10 +101,7 @@
 | Sporenharpune | hoglin-sporenharpune | 2 × Holzstab, 1 × Eisenbarren, 2 × Leinengarn → 1 × Sporenharpune | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei hoglin | ausruesten hoglin-sporenharpune |
 | Sporenklinge | goblin-sporenklinge | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Sporenklinge | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei goblin | ausruesten goblin-sporenklinge |
 | Sporensiegel | goblin-sporensiegel | Auftrag · Pfand für Goblins | – | ausruesten goblin-sporensiegel |
+| Sssiri Sssath | gericht-schlangenwesen | 1 × Schaffleisch, 1 × Dattel, 1 × Mandel, 1 × Brunnenwasser, 1 × Feuerholz → 1 × Sssiri Sssath | Küche · Tradition oder 3 Ruf bei schlangenwesen | verbrauchen gericht-schlangenwesen |
 | Stachelannone | stachelannone | ernte stachelannone · Bauernhof | – | verbrauchen stachelannone · Fruchtbrei mit Stachelannone, Stachelannone-Wein |
 | Stachelannone-Wein | wein-stachelannone | 4 × Stachelannone, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Stachelannone-Wein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-stachelannone |
 | Stachelbeere | stachelbeere | ernte stachelbeere · Bauernhof | – | verbrauchen stachelbeere · Fruchtaufstrich mit Stachelbeere, Stachelbeerwein |
-| Stachelbeerwein | wein-stachelbeere | 4 × Stachelbeere, 1 × Brauhefe, 1 × Glasflasche, 2 × Brunnenwasser, 1 × Rohrzucker → 1 × Stachelbeerwein | Brauerei · Werkzeug bleibt · Gärfass | trinken wein-stachelbeere |
-| Stadzollsäbel | freistadt-stadzollsaebel | 2 × Eisenbarren, 1 × Holzgriff, 1 × Riemenband → 1 × Stadzollsäbel | Schmiede · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer · Tradition oder 3 Ruf bei freistadt | ausruesten freistadt-stadzollsaebel |
-| Stahl | steel-ingot | 1 × Eisenbarren, 1 × Holzkohle → 1 × Stahl · auch Markt · kaufe steel-ingot | Schmiede · Verhüttungsplatz | verkaufe steel-ingot · Reisekappe aus Stahl · Aschensund, Reisekappe aus Stahl · Frostgrat, Reisekappe aus Stahl · Glimmforst · +208 weitere · verwendung steel-ingot |
-| Stahlhelm mit Nasenschutz | wachhelm | 1 × Stahl, 1 × Riemenband, 1 × Leder → 1 × Stahlhelm mit Nasenschutz | Schmiede · Plattnerei · Werkzeug bleibt · Amboss, Schmiedeesse, Schmiedezange, Schmiedehammer | Berufskleidung der Bewohner |

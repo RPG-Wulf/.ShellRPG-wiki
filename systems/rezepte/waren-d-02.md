@@ -1,10 +1,11 @@
 <!-- ShellRPG · automatisch aus dem Spielkatalog -->
-# Das fremde Ei · Die falsche Richtung bis Das Lied der Steine am Eissaum · Orso
+# Das fremde Ei · Der Takt der Flossen bis Das Lied der Steine am Eissaum · Nives
 
 [Register](README.md) · [Spielanleitung](../pangae-spielanleitung.md) · [Betriebe](betriebe.md) · [Völker und Bünde](buende.md) · [Rituale und Befehle](aktionen.md)
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
+| Das fremde Ei · Der Takt der Flossen | b6266 | Markt · kaufe b6266 | – | buch b6266 |
 | Das fremde Ei · Die falsche Richtung | b6066 | Markt · kaufe b6066 | – | buch b6066 |
 | Das fremde Ei · Die Mauer aus Salz | b6366 | Markt · kaufe b6366 | – | buch b6366 |
 | Das fremde Ei · Die Post der Quallen | b5566 | Markt · kaufe b5566 | – | buch b5566 |
@@ -104,4 +105,3 @@
 | Das Lied der Steine am Eissaum · Kelm | b5081 | Markt · kaufe b5081 | – | buch b5081 |
 | Das Lied der Steine am Eissaum · Maira | b5086 | Markt · kaufe b5086 | – | buch b5086 |
 | Das Lied der Steine am Eissaum · Nives | b5084 | Markt · kaufe b5084 | – | buch b5084 |
-| Das Lied der Steine am Eissaum · Orso | b5085 | Markt · kaufe b5085 | – | buch b5085 |

@@ -5,7 +5,7 @@
 
 | Ware | ID | Herstellung oder Bezug | Betrieb und Bedingungen | Verwendung |
 | --- | --- | --- | --- | --- |
-| Feines Brotmehl | mehl | 1 × Getreideschrot → 1 × Feines Brotmehl · auch Markt · kaufe mehl | Küche · Werkzeug bleibt · Mörser und Stößel | verkaufe mehl · Ofenbrot, Röstbrot mit Anden Walnuss, Röstbrot mit Butternuss · +25 weitere · verwendung mehl |
+| Feines Brotmehl | mehl | 1 × Getreideschrot → 1 × Feines Brotmehl · auch Markt · kaufe mehl | Küche · Werkzeug bleibt · Mörser und Stößel | verkaufe mehl · Ofenbrot, Röstbrot mit Anden Walnuss, Röstbrot mit Butternuss · +28 weitere · verwendung mehl |
 | Feines Mühlenmehl | muehlenmehl | 2 × Gereinigtes Korn → 3 × Feines Mühlenmehl | Küche · Wassermühle · Werkzeug bleibt · Wasserrad, Mühlstein | Mühlenbrot, Apfelkuchen |
 | Feinleder | leder-pergamenthaut | 1 × Pergamenthaut, 1 × Salz → 1 × Feinleder | Textil und Leder · Gerberei | leder schneiden pergamenthaut |
 | Felddünger | field-compost | acker · Anbau, Verarbeitung oder Stall | – | acker duengen 1 |
